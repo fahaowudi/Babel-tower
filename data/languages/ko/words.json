@@ -1,0 +1,4119 @@
+[
+  {
+    "id": "ko-annyeonghaseyo",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "안녕하세요",
+        "script": "hang",
+        "romanization": "annyeonghaseyo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɐnɲjʌŋɦɐsʰejo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你好",
+          "en": "hello",
+          "ja": "こんにちは",
+          "ko": "안녕하세요"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "安寧（안녕）+ 하세요"
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-gamsahamnida",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "감사합니다",
+        "script": "hang",
+        "romanization": "gamsahamnida"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɐmsʰɐɦɐmnidɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "谢谢",
+          "en": "thank you",
+          "ja": "ありがとう",
+          "ko": "감사합니다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "感謝 (kám zjà)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：感謝（감사）"
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ko-na",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "나",
+        "script": "hang",
+        "romanization": "na"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我",
+          "en": "I",
+          "ja": "私",
+          "ko": "나"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *na"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ko-neo",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "너",
+        "script": "hang",
+        "romanization": "neo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nʌ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你",
+          "en": "you",
+          "ja": "あなた",
+          "ko": "너"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *ne"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "ko-geu",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "그",
+        "script": "hang",
+        "romanization": "geu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "他/她",
+          "en": "he/she",
+          "ja": "彼/彼女",
+          "ko": "그"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 5
+  },
+  {
+    "id": "ko-uri",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "우리",
+        "script": "hang",
+        "romanization": "uri"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "uɾi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我们",
+          "en": "we",
+          "ja": "我々",
+          "ko": "우리"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 6
+  },
+  {
+    "id": "ko-geudeul",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "그들",
+        "script": "hang",
+        "romanization": "geudeul"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɯdɯɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "他们",
+          "en": "they",
+          "ja": "彼ら",
+          "ko": "그들"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 7
+  },
+  {
+    "id": "ko-igeot",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "이것",
+        "script": "hang",
+        "romanization": "igeot"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "iɡʌt̚",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这个",
+          "en": "this",
+          "ja": "これ",
+          "ko": "이것"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 8
+  },
+  {
+    "id": "ko-geugeot",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "그것",
+        "script": "hang",
+        "romanization": "geugeot"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɯɡʌt̚",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "那个",
+          "en": "that",
+          "ja": "それ",
+          "ko": "그것"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 9
+  },
+  {
+    "id": "ko-meokda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "먹다",
+        "script": "hang",
+        "romanization": "meokda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mʌk̚tɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "吃",
+          "en": "eat",
+          "ja": "食べる",
+          "ko": "먹다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *mɛk-"
+    },
+    "frequency": 10
+  },
+  {
+    "id": "ko-masida",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "마시다",
+        "script": "hang",
+        "romanization": "masida"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mɐɕʰidɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喝",
+          "en": "drink",
+          "ja": "飲む",
+          "ko": "마시다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 11
+  },
+  {
+    "id": "ko-jada",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "자다",
+        "script": "hang",
+        "romanization": "jada"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕɐdɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "睡觉",
+          "en": "sleep",
+          "ja": "寝る",
+          "ko": "자다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *ca-"
+    },
+    "frequency": 12
+  },
+  {
+    "id": "ko-geolda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "걷다",
+        "script": "hang",
+        "romanization": "geolda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʌɭtɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "走路",
+          "en": "walk",
+          "ja": "歩く",
+          "ko": "걷다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 13
+  },
+  {
+    "id": "ko-boda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "보다",
+        "script": "hang",
+        "romanization": "boda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "podɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "看",
+          "en": "see",
+          "ja": "見る",
+          "ko": "보다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *po-"
+    },
+    "frequency": 14
+  },
+  {
+    "id": "ko-deudda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "듣다",
+        "script": "hang",
+        "romanization": "deudda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɯt̚tɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "听",
+          "en": "hear",
+          "ja": "聞く",
+          "ko": "듣다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *tɯt-"
+    },
+    "frequency": 15
+  },
+  {
+    "id": "ko-malhada",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "말하다",
+        "script": "hang",
+        "romanization": "malhada"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mɐɻɦɐdɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "说",
+          "en": "say",
+          "ja": "言う",
+          "ko": "말하다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "말（詞/言語）+ 하다（做）"
+    },
+    "frequency": 16
+  },
+  {
+    "id": "ko-oda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "오다",
+        "script": "hang",
+        "romanization": "oda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "odɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "来",
+          "en": "come",
+          "ja": "来る",
+          "ko": "오다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *o-"
+    },
+    "frequency": 17
+  },
+  {
+    "id": "ko-gada",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "가다",
+        "script": "hang",
+        "romanization": "gada"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɐdɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "去",
+          "en": "go",
+          "ja": "行く",
+          "ko": "가다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *ka-"
+    },
+    "frequency": 18
+  },
+  {
+    "id": "ko-juda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "주다",
+        "script": "hang",
+        "romanization": "juda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕudɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "给",
+          "en": "give",
+          "ja": "上げる",
+          "ko": "주다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *cu-"
+    },
+    "frequency": 19
+  },
+  {
+    "id": "ko-gajida",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "가지다",
+        "script": "hang",
+        "romanization": "gajida"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɐtɕidɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "拿",
+          "en": "take",
+          "ja": "取る",
+          "ko": "가지다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 20
+  },
+  {
+    "id": "ko-meo-ri",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "머리",
+        "script": "hang",
+        "romanization": "meori"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mʌɾi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "头",
+          "en": "head",
+          "ja": "頭",
+          "ko": "머리"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *mɛr-"
+    },
+    "frequency": 21
+  },
+  {
+    "id": "ko-nun",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "눈",
+        "script": "hang",
+        "romanization": "nun"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nun",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "眼睛",
+          "en": "eye",
+          "ja": "目",
+          "ko": "눈"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-eye",
+      "relationType": "borrowed",
+      "notes": "朝鮮祖語 *nun（雪と同形）"
+    },
+    "frequency": 22
+  },
+  {
+    "id": "ko-gwi",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "귀",
+        "script": "hang",
+        "romanization": "gwi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɥi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "耳朵",
+          "en": "ear",
+          "ja": "耳",
+          "ko": "귀"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-ear",
+      "relationType": "borrowed",
+      "notes": ""
+    },
+    "frequency": 23
+  },
+  {
+    "id": "ko-ip",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "입",
+        "script": "hang",
+        "romanization": "ip"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ip̚",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "嘴",
+          "en": "mouth",
+          "ja": "口",
+          "ko": "입"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *ip"
+    },
+    "frequency": 24
+  },
+  {
+    "id": "ko-son",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "손",
+        "script": "hang",
+        "romanization": "son"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "son",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "手",
+          "en": "hand",
+          "ja": "手",
+          "ko": "손"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-hand",
+      "relationType": "borrowed",
+      "notes": "朝鮮祖語 *son"
+    },
+    "frequency": 25
+  },
+  {
+    "id": "ko-bal",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "발",
+        "script": "hang",
+        "romanization": "bal"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "pɐɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "脚",
+          "en": "foot",
+          "ja": "足",
+          "ko": "발"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *pal"
+    },
+    "frequency": 26
+  },
+  {
+    "id": "ko-hae",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "해",
+        "script": "hang",
+        "romanization": "hae"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɛː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "太阳",
+          "en": "sun",
+          "ja": "太陽",
+          "ko": "해"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *hɛ"
+    },
+    "frequency": 27
+  },
+  {
+    "id": "ko-dal",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "달",
+        "script": "hang",
+        "romanization": "dal"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɐɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "月亮",
+          "en": "moon",
+          "ja": "月",
+          "ko": "달"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *tal"
+    },
+    "frequency": 28
+  },
+  {
+    "id": "ko-mul",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "물",
+        "script": "hang",
+        "romanization": "mul"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "muɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "水",
+          "en": "water",
+          "ja": "水",
+          "ko": "물"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-water",
+      "relationType": "borrowed",
+      "notes": "朝鮮祖語 *mul"
+    },
+    "frequency": 29
+  },
+  {
+    "id": "ko-bul",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "불",
+        "script": "hang",
+        "romanization": "bul"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "puɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "火",
+          "en": "fire",
+          "ja": "火",
+          "ko": "불"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *pul"
+    },
+    "frequency": 30
+  },
+  {
+    "id": "ko-ttang",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "땅",
+        "script": "hang",
+        "romanization": "ttang"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɐŋ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "地/土地",
+          "en": "earth/ground",
+          "ja": "土",
+          "ko": "땅"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 31
+  },
+  {
+    "id": "ko-haneul",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "하늘",
+        "script": "hang",
+        "romanization": "haneul"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɐnɯɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天空",
+          "en": "sky",
+          "ja": "空",
+          "ko": "하늘"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *hAnɯl"
+    },
+    "frequency": 32
+  },
+  {
+    "id": "ko-san",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "산",
+        "script": "hang",
+        "romanization": "san"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɐn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "山",
+          "en": "mountain",
+          "ja": "山",
+          "ko": "산"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "山 (ʂɛn)"
+        }
+      ],
+      "cognateGroupId": "sin-mountain",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：산 ← 山 ← 中古漢語 ʂɛn"
+    },
+    "frequency": 33
+  },
+  {
+    "id": "ko-gang",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "강",
+        "script": "hang",
+        "romanization": "gang"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɐŋ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "河",
+          "en": "river",
+          "ja": "川",
+          "ko": "강"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "江 (kæwŋ)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：강 ← 江 ← 中古漢語 kæwŋ"
+    },
+    "frequency": 34
+  },
+  {
+    "id": "ko-keuda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "크다",
+        "script": "hang",
+        "romanization": "keuda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʰɯdɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "大的",
+          "en": "big",
+          "ja": "大きい",
+          "ko": "크다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *khɯ-"
+    },
+    "frequency": 35
+  },
+  {
+    "id": "ko-jagda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "작다",
+        "script": "hang",
+        "romanization": "jakda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕɐk̚tɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "小的",
+          "en": "small",
+          "ja": "小さい",
+          "ko": "작다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 36
+  },
+  {
+    "id": "ko-jota",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "좋다",
+        "script": "hang",
+        "romanization": "jota"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕotʰɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好的",
+          "en": "good",
+          "ja": "良い",
+          "ko": "좋다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 37
+  },
+  {
+    "id": "ko-nappeuda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "나쁘다",
+        "script": "hang",
+        "romanization": "nappeuda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nAp͈ɯdɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "坏的",
+          "en": "bad",
+          "ja": "悪い",
+          "ko": "나쁘다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 38
+  },
+  {
+    "id": "ko-deopda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "덥다",
+        "script": "hang",
+        "romanization": "deopda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʌp̚tɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "热的",
+          "en": "hot",
+          "ja": "暑い",
+          "ko": "덥다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 39
+  },
+  {
+    "id": "ko-chupda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "춥다",
+        "script": "hang",
+        "romanization": "chupda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕʰup̚tɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "冷的",
+          "en": "cold",
+          "ja": "寒い",
+          "ko": "춥다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 40
+  },
+  {
+    "id": "ko-saeropda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "새롭다",
+        "script": "hang",
+        "romanization": "saeropda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɛɾop̚tɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "新的",
+          "en": "new",
+          "ja": "新しい",
+          "ko": "새롭다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "새（新）+ -롭다（形容詞接尾辞）"
+    },
+    "frequency": 41
+  },
+  {
+    "id": "ko-orae-doeda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "오래되다",
+        "script": "hang",
+        "romanization": "oraedoeda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oɾɛdweɖɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "旧的/老的",
+          "en": "old",
+          "ja": "古い",
+          "ko": "오래되다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 42
+  },
+  {
+    "id": "ko-namja",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "남자",
+        "script": "hang",
+        "romanization": "namja"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nɐmdʑɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "男人",
+          "en": "man",
+          "ja": "男",
+          "ko": "남자"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "男子 (nàm tsɨ)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：남자 ← 男子"
+    },
+    "frequency": 43
+  },
+  {
+    "id": "ko-yeoja",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "여자",
+        "script": "hang",
+        "romanization": "yeoja"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jʌdʑɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "女人",
+          "en": "woman",
+          "ja": "女",
+          "ko": "여자"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "女子 (nɨʌ tsɨ)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：여자 ← 女子"
+    },
+    "frequency": 44
+  },
+  {
+    "id": "ko-ai",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "아이",
+        "script": "hang",
+        "romanization": "ai"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɐi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "孩子",
+          "en": "child",
+          "ja": "子供",
+          "ko": "아이"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *ʌi"
+    },
+    "frequency": 45
+  },
+  {
+    "id": "ko-eomeoni",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "어머니",
+        "script": "hang",
+        "romanization": "eomeoni"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʌmʌni",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "母亲",
+          "en": "mother",
+          "ja": "母",
+          "ko": "어머니"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *ʌmʌni，可能的嬰兒語起源"
+    },
+    "frequency": 46
+  },
+  {
+    "id": "ko-abeoji",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "아버지",
+        "script": "hang",
+        "romanization": "abeoji"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʌbʌtɕi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "父亲",
+          "en": "father",
+          "ja": "父",
+          "ko": "아버지"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *ʌbʌtɕi，可能的嬰兒語起源"
+    },
+    "frequency": 47
+  },
+  {
+    "id": "ko-chingu",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "친구",
+        "script": "hang",
+        "romanization": "chingu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕʰiŋɡu",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "朋友",
+          "en": "friend",
+          "ja": "友達",
+          "ko": "친구"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "朋友 (pʰin ɦɨw)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：친구 ← 親舊/朋友"
+    },
+    "frequency": 48
+  },
+  {
+    "id": "ko-hana",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "하나",
+        "script": "hang",
+        "romanization": "hana"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɐnɐ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一",
+          "en": "one",
+          "ja": "一",
+          "ko": "하나"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *hana"
+    },
+    "frequency": 49
+  },
+  {
+    "id": "ko-dul",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "둘",
+        "script": "hang",
+        "romanization": "dul"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tuɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二",
+          "en": "two",
+          "ja": "二",
+          "ko": "둘"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *tuɭ"
+    },
+    "frequency": 50
+  },
+  {
+    "id": "ko-set",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "셋",
+        "script": "hang",
+        "romanization": "set"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sʰet̚",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "三",
+          "en": "three",
+          "ja": "三",
+          "ko": "셋"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *se"
+    },
+    "frequency": 51
+  },
+  {
+    "id": "ko-ireum",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "이름",
+        "script": "hang",
+        "romanization": "ireum"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "iɾɯm",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前",
+          "ko": "이름"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *ilVm"
+    },
+    "frequency": 52
+  },
+  {
+    "id": "ko-eoneo",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "언어",
+        "script": "hang",
+        "romanization": "eoneo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʌnʌ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "语言",
+          "en": "language",
+          "ja": "言語",
+          "ko": "언어"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "言語 (ŋjon ŋɨʌ)"
+        }
+      ],
+      "cognateGroupId": "sin-language",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：언어 ← 言語"
+    },
+    "frequency": 53
+  },
+  {
+    "id": "ko-chaek",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "책",
+        "script": "hang",
+        "romanization": "chaek"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕʰɛk̚",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "书",
+          "en": "book",
+          "ja": "本",
+          "ko": "책"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "冊 (tsʁɛk)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：책 ← 冊 ← 中古漢語 tsʁɛk"
+    },
+    "frequency": 54
+  },
+  {
+    "id": "ko-eumsik",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "음식",
+        "script": "hang",
+        "romanization": "eumsik"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɯmɕik̚",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "食物",
+          "en": "food",
+          "ja": "食べ物",
+          "ko": "음식"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "飮食 (ʔim dzyik)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：음식 ← 飮食"
+    },
+    "frequency": 55
+  },
+  {
+    "id": "ko-jip",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "집",
+        "script": "hang",
+        "romanization": "jip"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕip̚",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "家",
+          "en": "house",
+          "ja": "家",
+          "ko": "집"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *cip"
+    },
+    "frequency": 56
+  },
+  {
+    "id": "ko-nal",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "날",
+        "script": "hang",
+        "romanization": "nal"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nɐɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "白天/日子",
+          "en": "day",
+          "ja": "日",
+          "ko": "날"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *nal"
+    },
+    "frequency": 57
+  },
+  {
+    "id": "ko-bam",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "밤",
+        "script": "hang",
+        "romanization": "bam"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "pɐm",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "夜晚",
+          "en": "night",
+          "ja": "夜",
+          "ko": "밤"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *pam"
+    },
+    "frequency": 58
+  },
+  {
+    "id": "ko-bap",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "밥",
+        "script": "hang",
+        "romanization": "bap"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "pAp̚",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "饭",
+          "en": "rice/meal",
+          "ja": "ご飯",
+          "ko": "밥"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "朝鮮祖語 *pap"
+    },
+    "frequency": 59
+  },
+  {
+    "id": "ko-ida",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "이다",
+        "script": "hang",
+        "romanization": "ida"
+      },
+      {
+        "text": "입니다",
+        "script": "hang",
+        "romanization": "imnida"
+      },
+      {
+        "text": "이에요",
+        "script": "hang",
+        "romanization": "ieyo"
+      },
+      {
+        "text": "예요",
+        "script": "hang",
+        "romanization": "yeyo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ida",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "是",
+          "en": "be",
+          "ja": "です",
+          "de": "sein",
+          "fr": "être",
+          "es": "ser",
+          "ko": "이다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-copula",
+      "relationType": "uncertain",
+      "notes": "Korean copula 이다"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "ko-eun",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "은",
+        "script": "hang",
+        "romanization": "eun"
+      },
+      {
+        "text": "는",
+        "script": "hang",
+        "romanization": "neun"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɯn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（主题助词）",
+          "en": "(topic marker)",
+          "ja": "（主题助詞）",
+          "de": "(Themapartikel)",
+          "fr": "(marqueur de thème)",
+          "ko": "은/는"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Korean topic particle"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "ko-i",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "이",
+        "script": "hang",
+        "romanization": "i"
+      },
+      {
+        "text": "가",
+        "script": "hang",
+        "romanization": "ga"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "i",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（主格助词）",
+          "en": "(subject marker)",
+          "ja": "（主格助詞）",
+          "de": "(Subjektpartikel)",
+          "fr": "(marqueur de sujet)",
+          "ko": "이/가"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Korean subject particle"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "ko-eul",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "을",
+        "script": "hang",
+        "romanization": "eul"
+      },
+      {
+        "text": "를",
+        "script": "hang",
+        "romanization": "reul"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɯɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（宾格助词）",
+          "en": "(object marker)",
+          "ja": "（目的格助詞）",
+          "de": "(Objektpartikel)",
+          "fr": "(marqueur d'objet)",
+          "ko": "을/를"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Korean object particle"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "ko-keopi",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "커피",
+        "script": "hang",
+        "romanization": "keopi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʰʌpʰi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "咖啡",
+          "en": "coffee",
+          "ja": "コーヒー",
+          "de": "Kaffee",
+          "fr": "café",
+          "es": "café",
+          "ko": "커피"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-coffee",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ko-eumak",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "음악",
+        "script": "hang",
+        "romanization": "eumak"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɯma̠k",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "音乐",
+          "en": "music",
+          "ja": "音楽",
+          "de": "Musik",
+          "fr": "musique",
+          "es": "música",
+          "ko": "음악"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-music",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ko-jeo",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "저",
+        "script": "hang",
+        "romanization": "jeo"
+      },
+      {
+        "text": "제",
+        "script": "hang",
+        "romanization": "je"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʃʌ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我（谦称）",
+          "en": "I (humble)",
+          "ja": "私（謙證）",
+          "de": "ich (höflich)",
+          "fr": "je (poli)",
+          "es": "yo (educado)",
+          "ko": "저"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 5
+  },
+  {
+    "id": "ko-oneul",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "오늘",
+        "script": "hang",
+        "romanization": "oneul"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oːnɯɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今天",
+          "en": "today",
+          "ja": "今日",
+          "de": "heute",
+          "fr": "aujourd’hui",
+          "es": "hoy",
+          "ko": "오늘"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ko-itda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "있다",
+        "script": "hang",
+        "romanization": "itda"
+      },
+      {
+        "text": "있어요",
+        "script": "hang",
+        "romanization": "isseoyo"
+      },
+      {
+        "text": "있습니다",
+        "script": "hang",
+        "romanization": "isseumnida"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "it̪̪t̝̠a",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "有/在",
+          "en": "exist/have",
+          "ja": "いる/ある",
+          "de": "sein/haben",
+          "fr": "être/avoir",
+          "es": "ser/estar",
+          "ko": "있다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "ko-han",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "한",
+        "script": "hang",
+        "romanization": "han"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "haːn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一/一个",
+          "en": "one",
+          "ja": "一つ",
+          "de": "ein",
+          "fr": "un",
+          "es": "un",
+          "ko": "한"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ko-annyeonghi",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "안녕히 가세요",
+        "script": "hang",
+        "romanization": "안녕히 가세요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "anɲjʌŋʰi kasejo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "再见",
+          "en": "goodbye",
+          "ja": "さようなら",
+          "de": "Auf Wiedersehen",
+          "fr": "Au revoir",
+          "es": "Adiós",
+          "ko": "안녕히 가세요",
+          "vi": "Tạm biệt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodbye",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ko-joheunachim",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "좋은 아침이에요",
+        "script": "hang",
+        "romanization": "좋은 아침이에요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "早上好",
+          "en": "good morning",
+          "ja": "おはようございます",
+          "de": "Guten Morgen",
+          "fr": "Bonjour",
+          "es": "Buenos días",
+          "ko": "좋은 아침",
+          "vi": "Chào buổi sáng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodmorning",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ko-mannaseo",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "만나서 반갑습니다",
+        "script": "hang",
+        "romanization": "만나서 반갑습니다"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "很高兴认识你",
+          "en": "Nice to meet you",
+          "ja": "はじめまして",
+          "de": "Freut mich",
+          "fr": "Enchanté",
+          "es": "Mucho gusto",
+          "ko": "만나서 반갑습니다",
+          "vi": "Rất vui được gặp bạn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-nicetomeetyou",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-jungguk",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "중국 사람",
+        "script": "hang",
+        "romanization": "중국 사람"
+      },
+      {
+        "text": "중국",
+        "script": "hang",
+        "romanization": "중국"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "中国人",
+          "en": "Chinese",
+          "ja": "中国人",
+          "de": "Chinese",
+          "fr": "chinois",
+          "es": "chino",
+          "ko": "중국 사람",
+          "vi": "người Trung Quốc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-chinese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ko-haksaeng",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "학생",
+        "script": "hang",
+        "romanization": "학생"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hak̚sɛːŋ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学生",
+          "en": "student",
+          "ja": "学生",
+          "de": "Student",
+          "fr": "étudiant",
+          "es": "estudiante",
+          "ko": "학생",
+          "vi": "sinh viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-student",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ko-ilboneo",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "일본어",
+        "script": "hang",
+        "romanization": "일본어"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ilboneo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "日语",
+          "en": "Japanese",
+          "ja": "日本語",
+          "de": "Japanisch",
+          "fr": "japonais",
+          "es": "japonés",
+          "ko": "일본어",
+          "vi": "tiếng Nhật"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-japanese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-gongbuhada",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "공부하다",
+        "script": "hang",
+        "romanization": "공부하다"
+      },
+      {
+        "text": "공부하고 있어요",
+        "script": "hang",
+        "romanization": "공부하고 있어요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学/学习",
+          "en": "learn/study",
+          "ja": "勉強する",
+          "de": "lernen",
+          "fr": "apprendre",
+          "es": "aprender",
+          "ko": "공부하다",
+          "vi": "học"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-study",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-olhae",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "올해",
+        "script": "hang",
+        "romanization": "올해"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oɭɦɛ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今年",
+          "en": "this year",
+          "ja": "今年",
+          "de": "dieses Jahr",
+          "fr": "cette année",
+          "es": "este año",
+          "ko": "올해",
+          "vi": "năm nay"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-seumul",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "스물",
+        "script": "hang",
+        "romanization": "스물"
+      },
+      {
+        "text": "스무",
+        "script": "hang",
+        "romanization": "스무"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɯmuɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二十",
+          "en": "twenty",
+          "ja": "二十",
+          "de": "zwanzig",
+          "fr": "vingt",
+          "es": "veinte",
+          "ko": "스물",
+          "vi": "hai mươi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-sal",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "살",
+        "script": "hang",
+        "romanization": "살"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "saɭ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "岁/年",
+          "en": "year/years old",
+          "ja": "歳",
+          "de": "Jahr",
+          "fr": "an",
+          "es": "año",
+          "ko": "살",
+          "vi": "tuổi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-masitda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "맛있다",
+        "script": "hang",
+        "romanization": "맛있다"
+      },
+      {
+        "text": "맛있어요",
+        "script": "hang",
+        "romanization": "맛있어요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好吃",
+          "en": "delicious",
+          "ja": "おいしい",
+          "de": "lecker",
+          "fr": "délicieux",
+          "es": "delicioso",
+          "ko": "맛있다",
+          "vi": "ngon"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-gyesanseo",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "계산서",
+        "script": "hang",
+        "romanization": "계산서"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "买单",
+          "en": "check/bill",
+          "ja": "会計",
+          "de": "Rechnung",
+          "fr": "addition",
+          "es": "cuenta",
+          "ko": "계산서",
+          "vi": "tiền"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-eolma",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "얼마",
+        "script": "hang",
+        "romanization": "얼마"
+      },
+      {
+        "text": "얼마예요",
+        "script": "hang",
+        "romanization": "얼마예요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɔɭma",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "多少",
+          "en": "how much",
+          "ja": "いくら",
+          "de": "wie viel",
+          "fr": "combien",
+          "es": "cuánto",
+          "ko": "얼마",
+          "vi": "bao nhiêu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-bissada",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "비싸다",
+        "script": "hang",
+        "romanization": "비싸다"
+      },
+      {
+        "text": "비싸요",
+        "script": "hang",
+        "romanization": "비싸요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "贵的",
+          "en": "expensive",
+          "ja": "高い",
+          "de": "teuer",
+          "fr": "cher",
+          "es": "caro",
+          "ko": "비싸다",
+          "vi": "đắt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-hada",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "하다",
+        "script": "hang",
+        "romanization": "하다"
+      },
+      {
+        "text": "할 수 있나요",
+        "script": "hang",
+        "romanization": "할 수 있나요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hada",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "可以",
+          "en": "can",
+          "ja": "できる",
+          "de": "können",
+          "fr": "pouvoir",
+          "es": "poder",
+          "ko": "할 수 있다",
+          "vi": "có thể"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-kadeu",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "카드",
+        "script": "hang",
+        "romanization": "카드"
+      },
+      {
+        "text": "카드로",
+        "script": "hang",
+        "romanization": "카드로"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʰadeu",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "卡/卡片",
+          "en": "card",
+          "ja": "カード",
+          "de": "Karte",
+          "fr": "carte",
+          "es": "tarjeta",
+          "ko": "카드",
+          "vi": "thẻ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-card",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-yeok",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "역",
+        "script": "hang",
+        "romanization": "역"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jʌk",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "车站",
+          "en": "station",
+          "ja": "駅",
+          "de": "Bahnhof",
+          "fr": "gare",
+          "es": "estación",
+          "ko": "역",
+          "vi": "nhà ga"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-eodi",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "어디",
+        "script": "hang",
+        "romanization": "어디"
+      },
+      {
+        "text": "어디에",
+        "script": "hang",
+        "romanization": "어디에"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʌdi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哪里",
+          "en": "where",
+          "ja": "どこ",
+          "de": "wo",
+          "fr": "où",
+          "es": "dónde",
+          "ko": "어디",
+          "vi": "đâu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-ttoggbaro",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "똑바로",
+        "script": "hang",
+        "romanization": "똑바로"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一直/直",
+          "en": "straight",
+          "ja": "まっすぐ",
+          "de": "geradeaus",
+          "fr": "tout droit",
+          "es": "recto",
+          "ko": "똑바로",
+          "vi": "thẳng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-dolda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "돌다",
+        "script": "hang",
+        "romanization": "돌다"
+      },
+      {
+        "text": "도세요",
+        "script": "hang",
+        "romanization": "도세요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "转",
+          "en": "turn",
+          "ja": "曲がる",
+          "de": "biegen",
+          "fr": "tourner",
+          "es": "girar",
+          "ko": "돌다",
+          "vi": "rẽ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-oenjjok",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "왼쪽",
+        "script": "hang",
+        "romanization": "왼쪽"
+      },
+      {
+        "text": "왼쪽으로",
+        "script": "hang",
+        "romanization": "왼쪽으로"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "左",
+          "en": "left",
+          "ja": "左",
+          "de": "links",
+          "fr": "gauche",
+          "es": "izquierda",
+          "ko": "왼쪽",
+          "vi": "trái"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-ibun",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "이분",
+        "script": "hang",
+        "romanization": "이분"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这/这位",
+          "en": "this",
+          "ja": "これ/この方",
+          "de": "dies",
+          "fr": "ceci",
+          "es": "este",
+          "ko": "이분",
+          "vi": "đây"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-issda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "있다",
+        "script": "hang",
+        "romanization": "있다"
+      },
+      {
+        "text": "있어요",
+        "script": "hang",
+        "romanization": "있어요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "it̚t͈a",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "有",
+          "en": "have",
+          "ja": "いる/ある",
+          "de": "haben",
+          "fr": "avoir",
+          "es": "tener",
+          "ko": "있다",
+          "vi": "có"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-have",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-du",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "두",
+        "script": "hang",
+        "romanization": "두"
+      },
+      {
+        "text": "두 명",
+        "script": "hang",
+        "romanization": "두 명"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tu",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "两",
+          "en": "two",
+          "ja": "二",
+          "de": "zwei",
+          "fr": "deux",
+          "es": "dos",
+          "ko": "두",
+          "vi": "hai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-hyeong",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "형",
+        "script": "hang",
+        "romanization": "형"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "çjʌŋ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哥哥",
+          "en": "older brother",
+          "ja": "兄",
+          "de": "Bruder",
+          "fr": "frère",
+          "es": "hermano",
+          "ko": "형",
+          "vi": "anh"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-brother",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-jigeum",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "지금",
+        "script": "hang",
+        "romanization": "지금"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕiɡɯm",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "现在",
+          "en": "now",
+          "ja": "今",
+          "de": "jetzt",
+          "fr": "maintenant",
+          "es": "ahora",
+          "ko": "지금",
+          "vi": "bây giờ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-myeotsi",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "몇 시",
+        "script": "hang",
+        "romanization": "몇 시"
+      },
+      {
+        "text": "몇 시예요",
+        "script": "hang",
+        "romanization": "몇 시예요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "几点",
+          "en": "what time",
+          "ja": "何時",
+          "de": "wie spät",
+          "fr": "quelle heure",
+          "es": "qué hora",
+          "ko": "몇 시",
+          "vi": "mấy giờ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-woryoil",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "월요일",
+        "script": "hang",
+        "romanization": "월요일"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "星期一",
+          "en": "Monday",
+          "ja": "月曜日",
+          "de": "Montag",
+          "fr": "lundi",
+          "es": "lunes",
+          "ko": "월요일",
+          "vi": "thứ Hai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-nalssi",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "날씨",
+        "script": "hang",
+        "romanization": "날씨"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "naɭɕ͈i",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天气",
+          "en": "weather",
+          "ja": "天気",
+          "de": "Wetter",
+          "fr": "temps",
+          "es": "clima",
+          "ko": "날씨",
+          "vi": "thời tiết"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-bi",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "비",
+        "script": "hang",
+        "romanization": "비"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "pi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "雨/下雨",
+          "en": "rain",
+          "ja": "雨/降る",
+          "de": "Regen/regnen",
+          "fr": "pluie/pleuvoir",
+          "es": "lluvia/llover",
+          "ko": "비",
+          "vi": "mưa"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-joahada",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "좋아하다",
+        "script": "hang",
+        "romanization": "좋아하다"
+      },
+      {
+        "text": "좋아해요",
+        "script": "hang",
+        "romanization": "좋아해요"
+      },
+      {
+        "text": "좋아하세요",
+        "script": "hang",
+        "romanization": "좋아하세요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喜欢",
+          "en": "like",
+          "ja": "好き",
+          "de": "mögen",
+          "fr": "aimer",
+          "es": "gustar",
+          "ko": "좋아하다",
+          "vi": "thích"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ko-naeil",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "내일",
+        "script": "hang",
+        "romanization": "내일"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nɛːil",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "明天",
+          "en": "tomorrow",
+          "ja": "明日",
+          "de": "morgen",
+          "fr": "demain",
+          "es": "mañana",
+          "ko": "내일",
+          "vi": "ngày mai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-jinnaeseyo",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "잘 지내세요",
+        "script": "hang",
+        "romanization": "잘 지내세요"
+      },
+      {
+        "text": "지내다",
+        "script": "hang",
+        "romanization": "지내다"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保重",
+          "en": "take care",
+          "ja": "お元気で",
+          "de": "aufpassen",
+          "fr": "prendre soin",
+          "es": "cuidar",
+          "ko": "잘 지내다",
+          "vi": "bảo trọng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-yeonrakada",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "연락하다",
+        "script": "hang",
+        "romanization": "연락하다"
+      },
+      {
+        "text": "연락해요",
+        "script": "hang",
+        "romanization": "연락해요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保持",
+          "en": "keep",
+          "ja": "連絡する",
+          "de": "bleiben",
+          "fr": "rester",
+          "es": "mantener",
+          "ko": "연락하다",
+          "vi": "giữ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-yo",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "요",
+        "script": "hang",
+        "romanization": "요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "联系",
+          "en": "contact",
+          "ja": "連絡",
+          "de": "Kontakt",
+          "fr": "contact",
+          "es": "contacto",
+          "ko": "연락",
+          "vi": "liên lạc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-jinaeda",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "지내다",
+        "script": "hang",
+        "romanization": "지내다"
+      },
+      {
+        "text": "지내세요",
+        "script": "hang",
+        "romanization": "지내세요"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "过得好",
+          "en": "well/fine",
+          "ja": "元気",
+          "de": "gut gehen",
+          "fr": "bien aller",
+          "es": "bien",
+          "ko": "지내다",
+          "vi": "khỏe"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-minsu",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "민수",
+        "script": "hang",
+        "romanization": "minsu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前",
+          "de": "Name",
+          "fr": "nom",
+          "es": "nombre",
+          "ko": "이름",
+          "vi": "tên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ko-seonsaengnim3",
+    "languageCode": "ko",
+    "writtenForms": [
+      {
+        "text": "선생님",
+        "script": "hang",
+        "romanization": "seonsaengnim"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "老师",
+          "en": "teacher",
+          "ja": "先生",
+          "de": "Lehrer",
+          "fr": "professeur",
+          "es": "profesor",
+          "ko": "선생님",
+          "vi": "giáo viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "code": "fr",
+  "version": "0.1.0",
+  "name": {
+    "zh": "法语",
+    "en": "French",
+    "ja": "フランス語"
+  },
+  "nativeName": "Français",
+  "familyId": "indo-european",
+  "groupId": "romance",
+  "scripts": [
+    {
+      "code": "latn",
+      "name": "Latin"
+    }
+  ],
+  "direction": "ltr",
+  "grammarProfile": {
+    "wordOrder": "SVO",
+    "hasCaseSystem": false,
+    "hasGenderSystem": true,
+    "tenseSystem": "past/present/future"
+  },
+  "stats": {
+    "wordCount": 113,
+    "sentenceCount": 57,
+    "sceneCount": 13
+  },
+  "dependencies": [
+    "_shared"
+  ]
+}

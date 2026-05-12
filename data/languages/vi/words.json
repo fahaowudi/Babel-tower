@@ -1,0 +1,3896 @@
+[
+  {
+    "id": "vi-xin-chao",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "xin chào",
+        "script": "latn",
+        "romanization": "xin chào"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sin cǎw",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你好",
+          "en": "hello",
+          "ja": "こんにちは",
+          "vi": "xin chào"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "請 (tsiaeng)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "xin ← 請（漢越音），chào 為本土詞"
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-cam-on",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "cảm ơn",
+        "script": "latn",
+        "romanization": "cảm ơn"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɐm ʔən",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "谢谢",
+          "en": "thank you",
+          "ja": "ありがとう",
+          "vi": "cảm ơn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "感恩 (kám ʔɨn)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢越音：cảm ơn ← 感恩"
+    },
+    "frequency": 2
+  },
+  {
+    "id": "vi-toi",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "tôi",
+        "script": "latn",
+        "romanization": "tôi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "toj",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我",
+          "en": "I",
+          "ja": "私",
+          "vi": "tôi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "越南語本土詞"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "vi-ban",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "bạn",
+        "script": "latn",
+        "romanization": "bạn"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɓan˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你",
+          "en": "you",
+          "ja": "あなた",
+          "vi": "bạn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "伴 (ban)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢越音：bạn ← 伴"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "vi-an",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "ăn",
+        "script": "latn",
+        "romanization": "ăn"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʔan˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "吃",
+          "en": "eat",
+          "ja": "食べる",
+          "vi": "ăn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "越南語本土詞，原始越語 *ʔan"
+    },
+    "frequency": 10
+  },
+  {
+    "id": "vi-uong",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "uống",
+        "script": "latn",
+        "romanization": "uống"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʔuəŋ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喝",
+          "en": "drink",
+          "ja": "飲む",
+          "vi": "uống"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 11
+  },
+  {
+    "id": "vi-ngu",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "ngủ",
+        "script": "latn",
+        "romanization": "ngủ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ŋu˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "睡觉",
+          "en": "sleep",
+          "ja": "寝る",
+          "vi": "ngủ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 12
+  },
+  {
+    "id": "vi-di",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đi",
+        "script": "latn",
+        "romanization": "đi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʔɗi˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "走/去",
+          "en": "walk/go",
+          "ja": "歩く/行く",
+          "vi": "đi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 13
+  },
+  {
+    "id": "vi-thay",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "thấy",
+        "script": "latn",
+        "romanization": "thấy"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʰaj˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "看见",
+          "en": "see",
+          "ja": "見る",
+          "vi": "thấy"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 14
+  },
+  {
+    "id": "vi-nghe",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "nghe",
+        "script": "latn",
+        "romanization": "nghe"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ŋɛ˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "听",
+          "en": "hear",
+          "ja": "聞く",
+          "vi": "nghe"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 15
+  },
+  {
+    "id": "vi-noi",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "nói",
+        "script": "latn",
+        "romanization": "nói"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nɔj˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "说",
+          "en": "say",
+          "ja": "言う",
+          "vi": "nói"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 16
+  },
+  {
+    "id": "vi-den",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đến",
+        "script": "latn",
+        "romanization": "đến"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʔɗen˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "来",
+          "en": "come",
+          "ja": "来る",
+          "vi": "đến"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 17
+  },
+  {
+    "id": "vi-cho",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "cho",
+        "script": "latn",
+        "romanization": "cho"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "cɔ˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "给",
+          "en": "give",
+          "ja": "上げる",
+          "vi": "cho"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 18
+  },
+  {
+    "id": "vi-lay",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "lấy",
+        "script": "latn",
+        "romanization": "lấy"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "lej˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "拿",
+          "en": "take",
+          "ja": "取る",
+          "vi": "lấy"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 19
+  },
+  {
+    "id": "vi-dau",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đầu",
+        "script": "latn",
+        "romanization": "đầu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʔɗɐw˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "头",
+          "en": "head",
+          "ja": "頭",
+          "vi": "đầu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "頭 (dew)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢越音：đầu ← 頭"
+    },
+    "frequency": 20
+  },
+  {
+    "id": "vi-mat",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "mắt",
+        "script": "latn",
+        "romanization": "mắt"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mat˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "眼睛",
+          "en": "eye",
+          "ja": "目",
+          "vi": "mắt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-eye",
+      "relationType": "borrowed",
+      "notes": "越南語本土詞，原始孟-越語 *mat"
+    },
+    "frequency": 21
+  },
+  {
+    "id": "vi-tai",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "tai",
+        "script": "latn",
+        "romanization": "tai"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "taj˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "耳朵",
+          "en": "ear",
+          "ja": "耳",
+          "vi": "tai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-ear",
+      "relationType": "borrowed",
+      "notes": ""
+    },
+    "frequency": 22
+  },
+  {
+    "id": "vi-mieng",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "miệng",
+        "script": "latn",
+        "romanization": "miệng"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "miəŋ˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "嘴",
+          "en": "mouth",
+          "ja": "口",
+          "vi": "miệng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 23
+  },
+  {
+    "id": "vi-tay",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "tay",
+        "script": "latn",
+        "romanization": "tay"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "taj˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "手",
+          "en": "hand",
+          "ja": "手",
+          "vi": "tay"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-west",
+      "relationType": "borrowed",
+      "notes": "越南語本土詞"
+    },
+    "frequency": 24
+  },
+  {
+    "id": "vi-chan",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "chân",
+        "script": "latn",
+        "romanization": "chân"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "cən˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "脚",
+          "en": "foot",
+          "ja": "足",
+          "vi": "chân"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 25
+  },
+  {
+    "id": "vi-mat-troi",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "mặt trời",
+        "script": "latn",
+        "romanization": "mặt trời"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mat˧˥ təj˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "太阳",
+          "en": "sun",
+          "ja": "太陽",
+          "vi": "mặt trời"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "mặt（面）+ trời（天），mặt 為漢越音 ← 面"
+    },
+    "frequency": 26
+  },
+  {
+    "id": "vi-mang-trang",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "mặt trăng",
+        "script": "latn",
+        "romanization": "mặt trăng"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mat˧˥ tɐŋ˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "月亮",
+          "en": "moon",
+          "ja": "月",
+          "vi": "mặt trăng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "mặt（面）+ trăng（月），trăng 為本土詞"
+    },
+    "frequency": 27
+  },
+  {
+    "id": "vi-nuoc",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "nước",
+        "script": "latn",
+        "romanization": "nước"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nɯək˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "水",
+          "en": "water",
+          "ja": "水",
+          "vi": "nước"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-water",
+      "relationType": "borrowed",
+      "notes": "越南語本土詞，原始越語 *nak"
+    },
+    "frequency": 28
+  },
+  {
+    "id": "vi-lua",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "lửa",
+        "script": "latn",
+        "romanization": "lửa"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "lɨə˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "火",
+          "en": "fire",
+          "ja": "火",
+          "vi": "lửa"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "越南語本土詞"
+    },
+    "frequency": 29
+  },
+  {
+    "id": "vi-dat",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đất",
+        "script": "latn",
+        "romanization": "đất"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʔɗat˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "土/地",
+          "en": "earth/soil",
+          "ja": "土",
+          "vi": "đất"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "越南語本土詞"
+    },
+    "frequency": 30
+  },
+  {
+    "id": "vi-troi",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "trời",
+        "script": "latn",
+        "romanization": "trời"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "təj˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天空",
+          "en": "sky",
+          "ja": "空",
+          "vi": "trời"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 31
+  },
+  {
+    "id": "vi-nui",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "núi",
+        "script": "latn",
+        "romanization": "núi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nui˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "山",
+          "en": "mountain",
+          "ja": "山",
+          "vi": "núi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-mountain",
+      "relationType": "borrowed",
+      "notes": "越南語本土詞"
+    },
+    "frequency": 32
+  },
+  {
+    "id": "vi-song",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "sông",
+        "script": "latn",
+        "romanization": "sông"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɐwŋ˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "河",
+          "en": "river",
+          "ja": "川",
+          "vi": "sông"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 33
+  },
+  {
+    "id": "vi-to",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "to",
+        "script": "latn",
+        "romanization": "to"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɔ˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "大的",
+          "en": "big",
+          "ja": "大きい",
+          "vi": "to"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 34
+  },
+  {
+    "id": "vi-nho",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "nhỏ",
+        "script": "latn",
+        "romanization": "nhỏ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɲɔ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "小的",
+          "en": "small",
+          "ja": "小さい",
+          "vi": "nhỏ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 35
+  },
+  {
+    "id": "vi-tot",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "tốt",
+        "script": "latn",
+        "romanization": "tốt"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tot˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好的",
+          "en": "good",
+          "ja": "良い",
+          "vi": "tốt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 36
+  },
+  {
+    "id": "vi-xau",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "xấu",
+        "script": "latn",
+        "romanization": "xấu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɐw˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "坏的/丑的",
+          "en": "bad/ugly",
+          "ja": "悪い",
+          "vi": "xấu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 37
+  },
+  {
+    "id": "vi-nong",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "nóng",
+        "script": "latn",
+        "romanization": "nóng"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nɔŋ˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "热的",
+          "en": "hot",
+          "ja": "暑い",
+          "vi": "nóng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 38
+  },
+  {
+    "id": "vi-lanh",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "lạnh",
+        "script": "latn",
+        "romanization": "lạnh"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "laɲ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "冷的",
+          "en": "cold",
+          "ja": "寒い",
+          "vi": "lạnh"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 39
+  },
+  {
+    "id": "vi-moi",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "mới",
+        "script": "latn",
+        "romanization": "mới"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "məj˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "新的",
+          "en": "new",
+          "ja": "新しい",
+          "vi": "mới"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 40
+  },
+  {
+    "id": "vi-cu",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "cũ",
+        "script": "latn",
+        "romanization": "cũ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ku˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "旧的",
+          "en": "old",
+          "ja": "古い",
+          "vi": "cũ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 41
+  },
+  {
+    "id": "vi-dan-ong",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đàn ông",
+        "script": "latn",
+        "romanization": "đàn ông"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʔɗan˨˩ ʔoŋ˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "男人",
+          "en": "man",
+          "ja": "男",
+          "vi": "đàn ông"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "đàn 為本土詞，ông 可能與漢越音翁有關"
+    },
+    "frequency": 42
+  },
+  {
+    "id": "vi-phu-nu",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "phụ nữ",
+        "script": "latn",
+        "romanization": "phụ nữ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "fu˨˩˦ nɯ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "女人",
+          "en": "woman",
+          "ja": "女",
+          "vi": "phụ nữ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "婦女 (bjuʔ nɨʌ)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢越音：phụ nữ ← 婦女"
+    },
+    "frequency": 43
+  },
+  {
+    "id": "vi-tre-em",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "trẻ em",
+        "script": "latn",
+        "romanization": "trẻ em"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʂɛ˨˩˦ ɛm˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "孩子",
+          "en": "child",
+          "ja": "子供",
+          "vi": "trẻ em"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 44
+  },
+  {
+    "id": "vi-me",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "mẹ",
+        "script": "latn",
+        "romanization": "mẹ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mɛ˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "母亲",
+          "en": "mother",
+          "ja": "母",
+          "vi": "mẹ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "嬰兒語起源，普遍的 m- 母親詞根"
+    },
+    "frequency": 45
+  },
+  {
+    "id": "vi-cha",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "cha",
+        "script": "latn",
+        "romanization": "cha"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ca˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "父亲",
+          "en": "father",
+          "ja": "父",
+          "vi": "cha"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 46
+  },
+  {
+    "id": "vi-ban-be",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "bạn bè",
+        "script": "latn",
+        "romanization": "bạn bè"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɓan˨˩ bɛ˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "朋友",
+          "en": "friend",
+          "ja": "友達",
+          "vi": "bạn bè"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "伴 (ban)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "bạn ← 伴（漢越音）"
+    },
+    "frequency": 47
+  },
+  {
+    "id": "vi-mot",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "một",
+        "script": "latn",
+        "romanization": "một"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mot˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一",
+          "en": "one",
+          "ja": "一",
+          "vi": "một"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 48
+  },
+  {
+    "id": "vi-hai",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "hai",
+        "script": "latn",
+        "romanization": "hai"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "haj˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二",
+          "en": "two",
+          "ja": "二",
+          "vi": "hai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 49
+  },
+  {
+    "id": "vi-ba-num",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "ba",
+        "script": "latn",
+        "romanization": "ba"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ba˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "三",
+          "en": "three",
+          "ja": "三",
+          "vi": "ba"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 50
+  },
+  {
+    "id": "vi-ten",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "tên",
+        "script": "latn",
+        "romanization": "tên"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ten˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前",
+          "vi": "tên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 51
+  },
+  {
+    "id": "vi-ngon-ngu",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "ngôn ngữ",
+        "script": "latn",
+        "romanization": "ngôn ngữ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ŋon˧˧ ŋɯ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "语言",
+          "en": "language",
+          "ja": "言語",
+          "vi": "ngôn ngữ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "言語 (ŋjon ŋɨʌ)"
+        }
+      ],
+      "cognateGroupId": "sin-language",
+      "relationType": "borrowed",
+      "notes": "漢越音：ngôn ngữ ← 言語"
+    },
+    "frequency": 52
+  },
+  {
+    "id": "vi-sach",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "sách",
+        "script": "latn",
+        "romanization": "sách"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sak˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "书",
+          "en": "book",
+          "ja": "本",
+          "vi": "sách"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "冊 (tsʁɛk)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢越音：sách ← 冊"
+    },
+    "frequency": 53
+  },
+  {
+    "id": "vi-do-an",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đồ ăn",
+        "script": "latn",
+        "romanization": "đồ ăn"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʔɗo˧ ʔan˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "食物",
+          "en": "food",
+          "ja": "食べ物",
+          "vi": "đồ ăn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "đồ 可能與漢越音（塗/圖）有關"
+    },
+    "frequency": 54
+  },
+  {
+    "id": "vi-nha",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "nhà",
+        "script": "latn",
+        "romanization": "nhà"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɲa˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "家",
+          "en": "house",
+          "ja": "家",
+          "vi": "nhà"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "越南語本土詞"
+    },
+    "frequency": 55
+  },
+  {
+    "id": "vi-ngay",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "ngày",
+        "script": "latn",
+        "romanization": "ngày"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ŋaj˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "白天/日子",
+          "en": "day",
+          "ja": "日",
+          "vi": "ngày"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 56
+  },
+  {
+    "id": "vi-dem",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đêm",
+        "script": "latn",
+        "romanization": "đêm"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʔɗem˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "夜晚",
+          "en": "night",
+          "ja": "夜",
+          "vi": "đêm"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 57
+  },
+  {
+    "id": "vi-com",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "cơm",
+        "script": "latn",
+        "romanization": "cơm"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kəm˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "饭",
+          "en": "rice/meal",
+          "ja": "ご飯",
+          "vi": "cơm"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "越南語本土詞"
+    },
+    "frequency": 58
+  },
+  {
+    "id": "vi-la",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "là",
+        "script": "latn",
+        "romanization": "là"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "laː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "是",
+          "en": "be",
+          "ja": "です",
+          "de": "sein",
+          "fr": "être",
+          "es": "ser",
+          "ko": "이다",
+          "vi": "là"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-copula",
+      "relationType": "uncertain",
+      "notes": "Vietnamese copula là"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "vi-muon",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "muốn",
+        "script": "latn",
+        "romanization": "muốn"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "m̠ʍ̨̛̀n",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "想要",
+          "en": "want",
+          "ja": "欲しい",
+          "de": "wollen",
+          "fr": "vouloir",
+          "es": "querer",
+          "ko": "원하다",
+          "vi": "muốn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "vi-thich",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "thích",
+        "script": "latn",
+        "romanization": "thích"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʰiķ˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喜欢",
+          "en": "like",
+          "ja": "好き",
+          "de": "mögen",
+          "fr": "aimer",
+          "es": "gustar",
+          "ko": "좋아하다",
+          "vi": "thích"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "vi-nay",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "này",
+        "script": "latn",
+        "romanization": "này"
+      },
+      {
+        "text": "Cái này",
+        "script": "latn",
+        "romanization": "Cái này"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nâj",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这",
+          "en": "this",
+          "ja": "これ",
+          "de": "dies",
+          "fr": "ceci",
+          "es": "esto",
+          "ko": "이것",
+          "vi": "này"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "vi-tambiet",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Tạm biệt",
+        "script": "latn",
+        "romanization": "Tạm biệt"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "təːm˨˩ bjəːt˧˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "再见",
+          "en": "goodbye",
+          "ja": "さようなら",
+          "de": "Auf Wiedersehen",
+          "fr": "Au revoir",
+          "es": "Adiós",
+          "ko": "안녕히 가세요",
+          "vi": "Tạm biệt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodbye",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "vi-chaobuoisang",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Chào buổi sáng",
+        "script": "latn",
+        "romanization": "Chào buổi sáng"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "caːw˧˩ buəj˧˩˧ saŋ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "早上好",
+          "en": "good morning",
+          "ja": "おはようございます",
+          "de": "Guten Morgen",
+          "fr": "Bonjour",
+          "es": "Buenos días",
+          "ko": "좋은 아침",
+          "vi": "Chào buổi sáng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodmorning",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "vi-ratvuiduocgap",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Rất vui được gặp bạn",
+        "script": "latn",
+        "romanization": "Rất vui được gặp bạn"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "很高兴认识你",
+          "en": "Nice to meet you",
+          "ja": "はじめまして",
+          "de": "Freut mich",
+          "fr": "Enchanté",
+          "es": "Mucho gusto",
+          "ko": "만나서 반갑습니다",
+          "vi": "Rất vui được gặp bạn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-nicetomeetyou",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-trungquoc",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "người Trung Quốc",
+        "script": "latn",
+        "romanization": "người Trung Quốc"
+      },
+      {
+        "text": "Trung Quốc",
+        "script": "latn",
+        "romanization": "Trung Quốc"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "中国人",
+          "en": "Chinese",
+          "ja": "中国人",
+          "de": "Chinese",
+          "fr": "chinois",
+          "es": "chino",
+          "ko": "중국 사람",
+          "vi": "người Trung Quốc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-chinese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "vi-sinhvien",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "sinh viên",
+        "script": "latn",
+        "romanization": "sinh viên"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "siŋ vjən",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学生",
+          "en": "student",
+          "ja": "学生",
+          "de": "Student",
+          "fr": "étudiant",
+          "es": "estudiante",
+          "ko": "학생",
+          "vi": "sinh viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-student",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "vi-tiengnhat",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "tiếng Nhật",
+        "script": "latn",
+        "romanization": "tiếng Nhật"
+      },
+      {
+        "text": "Nhật",
+        "script": "latn",
+        "romanization": "Nhật"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "日语",
+          "en": "Japanese",
+          "ja": "日本語",
+          "de": "Japanisch",
+          "fr": "japonais",
+          "es": "japonés",
+          "ko": "일본어",
+          "vi": "tiếng Nhật"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-japanese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-hoc",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "học",
+        "script": "latn",
+        "romanization": "học"
+      },
+      {
+        "text": "đang học",
+        "script": "latn",
+        "romanization": "đang học"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɔk̚",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学/学习",
+          "en": "learn/study",
+          "ja": "勉強する",
+          "de": "lernen",
+          "fr": "apprendre",
+          "es": "aprender",
+          "ko": "공부하다",
+          "vi": "học"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-study",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-namnay",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "năm nay",
+        "script": "latn",
+        "romanization": "năm nay"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今年",
+          "en": "this year",
+          "ja": "今年",
+          "de": "dieses Jahr",
+          "fr": "cette année",
+          "es": "este año",
+          "ko": "올해",
+          "vi": "năm nay"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-haimuoi",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "hai mươi",
+        "script": "latn",
+        "romanization": "hai mươi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "haːj mɯəj",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二十",
+          "en": "twenty",
+          "ja": "二十",
+          "de": "zwanzig",
+          "fr": "vingt",
+          "es": "veinte",
+          "ko": "스물",
+          "vi": "hai mươi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-tuoi",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "tuổi",
+        "script": "latn",
+        "romanization": "tuổi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "twəj",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "岁/年",
+          "en": "year/years old",
+          "ja": "歳",
+          "de": "Jahr",
+          "fr": "an",
+          "es": "año",
+          "ko": "살",
+          "vi": "tuổi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-tinh",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Tính",
+        "script": "latn",
+        "romanization": "Tính"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "请",
+          "en": "please",
+          "ja": "ください",
+          "de": "bitte",
+          "fr": "s'il vous plaît",
+          "es": "por favor",
+          "ko": "주세요",
+          "vi": "làm ơn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "vi-ngon",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "ngon",
+        "script": "latn",
+        "romanization": "ngon"
+      },
+      {
+        "text": "rất ngon",
+        "script": "latn",
+        "romanization": "rất ngon"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ŋon",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好吃",
+          "en": "delicious",
+          "ja": "おいしい",
+          "de": "lecker",
+          "fr": "délicieux",
+          "es": "delicioso",
+          "ko": "맛있다",
+          "vi": "ngon"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-tien",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "tiền",
+        "script": "latn",
+        "romanization": "tiền"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tjən",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "买单",
+          "en": "check/bill",
+          "ja": "会計",
+          "de": "Rechnung",
+          "fr": "addition",
+          "es": "cuenta",
+          "ko": "계산서",
+          "vi": "tiền"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-caphem",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "cà phê",
+        "script": "latn",
+        "romanization": "cà phê"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ka fe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "咖啡",
+          "en": "coffee",
+          "ja": "コーヒー",
+          "de": "Kaffee",
+          "fr": "café",
+          "es": "café",
+          "ko": "커피",
+          "vi": "cà phê"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-coffee",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-baonhieu",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "bao nhiêu",
+        "script": "latn",
+        "romanization": "bao nhiêu"
+      },
+      {
+        "text": "bao nhiêu tiền",
+        "script": "latn",
+        "romanization": "bao nhiêu tiền"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "多少",
+          "en": "how much",
+          "ja": "いくら",
+          "de": "wie viel",
+          "fr": "combien",
+          "es": "cuánto",
+          "ko": "얼마",
+          "vi": "bao nhiêu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-cothe",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Có thể",
+        "script": "latn",
+        "romanization": "Có thể"
+      },
+      {
+        "text": "có thể",
+        "script": "latn",
+        "romanization": "có thể"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɔ the",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "可以",
+          "en": "can",
+          "ja": "できる",
+          "de": "können",
+          "fr": "pouvoir",
+          "es": "poder",
+          "ko": "할 수 있다",
+          "vi": "có thể"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-the",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "thẻ",
+        "script": "latn",
+        "romanization": "thẻ"
+      },
+      {
+        "text": "thanh toán bằng thẻ",
+        "script": "latn",
+        "romanization": "thanh toán bằng thẻ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "卡/卡片",
+          "en": "card",
+          "ja": "カード",
+          "de": "Karte",
+          "fr": "carte",
+          "es": "tarjeta",
+          "ko": "카드",
+          "vi": "thẻ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-card",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-nhaga",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Nhà ga",
+        "script": "latn",
+        "romanization": "Nhà ga"
+      },
+      {
+        "text": "ga",
+        "script": "latn",
+        "romanization": "ga"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "车站",
+          "en": "station",
+          "ja": "駅",
+          "de": "Bahnhof",
+          "fr": "gare",
+          "es": "estación",
+          "ko": "역",
+          "vi": "nhà ga"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-thang",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "thẳng",
+        "script": "latn",
+        "romanization": "thẳng"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "thaŋ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一直/直",
+          "en": "straight",
+          "ja": "まっすぐ",
+          "de": "geradeaus",
+          "fr": "tout droit",
+          "es": "recto",
+          "ko": "똑바로",
+          "vi": "thẳng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-re",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Rẽ",
+        "script": "latn",
+        "romanization": "Rẽ"
+      },
+      {
+        "text": "rẽ",
+        "script": "latn",
+        "romanization": "rẽ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "rɛ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "转",
+          "en": "turn",
+          "ja": "曲がる",
+          "de": "biegen",
+          "fr": "tourner",
+          "es": "girar",
+          "ko": "돌다",
+          "vi": "rẽ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-trai",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "trái",
+        "script": "latn",
+        "romanization": "trái"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɹaːj",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "左",
+          "en": "left",
+          "ja": "左",
+          "de": "links",
+          "fr": "gauche",
+          "es": "izquierda",
+          "ko": "왼쪽",
+          "vi": "trái"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-day",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Đây",
+        "script": "latn",
+        "romanization": "Đây"
+      },
+      {
+        "text": "đây",
+        "script": "latn",
+        "romanization": "đây"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɗəj",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这/这位",
+          "en": "this",
+          "ja": "これ/この方",
+          "de": "dies",
+          "fr": "ceci",
+          "es": "este",
+          "ko": "이분",
+          "vi": "đây"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-co2",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "có",
+        "script": "latn",
+        "romanization": "có"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɔ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "有",
+          "en": "have",
+          "ja": "いる/ある",
+          "de": "haben",
+          "fr": "avoir",
+          "es": "tener",
+          "ko": "있다",
+          "vi": "có"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-have",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-anh",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "người anh",
+        "script": "latn",
+        "romanization": "người anh"
+      },
+      {
+        "text": "anh",
+        "script": "latn",
+        "romanization": "anh"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aɲ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哥哥",
+          "en": "older brother",
+          "ja": "兄",
+          "de": "Bruder",
+          "fr": "frère",
+          "es": "hermano",
+          "ko": "형",
+          "vi": "anh"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-brother",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-bo",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Bố",
+        "script": "latn",
+        "romanization": "Bố"
+      },
+      {
+        "text": "bố",
+        "script": "latn",
+        "romanization": "bố"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "bɔ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "爸爸",
+          "en": "father",
+          "ja": "父",
+          "de": "Vater",
+          "fr": "père",
+          "es": "padre",
+          "ko": "아버지",
+          "vi": "bố"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-baygio",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Bây giờ",
+        "script": "latn",
+        "romanization": "Bây giờ"
+      },
+      {
+        "text": "bây giờ",
+        "script": "latn",
+        "romanization": "bây giờ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "现在",
+          "en": "now",
+          "ja": "今",
+          "de": "jetzt",
+          "fr": "maintenant",
+          "es": "ahora",
+          "ko": "지금",
+          "vi": "bây giờ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-maygio",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "mấy giờ",
+        "script": "latn",
+        "romanization": "mấy giờ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "几点",
+          "en": "what time",
+          "ja": "何時",
+          "de": "wie spät",
+          "fr": "quelle heure",
+          "es": "qué hora",
+          "ko": "몇 시",
+          "vi": "mấy giờ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-thuhai",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "thứ Hai",
+        "script": "latn",
+        "romanization": "thứ Hai"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "星期一",
+          "en": "Monday",
+          "ja": "月曜日",
+          "de": "Montag",
+          "fr": "lundi",
+          "es": "lunes",
+          "ko": "월요일",
+          "vi": "thứ Hai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-thoitiet",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "thời tiết",
+        "script": "latn",
+        "romanization": "thời tiết"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天气",
+          "en": "weather",
+          "ja": "天気",
+          "de": "Wetter",
+          "fr": "temps",
+          "es": "clima",
+          "ko": "날씨",
+          "vi": "thời tiết"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-dep",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đẹp",
+        "script": "latn",
+        "romanization": "đẹp"
+      },
+      {
+        "text": "rất đẹp",
+        "script": "latn",
+        "romanization": "rất đẹp"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɗep",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好/漂亮",
+          "en": "nice/beautiful",
+          "ja": "いい",
+          "de": "schön",
+          "fr": "beau",
+          "es": "bonito",
+          "ko": "좋다",
+          "vi": "đẹp"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-mua",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "mưa",
+        "script": "latn",
+        "romanization": "mưa"
+      },
+      {
+        "text": "mưa rồi",
+        "script": "latn",
+        "romanization": "mưa rồi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mɯə",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "雨/下雨",
+          "en": "rain",
+          "ja": "雨/降る",
+          "de": "Regen/regnen",
+          "fr": "pluie/pleuvoir",
+          "es": "lluvia/llover",
+          "ko": "비",
+          "vi": "mưa"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-amnhac",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "âm nhạc",
+        "script": "latn",
+        "romanization": "âm nhạc"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "音乐",
+          "en": "music",
+          "ja": "音楽",
+          "de": "Musik",
+          "fr": "musique",
+          "es": "música",
+          "ko": "음악",
+          "vi": "âm nhạc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-music",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-ngaymai",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "ngày mai",
+        "script": "latn",
+        "romanization": "ngày mai"
+      },
+      {
+        "text": "mai",
+        "script": "latn",
+        "romanization": "mai"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "明天",
+          "en": "tomorrow",
+          "ja": "明日",
+          "de": "morgen",
+          "fr": "demain",
+          "es": "mañana",
+          "ko": "내일",
+          "vi": "ngày mai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-baotrung",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Bảo trọng",
+        "script": "latn",
+        "romanization": "Bảo trọng"
+      },
+      {
+        "text": "bảo trọng",
+        "script": "latn",
+        "romanization": "bảo trọng"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保重",
+          "en": "take care",
+          "ja": "お元気で",
+          "de": "aufpassen",
+          "fr": "prendre soin",
+          "es": "cuidar",
+          "ko": "잘 지내다",
+          "vi": "bảo trọng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-chucmayman",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Chúc may mắn",
+        "script": "latn",
+        "romanization": "Chúc may mắn"
+      },
+      {
+        "text": "chúc",
+        "script": "latn",
+        "romanization": "chúc"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一路平安",
+          "en": "safe trip",
+          "ja": "気をつけて",
+          "de": "Gute Reise",
+          "fr": "Bon voyage",
+          "es": "Buen viaje",
+          "ko": "안전하게 가세요",
+          "vi": "Chúc may mắn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-giu",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Giữ",
+        "script": "latn",
+        "romanization": "Giữ"
+      },
+      {
+        "text": "giữ",
+        "script": "latn",
+        "romanization": "giữ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保持",
+          "en": "keep",
+          "ja": "連絡する",
+          "de": "bleiben",
+          "fr": "rester",
+          "es": "mantener",
+          "ko": "연락하다",
+          "vi": "giữ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-lienlac",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "liên lạc",
+        "script": "latn",
+        "romanization": "liên lạc"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "联系",
+          "en": "contact",
+          "ja": "連絡",
+          "de": "Kontakt",
+          "fr": "contact",
+          "es": "contacto",
+          "ko": "연락",
+          "vi": "liên lạc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-gap",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "gặp",
+        "script": "latn",
+        "romanization": "gặp"
+      },
+      {
+        "text": "gặp lại",
+        "script": "latn",
+        "romanization": "gặp lại"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡəp",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "见/再见",
+          "en": "see",
+          "ja": "また",
+          "de": "bis",
+          "fr": "à",
+          "es": "hasta",
+          "ko": "보다",
+          "vi": "gặp"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-khoe",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "khỏe",
+        "script": "latn",
+        "romanization": "khỏe"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʰwɛ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "过得好",
+          "en": "well/fine",
+          "ja": "元気",
+          "de": "gut gehen",
+          "fr": "bien aller",
+          "es": "bien",
+          "ko": "지내다",
+          "vi": "khỏe"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-homnay",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Hôm nay",
+        "script": "latn",
+        "romanization": "Hôm nay"
+      },
+      {
+        "text": "hôm nay",
+        "script": "latn",
+        "romanization": "hôm nay"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今天",
+          "en": "today",
+          "ja": "今日",
+          "de": "heute",
+          "fr": "aujourd'hui",
+          "es": "hoy",
+          "ko": "오늘",
+          "vi": "hôm nay"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-minh2",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "Minh",
+        "script": "latn",
+        "romanization": "Minh"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前",
+          "de": "Name",
+          "fr": "nom",
+          "es": "nombre",
+          "ko": "이름",
+          "vi": "tên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "vi-dat3",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đắt",
+        "script": "latn",
+        "romanization": "đắt"
+      },
+      {
+        "text": "Đắt quá",
+        "script": "latn",
+        "romanization": "Đắt quá"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "贵",
+          "en": "expensive",
+          "ja": "高い",
+          "de": "teuer",
+          "fr": "cher",
+          "es": "caro",
+          "ko": "비싸다",
+          "vi": "đắt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "vi-dau3",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "đâu",
+        "script": "latn",
+        "romanization": "đâu"
+      },
+      {
+        "text": "ở đâu",
+        "script": "latn",
+        "romanization": "ở đâu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哪里",
+          "en": "where",
+          "ja": "どこ",
+          "de": "wo",
+          "fr": "où",
+          "es": "dónde",
+          "ko": "어디",
+          "vi": "đâu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "vi-giaovien3",
+    "languageCode": "vi",
+    "writtenForms": [
+      {
+        "text": "giáo viên",
+        "script": "latn",
+        "romanization": "giáo viên"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "老师",
+          "en": "teacher",
+          "ja": "先生",
+          "de": "Lehrer",
+          "fr": "professeur",
+          "es": "profesor",
+          "ko": "선생님",
+          "vi": "giáo viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  }
+]

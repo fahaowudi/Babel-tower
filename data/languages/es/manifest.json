@@ -1,0 +1,33 @@
+{
+  "code": "es",
+  "version": "0.1.0",
+  "name": {
+    "zh": "西班牙语",
+    "en": "Spanish",
+    "ja": "スペイン語"
+  },
+  "nativeName": "Español",
+  "familyId": "indo-european",
+  "groupId": "romance",
+  "scripts": [
+    {
+      "code": "latn",
+      "name": "Latin"
+    }
+  ],
+  "direction": "ltr",
+  "grammarProfile": {
+    "wordOrder": "SVO",
+    "hasCaseSystem": false,
+    "hasGenderSystem": true,
+    "tenseSystem": "past/present/future"
+  },
+  "stats": {
+    "wordCount": 98,
+    "sentenceCount": 57,
+    "sceneCount": 13
+  },
+  "dependencies": [
+    "_shared"
+  ]
+}

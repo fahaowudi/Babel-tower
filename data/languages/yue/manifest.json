@@ -1,0 +1,43 @@
+{
+  "code": "yue",
+  "version": "1.0.0",
+  "name": {
+    "zh": "粤语",
+    "en": "Cantonese",
+    "ja": "広東語",
+    "ko": "광둥어",
+    "de": "Kantonesisch",
+    "fr": "Cantonais",
+    "es": "Cantonés",
+    "vi": "Tiếng Quảng Đông",
+    "yue": "粵語"
+  },
+  "nativeName": "粵語",
+  "familyId": "sinosphere",
+  "groupId": "chinese-dialects",
+  "scripts": [
+    {
+      "code": "hant",
+      "name": "繁體字"
+    },
+    {
+      "code": "jyutping",
+      "name": "粵拼"
+    }
+  ],
+  "direction": "ltr",
+  "grammarProfile": {
+    "wordOrder": "SVO",
+    "hasCaseSystem": false,
+    "hasGenderSystem": false,
+    "tenseSystem": "particles (咗/緊/過)"
+  },
+  "stats": {
+    "wordCount": 100,
+    "sentenceCount": 57,
+    "sceneCount": 13
+  },
+  "dependencies": [
+    "_shared"
+  ]
+}

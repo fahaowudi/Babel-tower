@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Sentences Array",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "sceneId", "translations", "alignmentGroups", "audioUrls"],
+    "properties": {
+      "id": { "type": "string" },
+      "sceneId": { "type": "string" },
+      "translations": {
+        "type": "object",
+        "additionalProperties": { "type": "string" }
+      },
+      "alignmentGroups": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["groupId", "role", "words"],
+          "properties": {
+            "groupId": { "type": "integer" },
+            "role": { "type": "string" },
+            "words": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "required": ["text"],
+                "properties": {
+                  "text": { "type": "string" },
+                  "lemma": { "type": "string" }
+                }
+              }
+            }
+          }
+        }
+      },
+      "audioUrls": {
+        "type": "object",
+        "additionalProperties": { "type": "string" }
+      }
+    }
+  }
+}

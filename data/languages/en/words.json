@@ -1,0 +1,4450 @@
+[
+  {
+    "id": "en-hello",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "hello",
+        "script": "latn",
+        "romanization": "hello"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "həˈloʊ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你好",
+          "en": "hello",
+          "ja": "こんにちは"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-thank-you",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "thank you",
+        "script": "latn",
+        "romanization": "thank you"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "θæŋk juː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "谢谢",
+          "en": "thank you",
+          "ja": "ありがとう"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*tóng-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *tong- → Proto-Germanic *þankaz → Old English þanc"
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-i",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "I",
+        "script": "latn",
+        "romanization": "I"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我",
+          "en": "I",
+          "ja": "私"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*eǵh₂"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *eǵh₂ → Proto-Germanic *ik → Old English ic"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-you",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "you",
+        "script": "latn",
+        "romanization": "you"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "juː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你",
+          "en": "you",
+          "ja": "あなた"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*yū"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *yū → Proto-Germanic *jūz → Old English ēow (oblique), þū (nominative)"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "en-he",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "he",
+        "script": "latn",
+        "romanization": "he"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hiː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "他",
+          "en": "he",
+          "ja": "彼"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*key-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *key- → Proto-Germanic *hiz → Old English hē"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "en-she",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "she",
+        "script": "latn",
+        "romanization": "she"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʃiː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "她",
+          "en": "she",
+          "ja": "彼女"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Old English hēo; 現代形式可能來自中古英語的指示代詞變體"
+    },
+    "frequency": 6
+  },
+  {
+    "id": "en-we",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "we",
+        "script": "latn",
+        "romanization": "we"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wiː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我们",
+          "en": "we",
+          "ja": "我々"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*wey-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *wey- → Proto-Germanic *wīz → Old English wē"
+    },
+    "frequency": 7
+  },
+  {
+    "id": "en-they",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "they",
+        "script": "latn",
+        "romanization": "they"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ðeɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "他们",
+          "en": "they",
+          "ja": "彼ら"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "借自古諾斯語 þeir ← PIE *to-（指示代詞）"
+    },
+    "frequency": 8
+  },
+  {
+    "id": "en-this",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "this",
+        "script": "latn",
+        "romanization": "this"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ðɪs",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这个",
+          "en": "this",
+          "ja": "これ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*to-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *to- → Proto-Germanic *þat- → Old English þis"
+    },
+    "frequency": 9
+  },
+  {
+    "id": "en-that",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "that",
+        "script": "latn",
+        "romanization": "that"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ðæt",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "那个",
+          "en": "that",
+          "ja": "それ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*to-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *to- → Proto-Germanic *þat → Old English þæt"
+    },
+    "frequency": 10
+  },
+  {
+    "id": "en-eat",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "eat",
+        "script": "latn",
+        "romanization": "eat"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "iːt",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "吃",
+          "en": "eat",
+          "ja": "食べる"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₁ed-"
+        }
+      ],
+      "cognateGroupId": "cog-eat",
+      "relationType": "cognate",
+      "notes": "PIE *h₁ed- → Proto-Germanic *etaną → Old English etan"
+    },
+    "frequency": 11
+  },
+  {
+    "id": "en-drink",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "drink",
+        "script": "latn",
+        "romanization": "drink"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "drɪŋk",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喝",
+          "en": "drink",
+          "ja": "飲む"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*dʰregʰ-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *dʰregʰ- → Proto-Germanic *drinkaną → Old English drincan"
+    },
+    "frequency": 12
+  },
+  {
+    "id": "en-sleep",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "sleep",
+        "script": "latn",
+        "romanization": "sleep"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sliːp",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "睡觉",
+          "en": "sleep",
+          "ja": "寝る"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*sleb-"
+        }
+      ],
+      "cognateGroupId": "cog-sleep",
+      "relationType": "cognate",
+      "notes": "PIE *sleb- → Proto-Germanic *slēpaną → Old English slǣpan"
+    },
+    "frequency": 13
+  },
+  {
+    "id": "en-walk",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "walk",
+        "script": "latn",
+        "romanization": "walk"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wɔːk",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "走路",
+          "en": "walk",
+          "ja": "歩く"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "古諾斯語 valka（捲/滾），原始意義不確定"
+    },
+    "frequency": 14
+  },
+  {
+    "id": "en-see",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "see",
+        "script": "latn",
+        "romanization": "see"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "siː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "看",
+          "en": "see",
+          "ja": "見る"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*sekʷ-"
+        }
+      ],
+      "cognateGroupId": "cog-see",
+      "relationType": "cognate",
+      "notes": "PIE *sekʷ- → Proto-Germanic *sehwaną → Old English sēon"
+    },
+    "frequency": 15
+  },
+  {
+    "id": "en-hear",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "hear",
+        "script": "latn",
+        "romanization": "hear"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɪr",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "听",
+          "en": "hear",
+          "ja": "聞く"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₂ḱous-"
+        }
+      ],
+      "cognateGroupId": "cog-hear",
+      "relationType": "cognate",
+      "notes": "PIE *h₂ḱous- → Proto-Germanic *hauzjaną → Old English hīeran"
+    },
+    "frequency": 16
+  },
+  {
+    "id": "en-say",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "say",
+        "script": "latn",
+        "romanization": "say"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "seɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "说",
+          "en": "say",
+          "ja": "言う"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*sekʷ-"
+        }
+      ],
+      "cognateGroupId": "cog-speak",
+      "relationType": "cognate",
+      "notes": "PIE *sekʷ- → Proto-Germanic *sagjaną → Old English secgan"
+    },
+    "frequency": 17
+  },
+  {
+    "id": "en-come",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "come",
+        "script": "latn",
+        "romanization": "come"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʌm",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "来",
+          "en": "come",
+          "ja": "来る"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "古諾斯語 koma; PIE *gʷem- 的可能後代"
+    },
+    "frequency": 18
+  },
+  {
+    "id": "en-go",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "go",
+        "script": "latn",
+        "romanization": "go"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡoʊ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "去",
+          "en": "go",
+          "ja": "行く"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cog-walk",
+      "relationType": "cognate",
+      "notes": "PIE 詞源不確定；Proto-Germanic *gāną → Old English gān"
+    },
+    "frequency": 19
+  },
+  {
+    "id": "en-give",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "give",
+        "script": "latn",
+        "romanization": "give"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡɪv",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "给",
+          "en": "give",
+          "ja": "上げる"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*ɡʰabh-"
+        }
+      ],
+      "cognateGroupId": "cog-give",
+      "relationType": "cognate",
+      "notes": "借自古諾斯語 gefa ← PIE *ɡʰabh- → Proto-Germanic *gebaną"
+    },
+    "frequency": 20
+  },
+  {
+    "id": "en-take",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "take",
+        "script": "latn",
+        "romanization": "take"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "teɪk",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "拿",
+          "en": "take",
+          "ja": "取る"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "借自古諾斯語 taka ← Proto-Germanic *tēkaną"
+    },
+    "frequency": 21
+  },
+  {
+    "id": "en-head",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "head",
+        "script": "latn",
+        "romanization": "head"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɛd",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "头",
+          "en": "head",
+          "ja": "頭"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*kaput-"
+        }
+      ],
+      "cognateGroupId": "cog-head",
+      "relationType": "cognate",
+      "notes": "PIE *kaput- → Proto-Germanic *haubidą → Old English hēafod"
+    },
+    "frequency": 22
+  },
+  {
+    "id": "en-eye",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "eye",
+        "script": "latn",
+        "romanization": "eye"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "眼睛",
+          "en": "eye",
+          "ja": "目"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₃ekʷ-"
+        }
+      ],
+      "cognateGroupId": "cog-eye",
+      "relationType": "cognate",
+      "notes": "PIE *h₃okʷ- → Proto-Germanic *augō → Old English ēaġe"
+    },
+    "frequency": 23
+  },
+  {
+    "id": "en-ear",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "ear",
+        "script": "latn",
+        "romanization": "ear"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɪr",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "耳朵",
+          "en": "ear",
+          "ja": "耳"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₂ḱous-"
+        }
+      ],
+      "cognateGroupId": "cog-ear",
+      "relationType": "cognate",
+      "notes": "PIE *h₂ows- → Proto-Germanic *ausō → Old English ēare"
+    },
+    "frequency": 24
+  },
+  {
+    "id": "en-mouth",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "mouth",
+        "script": "latn",
+        "romanization": "mouth"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "maʊθ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "嘴",
+          "en": "mouth",
+          "ja": "口"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*men-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *men- → Proto-Germanic *munþaz → Old English mūþ"
+    },
+    "frequency": 25
+  },
+  {
+    "id": "en-hand",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "hand",
+        "script": "latn",
+        "romanization": "hand"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hænd",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "手",
+          "en": "hand",
+          "ja": "手"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*ḱoman-"
+        }
+      ],
+      "cognateGroupId": "cog-hand",
+      "relationType": "cognate",
+      "notes": "PIE *ḱoman-? → Proto-Germanic *handuz → Old English hand"
+    },
+    "frequency": 26
+  },
+  {
+    "id": "en-foot",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "foot",
+        "script": "latn",
+        "romanization": "foot"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "fʊt",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "脚",
+          "en": "foot",
+          "ja": "足"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*pṓds"
+        }
+      ],
+      "cognateGroupId": "cog-foot",
+      "relationType": "cognate",
+      "notes": "PIE *pṓds → Proto-Germanic *fōts → Old English fōt"
+    },
+    "frequency": 27
+  },
+  {
+    "id": "en-sun",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "sun",
+        "script": "latn",
+        "romanization": "sun"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sʌn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "太阳",
+          "en": "sun",
+          "ja": "太陽"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*sóh₂wl̥"
+        }
+      ],
+      "cognateGroupId": "cog-sun",
+      "relationType": "cognate",
+      "notes": "PIE *sóh₂wl̥ → Proto-Germanic *sōną → Old English sunne"
+    },
+    "frequency": 28
+  },
+  {
+    "id": "en-moon",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "moon",
+        "script": "latn",
+        "romanization": "moon"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "muːn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "月亮",
+          "en": "moon",
+          "ja": "月"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*mḗh₁n̥s"
+        }
+      ],
+      "cognateGroupId": "cog-moon",
+      "relationType": "cognate",
+      "notes": "PIE *mḗh₁n̥s → Proto-Germanic *mēnō → Old English mōna"
+    },
+    "frequency": 29
+  },
+  {
+    "id": "en-water",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "water",
+        "script": "latn",
+        "romanization": "water"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈwɔːtər",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "水",
+          "en": "water",
+          "ja": "水"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*wódr̥"
+        }
+      ],
+      "cognateGroupId": "cog-water",
+      "relationType": "cognate",
+      "notes": "PIE *wódr̥ → Proto-Germanic *watōr → Old English wæter"
+    },
+    "frequency": 30
+  },
+  {
+    "id": "en-fire",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "fire",
+        "script": "latn",
+        "romanization": "fire"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈfaɪər",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "火",
+          "en": "fire",
+          "ja": "火"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*péh₂ur"
+        }
+      ],
+      "cognateGroupId": "cog-fire",
+      "relationType": "cognate",
+      "notes": "PIE *péh₂ur → Proto-Germanic *fōr → Old English fȳr"
+    },
+    "frequency": 31
+  },
+  {
+    "id": "en-earth",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "earth",
+        "script": "latn",
+        "romanization": "earth"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɜːrθ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "土/地",
+          "en": "earth",
+          "ja": "土"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₁er-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *h₁er- → Proto-Germanic *erþō → Old English eorþe"
+    },
+    "frequency": 32
+  },
+  {
+    "id": "en-sky",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "sky",
+        "script": "latn",
+        "romanization": "sky"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "skaɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天空",
+          "en": "sky",
+          "ja": "空"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*skeu-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "借自古諾斯語 ský ← PIE *skeu-（覆蓋）"
+    },
+    "frequency": 33
+  },
+  {
+    "id": "en-mountain",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "mountain",
+        "script": "latn",
+        "romanization": "mountain"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈmaʊntən",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "山",
+          "en": "mountain",
+          "ja": "山"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*men-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "借自古法語 montaigne ← 晚期拉丁語 montanea ← 拉丁語 mons ← PIE *men-（突出）"
+    },
+    "frequency": 34
+  },
+  {
+    "id": "en-river",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "river",
+        "script": "latn",
+        "romanization": "river"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈrɪvər",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "河",
+          "en": "river",
+          "ja": "川"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₁reh₂-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "借自古法語 riviere ← 拉丁语 riparius ← ripa（岸）← PIE *h₁reyp-"
+    },
+    "frequency": 35
+  },
+  {
+    "id": "en-big",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "big",
+        "script": "latn",
+        "romanization": "big"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "bɪɡ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "大的",
+          "en": "big",
+          "ja": "大きい"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "詞源不確定，可能來自北日耳曼語，14世紀首次出現"
+    },
+    "frequency": 36
+  },
+  {
+    "id": "en-small",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "small",
+        "script": "latn",
+        "romanization": "small"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "smɔːl",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "小的",
+          "en": "small",
+          "ja": "小さい"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*smēl-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *smēl- → Proto-Germanic *smalaz → Old English smæl"
+    },
+    "frequency": 37
+  },
+  {
+    "id": "en-good",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "good",
+        "script": "latn",
+        "romanization": "good"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡʊd",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好的",
+          "en": "good",
+          "ja": "良い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*ɡʰedʰ-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *ɡʰedʰ- → Proto-Germanic *gōdaz → Old English gōd"
+    },
+    "frequency": 38
+  },
+  {
+    "id": "en-bad",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "bad",
+        "script": "latn",
+        "romanization": "bad"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "bæd",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "坏的",
+          "en": "bad",
+          "ja": "悪い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "詞源不確定，中古英語 baddel（確定的）"
+    },
+    "frequency": 39
+  },
+  {
+    "id": "en-hot",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "hot",
+        "script": "latn",
+        "romanization": "hot"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɒt",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "热的",
+          "en": "hot",
+          "ja": "暑い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*kʷel-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *kʷel-（溫暖的）→ Proto-Germanic *haitaz → Old English hāt"
+    },
+    "frequency": 40
+  },
+  {
+    "id": "en-cold",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "cold",
+        "script": "latn",
+        "romanization": "cold"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "koʊld",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "冷的",
+          "en": "cold",
+          "ja": "寒い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*gel-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *gel-（寒冷/冰）→ Proto-Germanic *kaldaz → Old English ceald"
+    },
+    "frequency": 41
+  },
+  {
+    "id": "en-new",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "new",
+        "script": "latn",
+        "romanization": "new"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "njuː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "新的",
+          "en": "new",
+          "ja": "新しい"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*néwos"
+        }
+      ],
+      "cognateGroupId": "cog-new",
+      "relationType": "cognate",
+      "notes": "PIE *néwos → Proto-Germanic *niwjaz → Old English nīwe"
+    },
+    "frequency": 42
+  },
+  {
+    "id": "en-old",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "old",
+        "script": "latn",
+        "romanization": "old"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oʊld",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "旧的/老的",
+          "en": "old",
+          "ja": "古い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₂el-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *h₂el-（成長）→ Proto-Germanic *aldaz → Old English eald"
+    },
+    "frequency": 43
+  },
+  {
+    "id": "en-man",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "man",
+        "script": "latn",
+        "romanization": "man"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mæn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "男人",
+          "en": "man",
+          "ja": "男"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*man-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *man- → Proto-Germanic *mann- → Old English mann"
+    },
+    "frequency": 44
+  },
+  {
+    "id": "en-woman",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "woman",
+        "script": "latn",
+        "romanization": "woman"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈwʊmən",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "女人",
+          "en": "woman",
+          "ja": "女"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Old English wīfmann（女性人）→ 中古英語 wimman → woman"
+    },
+    "frequency": 45
+  },
+  {
+    "id": "en-child",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "child",
+        "script": "latn",
+        "romanization": "child"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʃaɪld",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "孩子",
+          "en": "child",
+          "ja": "子供"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Old English cild; PIE 詞源不確定"
+    },
+    "frequency": 46
+  },
+  {
+    "id": "en-mother",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "mother",
+        "script": "latn",
+        "romanization": "mother"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈmʌðər",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "母亲",
+          "en": "mother",
+          "ja": "母"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*méh₂tēr"
+        }
+      ],
+      "cognateGroupId": "cog-mother",
+      "relationType": "cognate",
+      "notes": "PIE *méh₂tēr → Proto-Germanic *mōdēr → Old English mōdor"
+    },
+    "frequency": 47
+  },
+  {
+    "id": "en-father",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "father",
+        "script": "latn",
+        "romanization": "father"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈfɑːðər",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "父亲",
+          "en": "father",
+          "ja": "父"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*ph₂tḗr"
+        }
+      ],
+      "cognateGroupId": "cog-father",
+      "relationType": "cognate",
+      "notes": "PIE *ph₂tḗr → Proto-Germanic *fadēr → Old English fæder"
+    },
+    "frequency": 48
+  },
+  {
+    "id": "en-friend",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "friend",
+        "script": "latn",
+        "romanization": "friend"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "frɛnd",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "朋友",
+          "en": "friend",
+          "ja": "友達"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*prijeh₂-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *prijeh₂-（親愛的）→ Proto-Germanic *frijōndz → Old English frēond"
+    },
+    "frequency": 49
+  },
+  {
+    "id": "en-one",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "one",
+        "script": "latn",
+        "romanization": "one"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wʌn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一",
+          "en": "one",
+          "ja": "一"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*óynos"
+        }
+      ],
+      "cognateGroupId": "cog-one",
+      "relationType": "cognate",
+      "notes": "PIE *óynos → Proto-Germanic *ainaz → Old English ān"
+    },
+    "frequency": 50
+  },
+  {
+    "id": "en-two",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "two",
+        "script": "latn",
+        "romanization": "two"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tuː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二",
+          "en": "two",
+          "ja": "二"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*dwóh₁"
+        }
+      ],
+      "cognateGroupId": "cog-two",
+      "relationType": "cognate",
+      "notes": "PIE *dwóh₁ → Proto-Germanic *twai → Old English twā"
+    },
+    "frequency": 51
+  },
+  {
+    "id": "en-three",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "three",
+        "script": "latn",
+        "romanization": "three"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "θriː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "三",
+          "en": "three",
+          "ja": "三"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*tréyes"
+        }
+      ],
+      "cognateGroupId": "cog-three",
+      "relationType": "cognate",
+      "notes": "PIE *tréyes → Proto-Germanic *þrīz → Old English þrēo"
+    },
+    "frequency": 52
+  },
+  {
+    "id": "en-name",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "name",
+        "script": "latn",
+        "romanization": "name"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "neɪm",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₁nómn̥"
+        }
+      ],
+      "cognateGroupId": "cog-name",
+      "relationType": "cognate",
+      "notes": "PIE *h₁nómn̥ → Proto-Germanic *namō → Old English nama"
+    },
+    "frequency": 53
+  },
+  {
+    "id": "en-language",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "language",
+        "script": "latn",
+        "romanization": "language"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈlæŋɡwɪdʒ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "语言",
+          "en": "language",
+          "ja": "言語"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*dn̥ɡʰwā́"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "古法語 langage ← 拉丁語 lingua ← PIE *dn̥ɡʰwā́（舌頭/語言）"
+    },
+    "frequency": 54
+  },
+  {
+    "id": "en-book",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "book",
+        "script": "latn",
+        "romanization": "book"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "bʊk",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "书",
+          "en": "book",
+          "ja": "本"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*bʰeh₂ǵ-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *bʰeh₂ǵ-（山毛櫸樹）→ Proto-Germanic *bōks → Old English bōc"
+    },
+    "frequency": 55
+  },
+  {
+    "id": "en-food",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "food",
+        "script": "latn",
+        "romanization": "food"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "fuːd",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "食物",
+          "en": "food",
+          "ja": "食べ物"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*pā-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *pā-（飼養/保護）→ Proto-Germanic *fōdō → Old English fōda"
+    },
+    "frequency": 56
+  },
+  {
+    "id": "en-house",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "house",
+        "script": "latn",
+        "romanization": "house"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "haʊs",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "家",
+          "en": "house",
+          "ja": "家"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Proto-Germanic *hūsą → Old English hūs; 更遠詞源不確定"
+    },
+    "frequency": 57
+  },
+  {
+    "id": "en-day",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "day",
+        "script": "latn",
+        "romanization": "day"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "deɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "白天/日子",
+          "en": "day",
+          "ja": "日"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*dʰegʷʰ-"
+        }
+      ],
+      "cognateGroupId": "cog-day",
+      "relationType": "cognate",
+      "notes": "PIE *dʰegʷʰ-（燃燒）→ Proto-Germanic *dagaz → Old English dæġ"
+    },
+    "frequency": 58
+  },
+  {
+    "id": "en-night",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "night",
+        "script": "latn",
+        "romanization": "night"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "naɪt",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "夜晚",
+          "en": "night",
+          "ja": "夜"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*nókʷts"
+        }
+      ],
+      "cognateGroupId": "cog-night",
+      "relationType": "cognate",
+      "notes": "PIE *nókʷts → Proto-Germanic *nahts → Old English niht"
+    },
+    "frequency": 59
+  },
+  {
+    "id": "en-rice",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "rice",
+        "script": "latn",
+        "romanization": "rice"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "raɪs",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "米饭",
+          "en": "rice",
+          "ja": "米"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "借自古法語 ris ← 拉丁語 oryza ← 希臘語 ὄρυζα ← 達羅毗荼語"
+    },
+    "frequency": 60
+  },
+  {
+    "id": "en-be",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "be",
+        "script": "latn",
+        "romanization": "be"
+      },
+      {
+        "text": "am",
+        "script": "latn",
+        "romanization": "am"
+      },
+      {
+        "text": "is",
+        "script": "latn",
+        "romanization": "is"
+      },
+      {
+        "text": "are",
+        "script": "latn",
+        "romanization": "are"
+      },
+      {
+        "text": "was",
+        "script": "latn",
+        "romanization": "was"
+      },
+      {
+        "text": "were",
+        "script": "latn",
+        "romanization": "were"
+      },
+      {
+        "text": "been",
+        "script": "latn",
+        "romanization": "been"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "biː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "是",
+          "en": "be",
+          "ja": "である",
+          "de": "sein",
+          "fr": "être",
+          "es": "ser",
+          "ko": "이다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*bʰuH-"
+        }
+      ],
+      "cognateGroupId": "cg-copula",
+      "relationType": "cognate",
+      "notes": "PIE *bʰuH- → Proto-Germanic *beuną → Old English bēon"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "en-it",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "it",
+        "script": "latn",
+        "romanization": "it"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɪt",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "它",
+          "en": "it",
+          "ja": "それ",
+          "de": "es",
+          "fr": "il/ce",
+          "es": "eso",
+          "ko": "그것"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*i-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "en-my",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "my",
+        "script": "latn",
+        "romanization": "my"
+      },
+      {
+        "text": "mine",
+        "script": "latn",
+        "romanization": "mine"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "maɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我的",
+          "en": "my",
+          "ja": "私の",
+          "de": "mein",
+          "fr": "mon/ma",
+          "es": "mi",
+          "ko": "나의"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "en-me",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "me",
+        "script": "latn",
+        "romanization": "me"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "miː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我（宾格）",
+          "en": "me",
+          "ja": "私に/を",
+          "de": "mir/mich",
+          "fr": "moi",
+          "es": "me",
+          "ko": "나를"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "en-have",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "have",
+        "script": "latn",
+        "romanization": "have"
+      },
+      {
+        "text": "has",
+        "script": "latn",
+        "romanization": "has"
+      },
+      {
+        "text": "had",
+        "script": "latn",
+        "romanization": "had"
+      },
+      {
+        "text": "having",
+        "script": "latn",
+        "romanization": "having"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hæv",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "有/拥有",
+          "en": "have",
+          "ja": "持っている",
+          "de": "haben",
+          "fr": "avoir",
+          "es": "tener",
+          "ko": "가지다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*keh₂p-"
+        }
+      ],
+      "cognateGroupId": "cg-have",
+      "relationType": "cognate",
+      "notes": "PIE *keh₂p- → Proto-Germanic *habjaną → Old English habban"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "en-can",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "can",
+        "script": "latn",
+        "romanization": "can"
+      },
+      {
+        "text": "could",
+        "script": "latn",
+        "romanization": "could"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kæn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "能/可以",
+          "en": "can",
+          "ja": "できる",
+          "de": "können",
+          "fr": "pouvoir",
+          "es": "poder",
+          "ko": "할 수 있다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*ǵenh₃-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "en-would",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "would",
+        "script": "latn",
+        "romanization": "would"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wʊd",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "会/愿意",
+          "en": "would",
+          "ja": "でしょう",
+          "de": "würde",
+          "fr": "voudrais",
+          "es": "querría",
+          "ko": "할 것이다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-like",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "like",
+        "script": "latn",
+        "romanization": "like"
+      },
+      {
+        "text": "liked",
+        "script": "latn",
+        "romanization": "liked"
+      },
+      {
+        "text": "likes",
+        "script": "latn",
+        "romanization": "likes"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "laɪk",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喜欢",
+          "en": "like",
+          "ja": "好き",
+          "de": "mögen",
+          "fr": "aimer",
+          "es": "gustar",
+          "ko": "좋아하다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-like",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "en-coffee",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "coffee",
+        "script": "latn",
+        "romanization": "coffee"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈkɔfi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "咖啡",
+          "en": "coffee",
+          "ja": "コーヒー",
+          "de": "Kaffee",
+          "fr": "café",
+          "es": "café",
+          "ko": "커피"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-coffee",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-expensive",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "expensive",
+        "script": "latn",
+        "romanization": "expensive"
+      },
+      {
+        "text": "dear",
+        "script": "latn",
+        "romanization": "dear"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɪkˈspɛnsɪv",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "贵的",
+          "en": "expensive",
+          "ja": "高い",
+          "de": "teuer",
+          "fr": "cher",
+          "es": "caro",
+          "ko": "비싸다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-weather",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "weather",
+        "script": "latn",
+        "romanization": "weather"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈwɛðər",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天气",
+          "en": "weather",
+          "ja": "天気",
+          "de": "Wetter",
+          "fr": "temps",
+          "es": "clima",
+          "ko": "날씨"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-rain",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "rain",
+        "script": "latn",
+        "romanization": "rain"
+      },
+      {
+        "text": "rained",
+        "script": "latn",
+        "romanization": "rained"
+      },
+      {
+        "text": "raining",
+        "script": "latn",
+        "romanization": "raining"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "reɪn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "雨/下雨",
+          "en": "rain",
+          "ja": "雨/降る",
+          "de": "Regen/regnen",
+          "fr": "pluie/pleuvoir",
+          "es": "lluvia/llover",
+          "ko": "비/오다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-music",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "music",
+        "script": "latn",
+        "romanization": "music"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈmjuːzɪk",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "音乐",
+          "en": "music",
+          "ja": "音楽",
+          "de": "Musik",
+          "fr": "musique",
+          "es": "música",
+          "ko": "음악"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-music",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-station",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "station",
+        "script": "latn",
+        "romanization": "station"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈsteɪʃən",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "车站",
+          "en": "station",
+          "ja": "駅",
+          "de": "Bahnhof",
+          "fr": "gare",
+          "es": "estación",
+          "ko": "역"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-teacher",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "teacher",
+        "script": "latn",
+        "romanization": "teacher"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈtiːtʃər",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "老师",
+          "en": "teacher",
+          "ja": "先生",
+          "de": "Lehrer",
+          "fr": "professeur",
+          "es": "profesor",
+          "ko": "선생님"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-monday",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Monday",
+        "script": "latn",
+        "romanization": "Monday"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈmʌndeɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "星期一",
+          "en": "Monday",
+          "ja": "月曜日",
+          "de": "Montag",
+          "fr": "lundi",
+          "es": "lunes",
+          "ko": "월요일"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-delicious",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "delicious",
+        "script": "latn",
+        "romanization": "delicious"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "dɪˈlɪʃəs",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好吃的",
+          "en": "delicious",
+          "ja": "おいしい",
+          "de": "lecker",
+          "fr": "délicieux",
+          "es": "delicioso",
+          "ko": "맛있다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-left",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "left",
+        "script": "latn",
+        "romanization": "left"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "lɛft",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "左",
+          "en": "left",
+          "ja": "左",
+          "de": "links",
+          "fr": "gauche",
+          "es": "izquierda",
+          "ko": "왼쪽"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-turn",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "turn",
+        "script": "latn",
+        "romanization": "turn"
+      },
+      {
+        "text": "turns",
+        "script": "latn",
+        "romanization": "turns"
+      },
+      {
+        "text": "turned",
+        "script": "latn",
+        "romanization": "turned"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɜːrn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "转",
+          "en": "turn",
+          "ja": "曲がる",
+          "de": "biegen",
+          "fr": "tourner",
+          "es": "girar",
+          "ko": "돌다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-where",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "where",
+        "script": "latn",
+        "romanization": "where"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wɛr",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哪里",
+          "en": "where",
+          "ja": "どこ",
+          "de": "wo",
+          "fr": "où",
+          "es": "dónde",
+          "ko": "어디"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-how",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "how",
+        "script": "latn",
+        "romanization": "how"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "haʊ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "怎么/如何",
+          "en": "how",
+          "ja": "どう",
+          "de": "wie",
+          "fr": "comment",
+          "es": "cómo",
+          "ko": "어떻게"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-want",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "want",
+        "script": "latn",
+        "romanization": "want"
+      },
+      {
+        "text": "wants",
+        "script": "latn",
+        "romanization": "wants"
+      },
+      {
+        "text": "wanted",
+        "script": "latn",
+        "romanization": "wanted"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wɒnt",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "要/想要",
+          "en": "want",
+          "ja": "欲しい",
+          "de": "wollen",
+          "fr": "vouloir",
+          "es": "querer",
+          "ko": "원하다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-today",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "today",
+        "script": "latn",
+        "romanization": "today"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "təˈdeɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今天",
+          "en": "today",
+          "ja": "今日",
+          "de": "heute",
+          "fr": "aujourd'hui",
+          "es": "hoy",
+          "ko": "오늘"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-now",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "now",
+        "script": "latn",
+        "romanization": "now"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "naʊ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "现在",
+          "en": "now",
+          "ja": "今",
+          "de": "jetzt",
+          "fr": "maintenant",
+          "es": "ahora",
+          "ko": "지금"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-tomorrow",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "tomorrow",
+        "script": "latn",
+        "romanization": "tomorrow"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "təˈmɒroʊ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "明天",
+          "en": "tomorrow",
+          "ja": "明日",
+          "de": "morgen",
+          "fr": "demain",
+          "es": "mañana",
+          "ko": "내일"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "en-goodbye",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Goodbye",
+        "script": "latn",
+        "romanization": "Goodbye"
+      },
+      {
+        "text": "goodbye",
+        "script": "latn",
+        "romanization": "goodbye"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡʊdˈbaɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "再见",
+          "en": "goodbye",
+          "ja": "さようなら",
+          "de": "Auf Wiedersehen",
+          "fr": "Au revoir",
+          "es": "Adiós",
+          "ko": "안녕히 가세요",
+          "vi": "Tạm biệt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodbye",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-goodmorning",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Good morning",
+        "script": "latn",
+        "romanization": "Good morning"
+      },
+      {
+        "text": "good morning",
+        "script": "latn",
+        "romanization": "good morning"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡʊd ˈmɔːrnɪŋ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "早上好",
+          "en": "good morning",
+          "ja": "おはようございます",
+          "de": "Guten Morgen",
+          "fr": "Bonjour",
+          "es": "Buenos días",
+          "ko": "좋은 아침",
+          "vi": "Chào buổi sáng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodmorning",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-nicetomeetyou",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Nice to meet you",
+        "script": "latn",
+        "romanization": "Nice to meet you"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "很高兴认识你",
+          "en": "Nice to meet you",
+          "ja": "はじめまして",
+          "de": "Freut mich",
+          "fr": "Enchanté",
+          "es": "Mucho gusto",
+          "ko": "만나서 반갑습니다",
+          "vi": "Rất vui được gặp bạn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-nicetomeetyou",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-chinese",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Chinese",
+        "script": "latn",
+        "romanization": "Chinese"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈtʃaɪˈniːz",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "中国人",
+          "en": "Chinese",
+          "ja": "中国人",
+          "de": "Chinese",
+          "fr": "chinois",
+          "es": "chino",
+          "ko": "중국 사람",
+          "vi": "người Trung Quốc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-chinese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-student2",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "student",
+        "script": "latn",
+        "romanization": "student"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈstjuːdnt",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学生",
+          "en": "student",
+          "ja": "学生",
+          "de": "Student",
+          "fr": "étudiant",
+          "es": "estudiante",
+          "ko": "학생",
+          "vi": "sinh viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-student",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-japanese",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Japanese",
+        "script": "latn",
+        "romanization": "Japanese"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˌdʒæpəˈniːz",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "日语",
+          "en": "Japanese",
+          "ja": "日本語",
+          "de": "Japanisch",
+          "fr": "japonais",
+          "es": "japonés",
+          "ko": "일본어",
+          "vi": "tiếng Nhật"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-japanese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-learn",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "learn",
+        "script": "latn",
+        "romanization": "learn"
+      },
+      {
+        "text": "am learning",
+        "script": "latn",
+        "romanization": "am learning"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "lɜːrn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学/学习",
+          "en": "learn/study",
+          "ja": "勉強する",
+          "de": "lernen",
+          "fr": "apprendre",
+          "es": "aprender",
+          "ko": "공부하다",
+          "vi": "học"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-study",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-twenty",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "twenty",
+        "script": "latn",
+        "romanization": "twenty"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈtwɛnti",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二十",
+          "en": "twenty",
+          "ja": "二十",
+          "de": "zwanzig",
+          "fr": "vingt",
+          "es": "veinte",
+          "ko": "스물",
+          "vi": "hai mươi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-year",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "year",
+        "script": "latn",
+        "romanization": "year"
+      },
+      {
+        "text": "years old",
+        "script": "latn",
+        "romanization": "years old"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jɪr",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "岁/年",
+          "en": "year/years old",
+          "ja": "歳",
+          "de": "Jahr",
+          "fr": "an",
+          "es": "año",
+          "ko": "살",
+          "vi": "tuổi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-rice2",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "rice",
+        "script": "latn",
+        "romanization": "rice"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "raɪs",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "米饭",
+          "en": "rice",
+          "ja": "ご飯",
+          "de": "Reis",
+          "fr": "riz",
+          "es": "arroz",
+          "ko": "밥",
+          "vi": "cơm"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-rice",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-glass",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "a glass",
+        "script": "latn",
+        "romanization": "a glass"
+      },
+      {
+        "text": "glass",
+        "script": "latn",
+        "romanization": "glass"
+      },
+      {
+        "text": "a",
+        "script": "latn",
+        "romanization": "a"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡlæs",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "杯/玻璃杯",
+          "en": "glass/cup",
+          "ja": "一杯",
+          "de": "Glas",
+          "fr": "verre",
+          "es": "vaso",
+          "ko": "잔",
+          "vi": "ly"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-please",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "please",
+        "script": "latn",
+        "romanization": "please"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "pliːz",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "请",
+          "en": "please",
+          "ja": "ください",
+          "de": "bitte",
+          "fr": "s'il vous plaît",
+          "es": "por favor",
+          "ko": "주세요",
+          "vi": "làm ơn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "en-check",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Check",
+        "script": "latn",
+        "romanization": "Check"
+      },
+      {
+        "text": "check",
+        "script": "latn",
+        "romanization": "check"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʃɛk",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "买单",
+          "en": "check/bill",
+          "ja": "会計",
+          "de": "Rechnung",
+          "fr": "addition",
+          "es": "cuenta",
+          "ko": "계산서",
+          "vi": "tiền"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-howmuch",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "How much",
+        "script": "latn",
+        "romanization": "How much"
+      },
+      {
+        "text": "how much",
+        "script": "latn",
+        "romanization": "how much"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "多少",
+          "en": "how much",
+          "ja": "いくら",
+          "de": "wie viel",
+          "fr": "combien",
+          "es": "cuánto",
+          "ko": "얼마",
+          "vi": "bao nhiêu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-too",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Too",
+        "script": "latn",
+        "romanization": "Too"
+      },
+      {
+        "text": "too",
+        "script": "latn",
+        "romanization": "too"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tuː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "太/过于",
+          "en": "too",
+          "ja": "すぎる",
+          "de": "zu",
+          "fr": "trop",
+          "es": "demasiado",
+          "ko": "너무",
+          "vi": "quá"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-card",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "card",
+        "script": "latn",
+        "romanization": "card"
+      },
+      {
+        "text": "pay by card",
+        "script": "latn",
+        "romanization": "pay by card"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɑːrd",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "卡/卡片",
+          "en": "card",
+          "ja": "カード",
+          "de": "Karte",
+          "fr": "carte",
+          "es": "tarjeta",
+          "ko": "카드",
+          "vi": "thẻ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-card",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-straight",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "straight",
+        "script": "latn",
+        "romanization": "straight"
+      },
+      {
+        "text": "straight ahead",
+        "script": "latn",
+        "romanization": "straight ahead"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "streɪt",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一直/直",
+          "en": "straight",
+          "ja": "まっすぐ",
+          "de": "geradeaus",
+          "fr": "tout droit",
+          "es": "recto",
+          "ko": "똑바로",
+          "vi": "thẳng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-brother2",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "older brothers",
+        "script": "latn",
+        "romanization": "older brothers"
+      },
+      {
+        "text": "brother",
+        "script": "latn",
+        "romanization": "brother"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈbrʌðər",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哥哥",
+          "en": "older brother",
+          "ja": "兄",
+          "de": "Bruder",
+          "fr": "frère",
+          "es": "hermano",
+          "ko": "형",
+          "vi": "anh"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-brother",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-whatTime",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "What time",
+        "script": "latn",
+        "romanization": "What time"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "几点",
+          "en": "what time",
+          "ja": "何時",
+          "de": "wie spät",
+          "fr": "quelle heure",
+          "es": "qué hora",
+          "ko": "몇 시",
+          "vi": "mấy giờ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-nice",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "nice",
+        "script": "latn",
+        "romanization": "nice"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "naɪs",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好/漂亮",
+          "en": "nice/beautiful",
+          "ja": "いい",
+          "de": "schön",
+          "fr": "beau",
+          "es": "bonito",
+          "ko": "좋다",
+          "vi": "đẹp"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-read",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "read",
+        "script": "latn",
+        "romanization": "read"
+      },
+      {
+        "text": "reading",
+        "script": "latn",
+        "romanization": "reading"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "riːd",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "读/阅读",
+          "en": "read",
+          "ja": "読む",
+          "de": "lesen",
+          "fr": "lire",
+          "es": "leer",
+          "ko": "읽다",
+          "vi": "đọc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-takecare",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Take care",
+        "script": "latn",
+        "romanization": "Take care"
+      },
+      {
+        "text": "take care",
+        "script": "latn",
+        "romanization": "take care"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保重",
+          "en": "take care",
+          "ja": "お元気で",
+          "de": "aufpassen",
+          "fr": "prendre soin",
+          "es": "cuidar",
+          "ko": "잘 지내다",
+          "vi": "bảo trọng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-safe",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "safe",
+        "script": "latn",
+        "romanization": "safe"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "seɪf",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一路平安",
+          "en": "safe trip",
+          "ja": "気をつけて",
+          "de": "Gute Reise",
+          "fr": "Bon voyage",
+          "es": "Buen viaje",
+          "ko": "안전하게 가세요",
+          "vi": "Chúc may mắn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-keep",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Keep",
+        "script": "latn",
+        "romanization": "Keep"
+      },
+      {
+        "text": "keep",
+        "script": "latn",
+        "romanization": "keep"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kiːp",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保持",
+          "en": "keep",
+          "ja": "連絡する",
+          "de": "bleiben",
+          "fr": "rester",
+          "es": "mantener",
+          "ko": "연락하다",
+          "vi": "giữ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-touch",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "in touch",
+        "script": "latn",
+        "romanization": "in touch"
+      },
+      {
+        "text": "touch",
+        "script": "latn",
+        "romanization": "touch"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʌtʃ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "联系",
+          "en": "contact",
+          "ja": "連絡",
+          "de": "Kontakt",
+          "fr": "contact",
+          "es": "contacto",
+          "ko": "연락",
+          "vi": "liên lạc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "en-min",
+    "languageCode": "en",
+    "writtenForms": [
+      {
+        "text": "Min",
+        "script": "latn",
+        "romanization": "Min"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前",
+          "de": "Name",
+          "fr": "nom",
+          "es": "nombre",
+          "ko": "이름",
+          "vi": "tên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  }
+]

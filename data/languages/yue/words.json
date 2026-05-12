@@ -1,0 +1,3202 @@
+[
+  {
+    "id": "yue-nei5-hou2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "你好",
+        "script": "hant",
+        "romanization": "nei5 hou2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nei̯˩˧ hɔːu̯˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["interjection"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你好",
+          "en": "hello",
+          "yue": "你好"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "yue-zou2-san4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "早晨",
+        "script": "hant",
+        "romanization": "zou2 san4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsou̯˧˥ sɐn˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["interjection"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "早上好",
+          "en": "good morning",
+          "yue": "早晨"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "yue-maan5-on1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "晚安",
+        "script": "hant",
+        "romanization": "maan5 on1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "maːn˩˧ ɔːn˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["interjection"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "晚安",
+          "en": "good night",
+          "yue": "晚安"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "yue-zoi3-gin3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "再見",
+        "script": "hant",
+        "romanization": "zoi3 gin3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsɔːi̯˧ kiːn˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["interjection"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "再见",
+          "en": "goodbye",
+          "yue": "再見"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "yue-m4-goi1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "唔該",
+        "script": "hant",
+        "romanization": "m4 goi1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "m̍˨˩ kɔːy̯˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["interjection"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "请；谢谢（请求时）",
+          "en": "please; thank you (when requesting)",
+          "yue": "唔該"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粤语特有礼貌用语，用于请求或感谢他人帮忙"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "yue-do1-ze6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "多謝",
+        "script": "hant",
+        "romanization": "do1 ze6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɔː˥ tsɛː˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["interjection"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "谢谢（收到礼物时）",
+          "en": "thank you (for gifts)",
+          "yue": "多謝"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "用於收到禮物或別人稱讚時的感謝，與「唔該」有別"
+    },
+    "frequency": 6
+  },
+  {
+    "id": "yue-nei5-hou2-maa3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "你好嗎",
+        "script": "hant",
+        "romanization": "nei5 hou2 maa3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nei̯˩˧ hɔːu̯˧˥ maː˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["interjection"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你好吗",
+          "en": "how are you",
+          "yue": "你好嗎"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 7
+  },
+  {
+    "id": "yue-ngo5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "我",
+        "script": "hant",
+        "romanization": "ngo5"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ŋɔː˩˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["pronoun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我",
+          "en": "I; me",
+          "yue": "我"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 8
+  },
+  {
+    "id": "yue-nei5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "你",
+        "script": "hant",
+        "romanization": "nei5"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nei̯˩˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["pronoun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你",
+          "en": "you",
+          "yue": "你"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 9
+  },
+  {
+    "id": "yue-keoi5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "佢",
+        "script": "hant",
+        "romanization": "keoi5"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʰɵy̯˩˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["pronoun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "他；她；它",
+          "en": "he; she; it",
+          "yue": "佢"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語第三人稱代詞"
+    },
+    "frequency": 10
+  },
+  {
+    "id": "yue-hai6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "係",
+        "script": "hant",
+        "romanization": "hai6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɐi˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "是",
+          "en": "to be; is",
+          "yue": "係"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-copula",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 11
+  },
+  {
+    "id": "yue-giu3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "叫",
+        "script": "hant",
+        "romanization": "giu3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kiːu̯˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "叫；称为",
+          "en": "to call; to be called",
+          "yue": "叫"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 12
+  },
+  {
+    "id": "yue-meng2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "名",
+        "script": "hant",
+        "romanization": "meng2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mɛːŋ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "yue": "名"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "口語讀 meng2，讀書音為 ming4"
+    },
+    "frequency": 13
+  },
+  {
+    "id": "yue-hou2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "好",
+        "script": "hant",
+        "romanization": "hou2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɔːu̯˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective", "adverb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好；很",
+          "en": "good; very",
+          "yue": "好"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 14
+  },
+  {
+    "id": "yue-hoeng1-gong2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "香港",
+        "script": "hant",
+        "romanization": "hoeng1 gong2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hœːŋ˥ kɔːŋ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "香港",
+          "en": "Hong Kong",
+          "yue": "香港"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 15
+  },
+  {
+    "id": "yue-jan4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "人",
+        "script": "hant",
+        "romanization": "jan4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jɐn˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "人",
+          "en": "person; people",
+          "yue": "人"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-person",
+      "relationType": "borrowed",
+      "notes": ""
+    },
+    "frequency": 16
+  },
+  {
+    "id": "yue-loi4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "嚟",
+        "script": "hant",
+        "romanization": "lai4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "lɐi˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "来",
+          "en": "to come",
+          "yue": "嚟"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "口語用「嚟」，對應標準漢語「來」"
+    },
+    "frequency": 17
+  },
+  {
+    "id": "yue-ge3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "嘅",
+        "script": "hant",
+        "romanization": "ge3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɛː˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["particle"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "的（所属助词）",
+          "en": "possessive particle",
+          "yue": "嘅"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語語氣助詞，相當於普通話的「的」"
+    },
+    "frequency": 18
+  },
+  {
+    "id": "yue-sik6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "食",
+        "script": "hant",
+        "romanization": "sik6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɪk˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "吃",
+          "en": "to eat",
+          "yue": "食"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "zh-yue-eat",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 19
+  },
+  {
+    "id": "yue-faan6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "飯",
+        "script": "hant",
+        "romanization": "faan6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "faːn˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "饭；米饭",
+          "en": "rice; meal",
+          "yue": "飯"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 20
+  },
+  {
+    "id": "yue-jam2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "飲",
+        "script": "hant",
+        "romanization": "jam2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jɐm˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喝",
+          "en": "to drink",
+          "yue": "飲"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 21
+  },
+  {
+    "id": "yue-caa4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "茶",
+        "script": "hant",
+        "romanization": "caa4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsʰaː˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "茶",
+          "en": "tea",
+          "yue": "茶"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 22
+  },
+  {
+    "id": "yue-seoi2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "水",
+        "script": "hant",
+        "romanization": "seoi2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɵy̯˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "水",
+          "en": "water",
+          "yue": "水"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-water",
+      "relationType": "borrowed",
+      "notes": ""
+    },
+    "frequency": 23
+  },
+  {
+    "id": "yue-gaa3-fe1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "咖啡",
+        "script": "hant",
+        "romanization": "gaa3 fe1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kaː˧ fɛː˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "咖啡",
+          "en": "coffee",
+          "yue": "咖啡"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-coffee",
+      "relationType": "borrowed",
+      "notes": "借詞，來自英文 coffee"
+    },
+    "frequency": 24
+  },
+  {
+    "id": "yue-jiu3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "要",
+        "script": "hant",
+        "romanization": "jiu3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jiːu̯˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb", "auxiliary"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "要；想要",
+          "en": "to want; to need",
+          "yue": "要"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 25
+  },
+  {
+    "id": "yue-wun2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "碗",
+        "script": "hant",
+        "romanization": "wun2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wuːn˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun", "classifier"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "碗",
+          "en": "bowl",
+          "yue": "碗"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 26
+  },
+  {
+    "id": "yue-dip6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "碟",
+        "script": "hant",
+        "romanization": "dip6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tiːp˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun", "classifier"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "盘子；碟子",
+          "en": "plate; dish",
+          "yue": "碟"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 27
+  },
+  {
+    "id": "yue-maai5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "買",
+        "script": "hant",
+        "romanization": "maai5"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "maːi̯˩˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "买",
+          "en": "to buy",
+          "yue": "買"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 28
+  },
+  {
+    "id": "yue-cin4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "錢",
+        "script": "hant",
+        "romanization": "cin4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsʰiːn˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "钱",
+          "en": "money",
+          "yue": "錢"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 29
+  },
+  {
+    "id": "yue-gei2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "幾",
+        "script": "hant",
+        "romanization": "gei2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kei̯˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adverb", "pronoun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "几；多少",
+          "en": "how many; how much; quite",
+          "yue": "幾"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 30
+  },
+  {
+    "id": "yue-do1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "多",
+        "script": "hant",
+        "romanization": "do1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɔː˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective", "adverb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "多",
+          "en": "many; much; more",
+          "yue": "多"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 31
+  },
+  {
+    "id": "yue-siuh3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "少",
+        "script": "hant",
+        "romanization": "siuh3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "siːu̯˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "少",
+          "en": "few; little; less",
+          "yue": "少"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 32
+  },
+  {
+    "id": "yue-ni1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "呢",
+        "script": "hant",
+        "romanization": "ni1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "niː˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["pronoun", "determiner"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这",
+          "en": "this",
+          "yue": "呢"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語近指代詞，相當於普通話「這」"
+    },
+    "frequency": 33
+  },
+  {
+    "id": "yue-go2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "嗰",
+        "script": "hant",
+        "romanization": "go2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɔː˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["pronoun", "determiner"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "那",
+          "en": "that",
+          "yue": "嗰"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語遠指代詞，相當於普通話「那」"
+    },
+    "frequency": 34
+  },
+  {
+    "id": "yue-gwai3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "貴",
+        "script": "hant",
+        "romanization": "gwai3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kwɐi̯˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "贵（价格高）",
+          "en": "expensive",
+          "yue": "貴"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 35
+  },
+  {
+    "id": "yue-peng4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "平",
+        "script": "hant",
+        "romanization": "peng4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "pʰɛːŋ˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "便宜",
+          "en": "cheap",
+          "yue": "平"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語中「平」表示價格低"
+    },
+    "frequency": 36
+  },
+  {
+    "id": "yue-hai2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "喺",
+        "script": "hant",
+        "romanization": "hai2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɐi˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["preposition"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "在",
+          "en": "at; in; on",
+          "yue": "喺"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語方位介詞，相當於普通話「在」"
+    },
+    "frequency": 37
+  },
+  {
+    "id": "yue-bin1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "邊",
+        "script": "hant",
+        "romanization": "bin1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "piːn˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["pronoun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哪",
+          "en": "which; where",
+          "yue": "邊"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語疑問詞，常用於「邊度」（哪裡）"
+    },
+    "frequency": 38
+  },
+  {
+    "id": "yue-dou6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "度",
+        "script": "hant",
+        "romanization": "dou6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tou̯˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "地方；处",
+          "en": "place; location",
+          "yue": "度"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "常與「邊」連用為「邊度」（哪裡）"
+    },
+    "frequency": 39
+  },
+  {
+    "id": "yue-heoi3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "去",
+        "script": "hant",
+        "romanization": "heoi3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɵy̯˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "去",
+          "en": "to go",
+          "yue": "去"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 40
+  },
+  {
+    "id": "yue-hang4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "行",
+        "script": "hant",
+        "romanization": "hang4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɐŋ˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "走；步行",
+          "en": "to walk; to go",
+          "yue": "行"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "zh-yue-walk",
+      "relationType": "cognate",
+      "notes": "粵語「行」對應普通話「走」"
+    },
+    "frequency": 41
+  },
+  {
+    "id": "yue-zyun3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "轉",
+        "script": "hant",
+        "romanization": "zyun3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsyːn˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "转；拐",
+          "en": "to turn",
+          "yue": "轉"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 42
+  },
+  {
+    "id": "yue-zo2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "左",
+        "script": "hant",
+        "romanization": "zo2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsɔː˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun", "adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "左",
+          "en": "left",
+          "yue": "左"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 43
+  },
+  {
+    "id": "yue-jau6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "右",
+        "script": "hant",
+        "romanization": "jau6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jɐu̯˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun", "adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "右",
+          "en": "right",
+          "yue": "右"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 44
+  },
+  {
+    "id": "yue-baa1-baa1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "爸爸",
+        "script": "hant",
+        "romanization": "baa1 baa1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "paː˥ paː˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "爸爸",
+          "en": "father; dad",
+          "yue": "爸爸"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 45
+  },
+  {
+    "id": "yue-maa1-maa1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "媽媽",
+        "script": "hant",
+        "romanization": "maa1 maa1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "maː˥ maː˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "妈妈",
+          "en": "mother; mom",
+          "yue": "媽媽"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 46
+  },
+  {
+    "id": "yue-gaa1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "家",
+        "script": "hant",
+        "romanization": "gaa1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kaː˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "家；家庭",
+          "en": "home; family",
+          "yue": "家"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 47
+  },
+  {
+    "id": "yue-hing1-dai6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "兄弟",
+        "script": "hant",
+        "romanization": "hing1 dai6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɪŋ˥ tɐi̯˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "兄弟",
+          "en": "brothers",
+          "yue": "兄弟"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 48
+  },
+  {
+    "id": "yue-zi2-mui6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "姊妹",
+        "script": "hant",
+        "romanization": "zi2 mui6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsiː˧˥ muːi̯˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "姐妹",
+          "en": "sisters",
+          "yue": "姊妹"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 49
+  },
+  {
+    "id": "yue-gam1-jat6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "今日",
+        "script": "hant",
+        "romanization": "gam1 jat6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɐm˥ jɐt˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今天",
+          "en": "today",
+          "yue": "今日"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 50
+  },
+  {
+    "id": "yue-ting1-jat6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "聽日",
+        "script": "hant",
+        "romanization": "ting1 jat6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʰɪŋ˥ jɐt˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "明天",
+          "en": "tomorrow",
+          "yue": "聽日"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語特有詞彙"
+    },
+    "frequency": 51
+  },
+  {
+    "id": "yue-zok6-jat6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "昨日",
+        "script": "hant",
+        "romanization": "zok6 jat6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsɔːk˨ jɐt˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "昨天",
+          "en": "yesterday",
+          "yue": "昨日"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 52
+  },
+  {
+    "id": "yue-gei2-dim2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "幾點",
+        "script": "hant",
+        "romanization": "gei2 dim2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kei̯˧˥ tiːm˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["pronoun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "几点",
+          "en": "what time",
+          "yue": "幾點"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 53
+  },
+  {
+    "id": "yue-zung1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "鐘",
+        "script": "hant",
+        "romanization": "zung1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsʊŋ˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "钟；时钟",
+          "en": "clock; hour",
+          "yue": "鐘"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 54
+  },
+  {
+    "id": "yue-tin1-hei3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "天氣",
+        "script": "hant",
+        "romanization": "tin1 hei3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʰiːn˥ hei̯˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天气",
+          "en": "weather",
+          "yue": "天氣"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 55
+  },
+  {
+    "id": "yue-hou2-tin1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "好天",
+        "script": "hant",
+        "romanization": "hou2 tin1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɔːu̯˧˥ tʰiːn˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好天气；晴天",
+          "en": "fine weather; sunny",
+          "yue": "好天"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 56
+  },
+  {
+    "id": "yue-lok6-jyu5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "落雨",
+        "script": "hant",
+        "romanization": "lok6 jyu5"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "lɔːk˨ jyː˩˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "下雨",
+          "en": "to rain",
+          "yue": "落雨"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語用「落」而非「下」"
+    },
+    "frequency": 57
+  },
+  {
+    "id": "yue-dung3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "凍",
+        "script": "hant",
+        "romanization": "dung3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʊŋ˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "冷；冻",
+          "en": "cold",
+          "yue": "凍"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 58
+  },
+  {
+    "id": "yue-jit6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "熱",
+        "script": "hant",
+        "romanization": "jit6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jiːt˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "热",
+          "en": "hot",
+          "yue": "熱"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 59
+  },
+  {
+    "id": "yue-zung1-ji3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "鍾意",
+        "script": "hant",
+        "romanization": "zung1 ji3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsʊŋ˥ jiː˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喜欢",
+          "en": "to like",
+          "yue": "鍾意"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語表示喜歡的常用詞"
+    },
+    "frequency": 60
+  },
+  {
+    "id": "yue-waan2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "玩",
+        "script": "hant",
+        "romanization": "waan2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "waːn˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "玩",
+          "en": "to play",
+          "yue": "玩"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 61
+  },
+  {
+    "id": "yue-tai2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "睇",
+        "script": "hant",
+        "romanization": "tai2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʰɐi̯˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "看",
+          "en": "to look; to watch; to see",
+          "yue": "睇"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "zh-yue-look",
+      "relationType": "cognate",
+      "notes": "粵語常用詞，對應普通話「看」"
+    },
+    "frequency": 62
+  },
+  {
+    "id": "yue-teng1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "聽",
+        "script": "hant",
+        "romanization": "teng1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʰɛːŋ˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "听",
+          "en": "to listen; to hear",
+          "yue": "聽"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "zh-yue-listen",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 63
+  },
+  {
+    "id": "yue-go1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "歌",
+        "script": "hant",
+        "romanization": "go1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɔː˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "歌；歌曲",
+          "en": "song",
+          "yue": "歌"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 64
+  },
+  {
+    "id": "yue-baai1-baai1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "拜拜",
+        "script": "hant",
+        "romanization": "baai1 baai1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "paːi̯˥ paːi̯˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["interjection"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "拜拜；再见",
+          "en": "bye-bye",
+          "yue": "拜拜"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "借自英文 bye-bye"
+    },
+    "frequency": 65
+  },
+  {
+    "id": "yue-bou2-zung6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "保重",
+        "script": "hant",
+        "romanization": "bou2 zung6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "pou̯˧˥ tsʊŋ˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["interjection"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保重",
+          "en": "take care",
+          "yue": "保重"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 66
+  },
+  {
+    "id": "yue-m4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "唔",
+        "script": "hant",
+        "romanization": "m4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "m̍˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adverb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "不",
+          "en": "not; negative particle",
+          "yue": "唔"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語否定詞，相當於普通話「不」"
+    },
+    "frequency": 67
+  },
+  {
+    "id": "yue-zo2-aspect",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "咗",
+        "script": "hant",
+        "romanization": "zo2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsɔː˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["particle"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "了（完成体标记）",
+          "en": "perfective aspect particle",
+          "yue": "咗"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語完成體標記，相當於普通話「了」"
+    },
+    "frequency": 68
+  },
+  {
+    "id": "yue-gan2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "緊",
+        "script": "hant",
+        "romanization": "gan2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɐn˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["particle"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "着（进行体标记）",
+          "en": "progressive aspect particle",
+          "yue": "緊"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語進行體標記，相當於普通話「在…着」"
+    },
+    "frequency": 69
+  },
+  {
+    "id": "yue-gwo3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "過",
+        "script": "hant",
+        "romanization": "gwo3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kwɔː˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["particle"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "过（经历体标记）",
+          "en": "experiential aspect particle",
+          "yue": "過"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語經歷體標記"
+    },
+    "frequency": 70
+  },
+  {
+    "id": "yue-gam2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "咁",
+        "script": "hant",
+        "romanization": "gam2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɐm˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adverb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这么；那样",
+          "en": "so; such; like this",
+          "yue": "咁"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語程度副詞"
+    },
+    "frequency": 71
+  },
+  {
+    "id": "yue-daan6-hai6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "但係",
+        "script": "hant",
+        "romanization": "daan6 hai6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "taːn˨ hɐi˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["conjunction"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "但是",
+          "en": "but; however",
+          "yue": "但係"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 72
+  },
+  {
+    "id": "yue-tung4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "同",
+        "script": "hant",
+        "romanization": "tung4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʰʊŋ˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["preposition", "conjunction"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "和；跟；与",
+          "en": "and; with",
+          "yue": "同"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 73
+  },
+  {
+    "id": "yue-jan1-wai6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "因為",
+        "script": "hant",
+        "romanization": "jan1 wai6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jɐn˥ wɐi̯˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["conjunction"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "因为",
+          "en": "because",
+          "yue": "因為"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 74
+  },
+  {
+    "id": "yue-so2-ji5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "所以",
+        "script": "hant",
+        "romanization": "so2 ji5"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɔː˧˥ jiː˩˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["conjunction"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "所以",
+          "en": "so; therefore",
+          "yue": "所以"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 75
+  },
+  {
+    "id": "yue-ho2-ji5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "可以",
+        "script": "hant",
+        "romanization": "ho2 ji5"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɔː˧˥ jiː˩˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["auxiliary"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "可以",
+          "en": "can; may",
+          "yue": "可以"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 76
+  },
+  {
+    "id": "yue-hai6-mai6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "係咪",
+        "script": "hant",
+        "romanization": "hai6 mai6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɐi˨ mɐi̯˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["particle"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "是不是",
+          "en": "is it; right?",
+          "yue": "係咪"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語疑問結構，用於句末表示確認"
+    },
+    "frequency": 77
+  },
+  {
+    "id": "yue-dim2-gaai2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "點解",
+        "script": "hant",
+        "romanization": "dim2 gaai2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tiːm˧˥ kaːi̯˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["pronoun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "为什么",
+          "en": "why",
+          "yue": "點解"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語疑問詞"
+    },
+    "frequency": 78
+  },
+  {
+    "id": "yue-haa5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "下",
+        "script": "hant",
+        "romanization": "haa5"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "haː˩˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "下；下面",
+          "en": "down; below",
+          "yue": "下"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 79
+  },
+  {
+    "id": "yue-soeng6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "上",
+        "script": "hant",
+        "romanization": "soeng6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sœːŋ˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "上；上面",
+          "en": "up; above",
+          "yue": "上"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 80
+  },
+  {
+    "id": "yue-dim2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "點",
+        "script": "hant",
+        "romanization": "dim2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tiːm˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["pronoun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "怎么",
+          "en": "how",
+          "yue": "點"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語疑問詞，常用於「點樣」（怎樣）"
+    },
+    "frequency": 81
+  },
+  {
+    "id": "yue-ji1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "一",
+        "script": "hant",
+        "romanization": "jat1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jɐt˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["numeral"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一",
+          "en": "one",
+          "yue": "一"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 82
+  },
+  {
+    "id": "yue-loeng5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "二",
+        "script": "hant",
+        "romanization": "ji6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jiː˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["numeral"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二",
+          "en": "two",
+          "yue": "二"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 83
+  },
+  {
+    "id": "yue-saan1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "三",
+        "script": "hant",
+        "romanization": "saam1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "saːm˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["numeral"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "三",
+          "en": "three",
+          "yue": "三"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 84
+  },
+  {
+    "id": "yue-sei3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "四",
+        "script": "hant",
+        "romanization": "sei3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sei̯˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["numeral"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "四",
+          "en": "four",
+          "yue": "四"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 85
+  },
+  {
+    "id": "yue-ng5",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "五",
+        "script": "hant",
+        "romanization": "ng5"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ŋ̍˩˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["numeral"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "五",
+          "en": "five",
+          "yue": "五"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 86
+  },
+  {
+    "id": "yue-m4-hai6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "唔係",
+        "script": "hant",
+        "romanization": "m4 hai6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "m̍˨˩ hɐi˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "不是",
+          "en": "is not; no",
+          "yue": "唔係"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語否定判斷詞"
+    },
+    "frequency": 87
+  },
+  {
+    "id": "yue-m4-ji1-dou1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "唔知道",
+        "script": "hant",
+        "romanization": "m4 zi1 dou1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "m̍˨˩ tsiː˥ tou̯˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "不知道",
+          "en": "don't know",
+          "yue": "唔知道"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 88
+  },
+  {
+    "id": "yue-dou1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "到",
+        "script": "hant",
+        "romanization": "dou1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tou̯˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "到；到达",
+          "en": "to arrive; to reach",
+          "yue": "到"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 89
+  },
+  {
+    "id": "yue-dou2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "道",
+        "script": "hant",
+        "romanization": "dou6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tou̯˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "知道（用于知道）",
+          "en": "to know",
+          "yue": "道"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "常與「知」連用為「知道」"
+    },
+    "frequency": 90
+  },
+  {
+    "id": "yue-zi1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "知",
+        "script": "hant",
+        "romanization": "zi1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsiː˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "知道",
+          "en": "to know",
+          "yue": "知"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 91
+  },
+  {
+    "id": "yue-gong2",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "講",
+        "script": "hant",
+        "romanization": "gong2"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɔːŋ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "说；讲",
+          "en": "to speak; to say",
+          "yue": "講"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "zh-yue-speak",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 92
+  },
+  {
+    "id": "yue-gei3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "記",
+        "script": "hant",
+        "romanization": "gei3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kei̯˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "记住",
+          "en": "to remember",
+          "yue": "記"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 93
+  },
+  {
+    "id": "yue-sik1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "識",
+        "script": "hant",
+        "romanization": "sik1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɪk˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "认识；会",
+          "en": "to know; to be able to",
+          "yue": "識"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "zh-yue-know",
+      "relationType": "cognate",
+      "notes": "粵語中「識」兼具認識和會做之意"
+    },
+    "frequency": 94
+  },
+  {
+    "id": "yue-jyun4",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "完",
+        "script": "hant",
+        "romanization": "jyun4"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jyːn˨˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb", "adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "完；结束",
+          "en": "to finish; done",
+          "yue": "完"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 95
+  },
+  {
+    "id": "yue-hok6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "學",
+        "script": "hant",
+        "romanization": "hok6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hɔːk˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["verb"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学；学习",
+          "en": "to learn; to study",
+          "yue": "學"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-study",
+      "relationType": "borrowed",
+      "notes": ""
+    },
+    "frequency": 96
+  },
+  {
+    "id": "yue-gaan1",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "間",
+        "script": "hant",
+        "romanization": "gaan1"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kaːn˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["classifier"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "间（房间量词）",
+          "en": "classifier for rooms",
+          "yue": "間"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 97
+  },
+  {
+    "id": "yue-daai6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "大",
+        "script": "hant",
+        "romanization": "daai6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "taːi̯˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "大",
+          "en": "big; large",
+          "yue": "大"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 98
+  },
+  {
+    "id": "yue-sai3",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "細",
+        "script": "hant",
+        "romanization": "sai3"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɐi̯˧",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["adjective"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "小",
+          "en": "small; little",
+          "yue": "細"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "粵語用「細」而非「小」"
+    },
+    "frequency": 99
+  },
+  {
+    "id": "yue-gam2-jyut6",
+    "languageCode": "yue",
+    "writtenForms": [
+      {
+        "text": "今月",
+        "script": "hant",
+        "romanization": "gam1 jyut6"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɐm˥ jyːt˨",
+      "audioUrl": ""
+    },
+    "partOfSpeech": ["noun"],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这个月",
+          "en": "this month",
+          "yue": "今月"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 100
+  }
+]

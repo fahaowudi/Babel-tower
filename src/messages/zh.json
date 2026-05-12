@@ -1,0 +1,164 @@
+{
+  "nav": {
+    "brand": "巴别塔",
+    "classroom": "课堂",
+    "wordbook": "单词本"
+  },
+  "home": {
+    "heroLabel": "对比式语言学习平台",
+    "heroTitle": "重建巴别，从此相通",
+    "heroLatin": "Rebuild Babel, Reconnect All",
+    "heroDescription": "看见语言的亲属关系，一次性掌握一组语言的底层逻辑。从词根溯源到语法对比，让每一次学习都成为一次顿悟。",
+    "ctaButton": "开始对比学习",
+    "footer": "巴别塔 Babel Tower — 重建巴别，从此相通",
+    "sinosphere": {
+      "badge": "文化圈",
+      "title": "汉字文化圈",
+      "description": "因大量汉语借词，在词汇层面存在系统对应。日语、韩语与汉语的关系是文化借用（Sino-Xenic），而非发生学同源。",
+      "relation": "借词对应",
+      "langCount": "{count} 种语言 · 13 个场景"
+    },
+    "indoEuropean": {
+      "badge": "语系",
+      "title": "印欧语系",
+      "description": "发生学同源关系，共享原始印欧语（PIE）词根。世界上使用人数最多的语系。",
+      "relation": "同源词",
+      "langCount": "{count} 种语言 · 13 个场景"
+    },
+    "languageNames": {
+      "zh": "中文", "yue": "粤语", "ja": "日语", "ko": "韩语",
+      "vi": "越南语", "en": "英语", "de": "德语", "fr": "法语", "es": "西班牙语"
+    }
+  },
+  "classroom": {
+    "pageTitle": "对比课堂",
+    "heading": "选择一个场景，开始对比学习",
+    "subheading": "每个场景包含多语对照例句，点击任意单词查看拆解和同源词",
+    "showLanguages": "显示语言",
+    "clickHint": "点击单词查看拆解和同源词",
+    "speed": "语速",
+    "scenes": {
+      "greetings": { "name": "问候", "desc": "你好、谢谢、再见" },
+      "self-intro": { "name": "自我介绍", "desc": "我叫…、我来自…" },
+      "ordering-food": { "name": "点餐", "desc": "我要…、请给我…" },
+      "shopping": { "name": "购物", "desc": "多少钱、我要这个" },
+      "asking-directions": { "name": "问路", "desc": "在哪里、怎么走" },
+      "family": { "name": "家庭", "desc": "爸爸、妈妈、兄弟姐妹" },
+      "time": { "name": "时间", "desc": "现在几点、今天明天" },
+      "weather": { "name": "天气", "desc": "天气好、下雨了" },
+      "hobbies": { "name": "兴趣爱好", "desc": "我喜欢、你喜欢什么" },
+      "farewell": { "name": "告别", "desc": "再见、下次见" },
+      "travel": { "name": "旅行", "desc": "机票、酒店、预订" },
+      "daily-routine": { "name": "日常生活", "desc": "起床、上班、睡觉" },
+      "emotions": { "name": "情绪表达", "desc": "高兴、累了、担心" }
+    },
+    "sceneNamesEn": {
+      "greetings": "Greetings",
+      "self-intro": "Self-introduction",
+      "ordering-food": "Ordering Food",
+      "shopping": "Shopping",
+      "asking-directions": "Asking Directions",
+      "family": "Family",
+      "time": "Time",
+      "weather": "Weather",
+      "hobbies": "Hobbies",
+      "farewell": "Farewell",
+      "travel": "Travel",
+      "daily-routine": "Daily Routine",
+      "emotions": "Emotions"
+    }
+  },
+  "explore": {
+    "clickForDetails": "点击查看详情",
+    "languageNames": {
+      "zh": "中文", "yue": "粤语", "ja": "日语", "ko": "韩语",
+      "vi": "越南语", "en": "英语", "de": "德语", "fr": "法语", "es": "西班牙语"
+    },
+    "families": {
+      "sinosphere": {
+        "badge": "文化圈",
+        "title": "汉字文化圈",
+        "titleEn": "Sinosphere",
+        "description": "因大量汉语借词，在词汇层面存在系统对应。日语、韩语与汉语的关系是文化借用（Sino-Xenic），而非发生学同源。"
+      },
+      "indo-european": {
+        "badge": "语系",
+        "title": "印欧语系",
+        "titleEn": "Indo-European",
+        "description": "发生学同源关系，共享原始印欧语（PIE）词根。世界上使用人数最多的语系。"
+      }
+    },
+    "groups": {
+      "east-asian": { "name": "东亚语言群", "nameEn": "East Asian Languages" },
+      "chinese-dialects": { "name": "汉语方言", "nameEn": "Chinese Dialects" },
+      "germanic": { "name": "日耳曼语族", "nameEn": "Germanic" },
+      "romance": { "name": "罗曼语族", "nameEn": "Romance" }
+    },
+    "languageInfo": {
+      "zh": { "name": "中文", "native": "中文", "feature": "孤立语 · 声调", "familyNote": "汉藏语系 · 汉语族", "wordOrder": "SVO", "script": "汉字" },
+      "yue": { "name": "粤语", "native": "粵語", "feature": "孤立语 · 九声六调", "familyNote": "汉藏语系 · 汉语族 · 粤语片", "wordOrder": "SVO", "script": "繁體字/粵拼" },
+      "ja": { "name": "日语", "native": "日本語", "feature": "黏着语 · 敬语体系", "familyNote": "语系归属存议 · 日本语族", "wordOrder": "SOV", "script": "假名/汉字" },
+      "ko": { "name": "韩语", "native": "한국어", "feature": "黏着语 · 敬语体系", "familyNote": "语系归属存议 · 韩语族", "wordOrder": "SOV", "script": "韩文" },
+      "vi": { "name": "越南语", "native": "Tiếng Việt", "feature": "孤立语 · 声调", "familyNote": "南亚语系 · 越芒语族", "wordOrder": "SVO", "script": "国语字" },
+      "en": { "name": "英语", "native": "English", "feature": "分析语 · 广泛通用", "familyNote": "西日耳曼语支", "wordOrder": "SVO", "script": "Latin" },
+      "de": { "name": "德语", "native": "Deutsch", "feature": "屈折语 · 四格系统", "familyNote": "西日耳曼语支", "wordOrder": "SVO/V2", "script": "Latin" },
+      "fr": { "name": "法语", "native": "Français", "feature": "屈折语 · 阴阳性", "familyNote": "西罗曼语支", "wordOrder": "SVO", "script": "Latin" },
+      "es": { "name": "西班牙语", "native": "Español", "feature": "屈折语 · 动词变位", "familyNote": "西罗曼语支", "wordOrder": "SVO", "script": "Latin" }
+    }
+  },
+  "wordbook": {
+    "pageTitle": "单词本",
+    "emptyTitle": "单词本",
+    "emptyHint": "在对比课堂中点击词汇即可收藏到这里",
+    "goToClassroom": "去对比课堂",
+    "headerLabel": "我的单词本",
+    "entryCount": "{count} 个词条 · {langCount} 种语言",
+    "searchPlaceholder": "搜索词汇或释义…",
+    "allFilter": "全部",
+    "noMatch": "没有匹配的词条",
+    "mastery": {
+      "0": "新词", "1": "学习中", "2": "熟悉", "3": "已掌握"
+    },
+    "languageNames": {
+      "zh": "中文", "yue": "粤语", "ja": "日语", "ko": "韩语",
+      "vi": "越南语", "en": "英语", "de": "德语", "fr": "法语", "es": "西班牙语"
+    },
+    "playAria": "播放发音",
+    "deleteAria": "删除"
+  },
+  "wordCard": {
+    "relationTypes": {
+      "cognate": "同源词 Cognate",
+      "borrowed": "汉字借词 Sino-Xenic",
+      "uncertain": "关系待定"
+    },
+    "meanings": "释义",
+    "etymology": "词源追溯",
+    "relationType": "关系类型",
+    "crossLanguage": "跨语言对应",
+    "bookmark": "收藏到单词本",
+    "playAria": "播放发音",
+    "underConstruction": "该词汇的详细信息尚在建设中",
+    "moreLanguages": "更多 {count} 种语言",
+    "formLabel": "词形: {lemma}",
+    "dialogTitle": "词汇详情: {word}",
+    "dialogDesc": "查看词汇 {word} 的详细信息"
+  },
+  "languageDetail": {
+    "influenceArrow": "影响 →",
+    "borrowedFromArrow": "← 借自",
+    "summary": "概述",
+    "timeline": "历史时间线",
+    "features": "显著特征",
+    "influences": "语言影响",
+    "otherLanguage": "English",
+    "dialogDesc": "查看 {name} 的历史由来和语言特征"
+  },
+  "multiLangSentence": {
+    "playAria": "播放 {lang} 发音"
+  },
+  "noData": {
+    "title": "暂无数据",
+    "description": "该场景的内容正在制作中"
+  }
+}

@@ -1,0 +1,4031 @@
+[
+  {
+    "id": "es-madre",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "madre",
+        "script": "latn",
+        "romanization": "madre"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈmaðɾe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "母亲",
+          "en": "mother",
+          "ja": "母",
+          "es": "madre"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*méh₂tēr"
+        }
+      ],
+      "cognateGroupId": "cog-mother",
+      "relationType": "cognate",
+      "notes": "PIE *méh₂tēr → Latin mater → Spanish madre"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-padre",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "padre",
+        "script": "latn",
+        "romanization": "padre"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈpaðɾe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "父亲",
+          "en": "father",
+          "ja": "父",
+          "es": "padre"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*ph₂tḗr"
+        }
+      ],
+      "cognateGroupId": "cog-father",
+      "relationType": "cognate",
+      "notes": "PIE *ph₂tḗr → Latin pater → Spanish padre"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-hermano",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "hermano",
+        "script": "latn",
+        "romanization": "hermano"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "eɾˈmano",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "兄弟",
+          "en": "brother",
+          "ja": "兄弟",
+          "es": "hermano"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*bʰréh₂tēr"
+        }
+      ],
+      "cognateGroupId": "cog-brother",
+      "relationType": "cognate",
+      "notes": "PIE *bʰréh₂tēr → Latin frater → Spanish hermano ( vía *frater → *herman por metátesis y pérdida de f- )"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-pie",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "pie",
+        "script": "latn",
+        "romanization": "pie"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "pje",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "脚",
+          "en": "foot",
+          "ja": "足",
+          "es": "pie"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*pṓds"
+        }
+      ],
+      "cognateGroupId": "cog-foot",
+      "relationType": "cognate",
+      "notes": "PIE *pṓds → Latin pes (gen. pedis) → Spanish pie"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-noche",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "noche",
+        "script": "latn",
+        "romanization": "noche"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈnotʃe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "夜晚",
+          "en": "night",
+          "ja": "夜",
+          "es": "noche"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*nókʷts"
+        }
+      ],
+      "cognateGroupId": "cog-night",
+      "relationType": "cognate",
+      "notes": "PIE *nókʷts → Latin nox (gen. noctis) → Spanish noche"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-nombre",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "nombre",
+        "script": "latn",
+        "romanization": "nombre"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈnombɾe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前",
+          "es": "nombre"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₁nómn̥"
+        }
+      ],
+      "cognateGroupId": "cog-name",
+      "relationType": "cognate",
+      "notes": "PIE *h₁nómn̥ → Latin nomen → Spanish nombre"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-nuevo",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "nuevo",
+        "script": "latn",
+        "romanization": "nuevo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈnweβo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "新的",
+          "en": "new",
+          "ja": "新しい",
+          "es": "nuevo"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*néwos"
+        }
+      ],
+      "cognateGroupId": "cog-new",
+      "relationType": "cognate",
+      "notes": "PIE *néwos → Latin novus → Spanish nuevo"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-tres",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "tres",
+        "script": "latn",
+        "romanization": "tres"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɾes",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "三",
+          "en": "three",
+          "ja": "三",
+          "es": "tres"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*tréyes"
+        }
+      ],
+      "cognateGroupId": "cog-three",
+      "relationType": "cognate",
+      "notes": "PIE *tréyes → Latin trēs → Spanish tres"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-corazon",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "corazón",
+        "script": "latn",
+        "romanization": "corazón"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "koɾaˈθon",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "心",
+          "en": "heart",
+          "ja": "心臓",
+          "es": "corazón"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*ḱérd"
+        }
+      ],
+      "cognateGroupId": "cog-heart",
+      "relationType": "cognate",
+      "notes": "PIE *ḱérd → Latin cor (gen. cordis) → Spanish corazón (diminutivo coraticulu → corazón)"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-ojo",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "ojo",
+        "script": "latn",
+        "romanization": "ojo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈoxo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "眼睛",
+          "en": "eye",
+          "ja": "目",
+          "es": "ojo"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₃ekʷ-"
+        }
+      ],
+      "cognateGroupId": "cog-eye",
+      "relationType": "cognate",
+      "notes": "PIE *h₃ekʷ- → Latin oculus → Spanish ojo"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-diente",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "diente",
+        "script": "latn",
+        "romanization": "diente"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈdjente",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "牙齿",
+          "en": "tooth",
+          "ja": "歯",
+          "es": "diente"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₃dónts"
+        }
+      ],
+      "cognateGroupId": "cog-tooth",
+      "relationType": "cognate",
+      "notes": "PIE *h₃dónts → Latin dens (gen. dentis) → Spanish diente"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-conocer",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "conocer",
+        "script": "latn",
+        "romanization": "conocer"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "koneˈθeɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "知道；认识",
+          "en": "to know (be acquainted with)",
+          "ja": "知る",
+          "es": "conocer"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*ǵneh₃-"
+        }
+      ],
+      "cognateGroupId": "cog-know",
+      "relationType": "cognate",
+      "notes": "PIE *ǵneh₃- → Latin gnōscere / cognōscere → Spanish conocer"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-estrella",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "estrella",
+        "script": "latn",
+        "romanization": "estrella"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "esˈtɾeʎa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "星星",
+          "en": "star",
+          "ja": "星",
+          "es": "estrella"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₂stḗr"
+        }
+      ],
+      "cognateGroupId": "cog-star",
+      "relationType": "cognate",
+      "notes": "PIE *h₂stḗr → Latin stella → Spanish estrella (con epéntesis de e-)"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-nieve",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "nieve",
+        "script": "latn",
+        "romanization": "nieve"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈnjeβe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "雪",
+          "en": "snow",
+          "ja": "雪",
+          "es": "nieve"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*snóygʷʰos"
+        }
+      ],
+      "cognateGroupId": "cog-snow",
+      "relationType": "cognate",
+      "notes": "PIE *snóygʷʰos → Latin nix (gen. nivis) → Spanish nieve"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-lobo",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "lobo",
+        "script": "latn",
+        "romanization": "lobo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈloβo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "狼",
+          "en": "wolf",
+          "ja": "オオカミ",
+          "es": "lobo"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*wĺ̥kʷos"
+        }
+      ],
+      "cognateGroupId": "cog-wolf",
+      "relationType": "cognate",
+      "notes": "PIE *wĺ̥kʷos → Latin lupus → Spanish lobo"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-sol",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "sol",
+        "script": "latn",
+        "romanization": "sol"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sol",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "太阳",
+          "en": "sun",
+          "ja": "太陽",
+          "es": "sol"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*sóh₂wl̥"
+        }
+      ],
+      "cognateGroupId": "cog-sun",
+      "relationType": "cognate",
+      "notes": "PIE *sóh₂wl̥ → Latin sōl → Spanish sol"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-luna",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "luna",
+        "script": "latn",
+        "romanization": "luna"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈluna",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "月亮",
+          "en": "moon",
+          "ja": "月",
+          "es": "luna"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*lówksnā"
+        }
+      ],
+      "cognateGroupId": "cog-moon",
+      "relationType": "cognate",
+      "notes": "PIE *lówksnā → Latin lūna → Spanish luna"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-dia",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "día",
+        "script": "latn",
+        "romanization": "día"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈdia",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天；日",
+          "en": "day",
+          "ja": "日",
+          "es": "día"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*dyḗws"
+        }
+      ],
+      "cognateGroupId": "cog-day",
+      "relationType": "cognate",
+      "notes": "PIE *dyḗws → Latin diēs → Spanish día"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-uno",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "uno",
+        "script": "latn",
+        "romanization": "uno"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈuno",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一",
+          "en": "one",
+          "ja": "一",
+          "es": "uno"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*óynos"
+        }
+      ],
+      "cognateGroupId": "cog-one",
+      "relationType": "cognate",
+      "notes": "PIE *óynos → Latin ūnus → Spanish uno"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-dos",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "dos",
+        "script": "latn",
+        "romanization": "dos"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "dos",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二",
+          "en": "two",
+          "ja": "二",
+          "es": "dos"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*dwóh₁"
+        }
+      ],
+      "cognateGroupId": "cog-two",
+      "relationType": "cognate",
+      "notes": "PIE *dwóh₁ → Latin duo → Spanish dos"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-miel",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "miel",
+        "script": "latn",
+        "romanization": "miel"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mjel",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "蜂蜜",
+          "en": "honey",
+          "ja": "蜂蜜",
+          "es": "miel"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*médʰu"
+        }
+      ],
+      "cognateGroupId": "cog-honey",
+      "relationType": "cognate",
+      "notes": "PIE *médʰu → Latin mel → Spanish miel"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-oro",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "oro",
+        "script": "latn",
+        "romanization": "oro"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈoɾo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "金",
+          "en": "gold",
+          "ja": "金",
+          "es": "oro"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₂é-h₂us-o-"
+        }
+      ],
+      "cognateGroupId": "cog-gold",
+      "relationType": "cognate",
+      "notes": "PIE *h₂é-h₂us-o- → Latin aurum → Spanish oro"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-sal",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "sal",
+        "script": "latn",
+        "romanization": "sal"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sal",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "盐",
+          "en": "salt",
+          "ja": "塩",
+          "es": "sal"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*séh₂ls"
+        }
+      ],
+      "cognateGroupId": "cog-salt",
+      "relationType": "cognate",
+      "notes": "PIE *séh₂ls → Latin sal → Spanish sal"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-estar",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "estar",
+        "script": "latn",
+        "romanization": "estar"
+      },
+      {
+        "text": "estoy",
+        "script": "latn",
+        "romanization": "estoy"
+      },
+      {
+        "text": "estás",
+        "script": "latn",
+        "romanization": "estás"
+      },
+      {
+        "text": "está",
+        "script": "latn",
+        "romanization": "está"
+      },
+      {
+        "text": "estamos",
+        "script": "latn",
+        "romanization": "estamos"
+      },
+      {
+        "text": "estáis",
+        "script": "latn",
+        "romanization": "estáis"
+      },
+      {
+        "text": "están",
+        "script": "latn",
+        "romanization": "están"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "esˈtaɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "在/是（状态）",
+          "en": "be (state)",
+          "ja": "いる/ある",
+          "de": "sein (Zustand)",
+          "fr": "être (état)",
+          "es": "estar",
+          "ko": "있다/이다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*steh₂-"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "cognate",
+      "notes": "PIE *steh₂- → Latin stāre → Spanish estar"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "es-grande",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "grande",
+        "script": "latn",
+        "romanization": "grande"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈɡɾande",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "大的",
+          "en": "big; great",
+          "ja": "大きい",
+          "es": "grande"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*ǵr̥h₂-nó-"
+        }
+      ],
+      "cognateGroupId": "cog-big",
+      "relationType": "cognate",
+      "notes": "PIE *ǵr̥h₂-nó- → Latin grandis → Spanish grande"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-bueno",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "bueno",
+        "script": "latn",
+        "romanization": "bueno"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈbweno",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好的",
+          "en": "good",
+          "ja": "良い",
+          "es": "bueno"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*dews-"
+        }
+      ],
+      "cognateGroupId": "cog-good",
+      "relationType": "uncertain",
+      "notes": "Latin bonus → Spanish bueno; 源自拉丁语 bonus，PIE 词源不确定，可能与 *dews- 有关"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-raton",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "ratón",
+        "script": "latn",
+        "romanization": "ratón"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "raˈton",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "老鼠",
+          "en": "mouse",
+          "ja": "ネズミ",
+          "es": "ratón"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*mūs"
+        }
+      ],
+      "cognateGroupId": "cog-mouse",
+      "relationType": "cognate",
+      "notes": "PIE *mūs → Latin mūs → Spanish ratón (from Latin rattus)"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-vaca",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "vaca",
+        "script": "latn",
+        "romanization": "vaca"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈbaka",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "牛",
+          "en": "cow",
+          "ja": "牛",
+          "es": "vaca"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*wórkʲe-h₂"
+        }
+      ],
+      "cognateGroupId": "cog-cow",
+      "relationType": "cognate",
+      "notes": "PIE *wórkʲe-h₂ → Latin vacca → Spanish vaca"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-cabeza",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "cabeza",
+        "script": "latn",
+        "romanization": "cabeza"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kaˈβeθa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "头",
+          "en": "head",
+          "ja": "頭",
+          "es": "cabeza"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*kaput"
+        }
+      ],
+      "cognateGroupId": "cog-head",
+      "relationType": "cognate",
+      "notes": "PIE *kaput → Latin caput → Spanish cabeza（经由通俗拉丁语 *capitia → cabeza）"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-boca",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "boca",
+        "script": "latn",
+        "romanization": "boca"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈboka",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "嘴",
+          "en": "mouth",
+          "ja": "口",
+          "es": "boca"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*bheu-"
+        }
+      ],
+      "cognateGroupId": "cog-mouth",
+      "relationType": "uncertain",
+      "notes": "Latin bucca（脸颊/嘴）→ Spanish boca；替代了拉丁语 ōs（嘴），PIE 词源不确定"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-oreja",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "oreja",
+        "script": "latn",
+        "romanization": "oreja"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oˈɾexa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "耳朵",
+          "en": "ear",
+          "ja": "耳",
+          "es": "oreja"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₂ṓws"
+        }
+      ],
+      "cognateGroupId": "cog-ear",
+      "relationType": "cognate",
+      "notes": "PIE *h₂ṓws → Latin auris → Spanish oreja（经由通俗拉丁语 *auricula → oreja）"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-oir",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "oír",
+        "script": "latn",
+        "romanization": "oír"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oˈiɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "听见",
+          "en": "to hear",
+          "ja": "聞く",
+          "es": "oír"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₂ṓws"
+        }
+      ],
+      "cognateGroupId": "cog-hear",
+      "relationType": "cognate",
+      "notes": "PIE *h₂ṓws → Latin audīre → Spanish oír"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-dar",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "dar",
+        "script": "latn",
+        "romanization": "dar"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "daɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "给",
+          "en": "to give",
+          "ja": "与える",
+          "es": "dar"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*deh₃-"
+        }
+      ],
+      "cognateGroupId": "cog-take",
+      "relationType": "cognate",
+      "notes": "PIE *deh₃- → Latin dare → Spanish dar"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-caliente",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "caliente",
+        "script": "latn",
+        "romanization": "caliente"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kaˈljente",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "热的",
+          "en": "hot",
+          "ja": "熱い",
+          "es": "caliente"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*keh₂l-"
+        }
+      ],
+      "cognateGroupId": "cog-hot",
+      "relationType": "cognate",
+      "notes": "PIE *keh₂l- → Latin calēns（calere 的现在分词）→ Spanish caliente"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-hola",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "hola",
+        "script": "latn",
+        "romanization": "hola"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈola",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你好",
+          "en": "hello",
+          "ja": "こんにちは",
+          "es": "hola"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "可能源自古西班牙语感叹词，词源不确定"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-gracias",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "gracias",
+        "script": "latn",
+        "romanization": "gracias"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈɡɾaθjas",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "谢谢",
+          "en": "thank you",
+          "ja": "ありがとう",
+          "es": "gracias"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Latin grātiae（恩惠、感谢）→ Spanish gracias"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-yo",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "yo",
+        "script": "latn",
+        "romanization": "yo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʝo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我",
+          "en": "I",
+          "ja": "私",
+          "es": "yo"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Latin ego → Spanish yo"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-tu",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "tú",
+        "script": "latn",
+        "romanization": "tú"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tu",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你",
+          "en": "you (singular informal)",
+          "ja": "あなた",
+          "es": "tú"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Latin tū → Spanish tú"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-ser",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "ser",
+        "script": "latn",
+        "romanization": "ser"
+      },
+      {
+        "text": "soy",
+        "script": "latn",
+        "romanization": "soy"
+      },
+      {
+        "text": "eres",
+        "script": "latn",
+        "romanization": "eres"
+      },
+      {
+        "text": "es",
+        "script": "latn",
+        "romanization": "es"
+      },
+      {
+        "text": "somos",
+        "script": "latn",
+        "romanization": "somos"
+      },
+      {
+        "text": "sois",
+        "script": "latn",
+        "romanization": "sois"
+      },
+      {
+        "text": "son",
+        "script": "latn",
+        "romanization": "son"
+      },
+      {
+        "text": "fui",
+        "script": "latn",
+        "romanization": "fui"
+      },
+      {
+        "text": "era",
+        "script": "latn",
+        "romanization": "era"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "seɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "是",
+          "en": "be",
+          "ja": "である",
+          "de": "sein",
+          "fr": "être",
+          "es": "ser",
+          "ko": "이다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "PIE",
+          "form": "*h₁es-"
+        }
+      ],
+      "cognateGroupId": "cg-copula",
+      "relationType": "cognate",
+      "notes": "PIE *h₁es- → Latin esse → Spanish ser"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "es-tener",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "tener",
+        "script": "latn",
+        "romanization": "tener"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "teˈneɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "有",
+          "en": "to have",
+          "ja": "持っている",
+          "es": "tener"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Latin tenēre（握住、持有）→ Spanish tener"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-querer",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "querer",
+        "script": "latn",
+        "romanization": "querer"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "keˈɾeɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "想；要",
+          "en": "to want; to love",
+          "ja": "欲する",
+          "es": "querer"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "源自拉丁语 quaerere（寻求、询问）→ Spanish querer"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-venir",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "venir",
+        "script": "latn",
+        "romanization": "venir"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "beˈniɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "来",
+          "en": "to come",
+          "ja": "来る",
+          "es": "venir"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Latin venīre → Spanish venir"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-hacer",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "hacer",
+        "script": "latn",
+        "romanization": "hacer"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aˈθeɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "做",
+          "en": "to do; to make",
+          "ja": "する",
+          "es": "hacer"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Latin facere → Spanish hacer（f- → h- → 零声母）"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-pequeno",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "pequeño",
+        "script": "latn",
+        "romanization": "pequeño"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "peˈkeɲo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "小的",
+          "en": "small",
+          "ja": "小さい",
+          "es": "pequeño"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "源自通俗拉丁语 *piccinus 或 *pittinus，词源不确定"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-ahora",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "ahora",
+        "script": "latn",
+        "romanization": "ahora"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aˈoɾa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "现在",
+          "en": "now",
+          "ja": "今",
+          "es": "ahora"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Latin ad hōram（此时）→ Spanish ahora"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-casa",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "casa",
+        "script": "latn",
+        "romanization": "casa"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈkasa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "房子",
+          "en": "house",
+          "ja": "家",
+          "es": "casa"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Latin casa（小屋、茅舍）→ Spanish casa"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-comer",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "comer",
+        "script": "latn",
+        "romanization": "comer"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "koˈmeɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "吃",
+          "en": "to eat",
+          "ja": "食べる",
+          "es": "comer"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Latin comedere（一起吃）→ Spanish comer"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-mucho",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "mucho",
+        "script": "latn",
+        "romanization": "mucho"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈmutʃo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "很多",
+          "en": "much; a lot",
+          "ja": "多い",
+          "es": "mucho"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "拉丁语 multus → 西班牙语 mucho（经由通俗拉丁语 *multice → mucho）"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-poder",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "poder",
+        "script": "latn",
+        "romanization": "poder"
+      },
+      {
+        "text": "puedo",
+        "script": "latn",
+        "romanization": "puedo"
+      },
+      {
+        "text": "puedes",
+        "script": "latn",
+        "romanization": "puedes"
+      },
+      {
+        "text": "puede",
+        "script": "latn",
+        "romanization": "puede"
+      },
+      {
+        "text": "podemos",
+        "script": "latn",
+        "romanization": "podemos"
+      },
+      {
+        "text": "pueden",
+        "script": "latn",
+        "romanization": "pueden"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "poˈðeɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "能/可以",
+          "en": "can",
+          "ja": "できる",
+          "de": "können",
+          "fr": "pouvoir",
+          "es": "poder",
+          "ko": "할 수 있다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "es-mi",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "mi",
+        "script": "latn",
+        "romanization": "mi"
+      },
+      {
+        "text": "mis",
+        "script": "latn",
+        "romanization": "mis"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我的",
+          "en": "my",
+          "ja": "私の",
+          "de": "mein",
+          "fr": "mon/ma",
+          "es": "mi",
+          "ko": "나의"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "es-cafe",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "café",
+        "script": "latn",
+        "romanization": "café"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈkafe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "咖啡",
+          "en": "coffee",
+          "ja": "コーヒー",
+          "de": "Kaffee",
+          "fr": "café",
+          "es": "café",
+          "ko": "커피"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-coffee",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-musica",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "música",
+        "script": "latn",
+        "romanization": "música"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈmusika",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "音乐",
+          "en": "music",
+          "ja": "音楽",
+          "de": "Musik",
+          "fr": "musique",
+          "es": "música",
+          "ko": "음악"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-music",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-hoy",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "hoy",
+        "script": "latn",
+        "romanization": "hoy"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oj",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今天",
+          "en": "today",
+          "ja": "今日",
+          "de": "heute",
+          "fr": "aujourd’hui",
+          "es": "hoy",
+          "ko": "오늘"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-adios",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Adiós",
+        "script": "latn",
+        "romanization": "Adiós"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aˈðjos",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "再见",
+          "en": "goodbye",
+          "ja": "さようなら",
+          "de": "Auf Wiedersehen",
+          "fr": "Au revoir",
+          "es": "Adiós",
+          "ko": "안녕히 가세요",
+          "vi": "Tạm biệt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodbye",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-buenosdias",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Buenos días",
+        "script": "latn",
+        "romanization": "Buenos días"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈbwenos ˈdias",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "早上好",
+          "en": "good morning",
+          "ja": "おはようございます",
+          "de": "Guten Morgen",
+          "fr": "Bonjour",
+          "es": "Buenos días",
+          "ko": "좋은 아침",
+          "vi": "Chào buổi sáng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodmorning",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-como",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Cómo",
+        "script": "latn",
+        "romanization": "Cómo"
+      },
+      {
+        "text": "cómo",
+        "script": "latn",
+        "romanization": "cómo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "komo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "怎么/如何",
+          "en": "how",
+          "ja": "どう",
+          "de": "wie",
+          "fr": "comment",
+          "es": "cómo",
+          "ko": "어떻게",
+          "vi": "như thế nào"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-muchogusto",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Mucho gusto",
+        "script": "latn",
+        "romanization": "Mucho gusto"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈmutʃo ˈɣusto",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "很高兴认识你",
+          "en": "Nice to meet you",
+          "ja": "はじめまして",
+          "de": "Freut mich",
+          "fr": "Enchanté",
+          "es": "Mucho gusto",
+          "ko": "만나서 반갑습니다",
+          "vi": "Rất vui được gặp bạn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-nicetomeetyou",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-llamar",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "llamar",
+        "script": "latn",
+        "romanization": "llamar"
+      },
+      {
+        "text": "llamo",
+        "script": "latn",
+        "romanization": "llamo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʎaˈmaɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "叫/名字",
+          "en": "name/call",
+          "ja": "名乗る",
+          "de": "heißen",
+          "fr": "appeler",
+          "es": "llamar",
+          "ko": "이름",
+          "vi": "tên/gọi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-chino",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "chino",
+        "script": "latn",
+        "romanization": "chino"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈtʃino",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "中国人",
+          "en": "Chinese",
+          "ja": "中国人",
+          "de": "Chinese",
+          "fr": "chinois",
+          "es": "chino",
+          "ko": "중국 사람",
+          "vi": "người Trung Quốc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-chinese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-estudiante",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "estudiante",
+        "script": "latn",
+        "romanization": "estudiante"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "estuˈðjante",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学生",
+          "en": "student",
+          "ja": "学生",
+          "de": "Student",
+          "fr": "étudiant",
+          "es": "estudiante",
+          "ko": "학생",
+          "vi": "sinh viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-student",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-japones",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "japonés",
+        "script": "latn",
+        "romanization": "japonés"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "xapoˈnes",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "日语",
+          "en": "Japanese",
+          "ja": "日本語",
+          "de": "Japanisch",
+          "fr": "japonais",
+          "es": "japonés",
+          "ko": "일본어",
+          "vi": "tiếng Nhật"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-japanese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "de-aprender",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "aprender",
+        "script": "latn",
+        "romanization": "aprender"
+      },
+      {
+        "text": "estoy aprendiendo",
+        "script": "latn",
+        "romanization": "estoy aprendiendo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "apɾenˈðeɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学/学习",
+          "en": "learn/study",
+          "ja": "勉強する",
+          "de": "lernen",
+          "fr": "apprendre",
+          "es": "aprender",
+          "ko": "공부하다",
+          "vi": "học"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-study",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-veinte",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "veinte",
+        "script": "latn",
+        "romanization": "veinte"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈbejnte",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二十",
+          "en": "twenty",
+          "ja": "二十",
+          "de": "zwanzig",
+          "fr": "vingt",
+          "es": "veinte",
+          "ko": "스물",
+          "vi": "hai mươi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-ano",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "año",
+        "script": "latn",
+        "romanization": "año"
+      },
+      {
+        "text": "años",
+        "script": "latn",
+        "romanization": "años"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aɲo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "岁/年",
+          "en": "year/years old",
+          "ja": "歳",
+          "de": "Jahr",
+          "fr": "an",
+          "es": "año",
+          "ko": "살",
+          "vi": "tuổi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-arroz",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "arroz",
+        "script": "latn",
+        "romanization": "arroz"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aˈroθ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "米饭",
+          "en": "rice",
+          "ja": "ご飯",
+          "de": "Reis",
+          "fr": "riz",
+          "es": "arroz",
+          "ko": "밥",
+          "vi": "cơm"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-rice",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-agua",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "agua",
+        "script": "latn",
+        "romanization": "agua"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈaɣwa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "水",
+          "en": "water",
+          "ja": "水",
+          "de": "Wasser",
+          "fr": "eau",
+          "es": "agua",
+          "ko": "물",
+          "vi": "nước"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-vaso",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "un vaso",
+        "script": "latn",
+        "romanization": "un vaso"
+      },
+      {
+        "text": "vaso",
+        "script": "latn",
+        "romanization": "vaso"
+      },
+      {
+        "text": "un",
+        "script": "latn",
+        "romanization": "un"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈbaso",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "杯/玻璃杯",
+          "en": "glass/cup",
+          "ja": "一杯",
+          "de": "Glas",
+          "fr": "verre",
+          "es": "vaso",
+          "ko": "잔",
+          "vi": "ly"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-porfavor",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "por favor",
+        "script": "latn",
+        "romanization": "por favor"
+      },
+      {
+        "text": "favor",
+        "script": "latn",
+        "romanization": "favor"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "poɾ faˈβoɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "请",
+          "en": "please",
+          "ja": "ください",
+          "de": "bitte",
+          "fr": "s'il vous plaît",
+          "es": "por favor",
+          "ko": "주세요",
+          "vi": "làm ơn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-delicioso",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "delicioso",
+        "script": "latn",
+        "romanization": "delicioso"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "deliˈθjoso",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好吃",
+          "en": "delicious",
+          "ja": "おいしい",
+          "de": "lecker",
+          "fr": "délicieux",
+          "es": "delicioso",
+          "ko": "맛있다",
+          "vi": "ngon"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-cuenta",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "cuenta",
+        "script": "latn",
+        "romanization": "cuenta"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ˈkwenta",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "买单",
+          "en": "check/bill",
+          "ja": "会計",
+          "de": "Rechnung",
+          "fr": "addition",
+          "es": "cuenta",
+          "ko": "계산서",
+          "vi": "tiền"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-este",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "este",
+        "script": "latn",
+        "romanization": "este"
+      },
+      {
+        "text": "Esta",
+        "script": "latn",
+        "romanization": "Esta"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "este",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这/那",
+          "en": "this/that",
+          "ja": "これ/それ",
+          "de": "dies/das",
+          "fr": "ce/ça",
+          "es": "este/esto",
+          "ko": "이것/그것",
+          "vi": "này/đó"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-cuanto",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Cuánto",
+        "script": "latn",
+        "romanization": "Cuánto"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kwanto",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "多少",
+          "en": "how much",
+          "ja": "いくら",
+          "de": "wie viel",
+          "fr": "combien",
+          "es": "cuánto",
+          "ko": "얼마",
+          "vi": "bao nhiêu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-costar",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "cuesta",
+        "script": "latn",
+        "romanization": "cuesta"
+      },
+      {
+        "text": "costar",
+        "script": "latn",
+        "romanization": "costar"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kosˈtaɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "花费/值",
+          "en": "cost",
+          "ja": "かかる",
+          "de": "kosten",
+          "fr": "coûter",
+          "es": "costar",
+          "ko": "비용이 들다",
+          "vi": "trị giá"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-caro",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "caro",
+        "script": "latn",
+        "romanization": "caro"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kaɾo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "贵的",
+          "en": "expensive",
+          "ja": "高い",
+          "de": "teuer",
+          "fr": "cher",
+          "es": "caro",
+          "ko": "비싸다",
+          "vi": "đắt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-demasiado",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Demasiado",
+        "script": "latn",
+        "romanization": "Demasiado"
+      },
+      {
+        "text": "demasiado",
+        "script": "latn",
+        "romanization": "demasiado"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "demasjaðo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "太/过于",
+          "en": "too",
+          "ja": "すぎる",
+          "de": "zu",
+          "fr": "trop",
+          "es": "demasiado",
+          "ko": "너무",
+          "vi": "quá"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-tarjeta",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "tarjeta",
+        "script": "latn",
+        "romanization": "tarjeta"
+      },
+      {
+        "text": "pagar con tarjeta",
+        "script": "latn",
+        "romanization": "pagar con tarjeta"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "taɾxeta",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "卡/卡片",
+          "en": "card",
+          "ja": "カード",
+          "de": "Karte",
+          "fr": "carte",
+          "es": "tarjeta",
+          "ko": "카드",
+          "vi": "thẻ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-card",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "estacion",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "estación",
+        "script": "latn",
+        "romanization": "estación"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "estaθjon",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "车站",
+          "en": "station",
+          "ja": "駅",
+          "de": "Bahnhof",
+          "fr": "gare",
+          "es": "estación",
+          "ko": "역",
+          "vi": "nhà ga"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-donde",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Dónde",
+        "script": "latn",
+        "romanization": "Dónde"
+      },
+      {
+        "text": "dónde",
+        "script": "latn",
+        "romanization": "dónde"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "donde",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哪里",
+          "en": "where",
+          "ja": "どこ",
+          "de": "wo",
+          "fr": "où",
+          "es": "dónde",
+          "ko": "어디",
+          "vi": "đâu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-seguir",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Siga",
+        "script": "latn",
+        "romanization": "Siga"
+      },
+      {
+        "text": "seguir",
+        "script": "latn",
+        "romanization": "seguir"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "seˈɣiɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "走/去",
+          "en": "go/walk",
+          "ja": "行く",
+          "de": "gehen",
+          "fr": "aller",
+          "es": "seguir",
+          "ko": "가다",
+          "vi": "đi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-recto",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "recto",
+        "script": "latn",
+        "romanization": "recto"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɾekto",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一直/直",
+          "en": "straight",
+          "ja": "まっすぐ",
+          "de": "geradeaus",
+          "fr": "tout droit",
+          "es": "recto",
+          "ko": "똑바로",
+          "vi": "thẳng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-girar",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Gire",
+        "script": "latn",
+        "romanization": "Gire"
+      },
+      {
+        "text": "girar",
+        "script": "latn",
+        "romanization": "girar"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "xiˈɾaɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "转",
+          "en": "turn",
+          "ja": "曲がる",
+          "de": "biegen",
+          "fr": "tourner",
+          "es": "girar",
+          "ko": "돌다",
+          "vi": "rẽ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-izquierda",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "izquierda",
+        "script": "latn",
+        "romanization": "izquierda"
+      },
+      {
+        "text": "a la izquierda",
+        "script": "latn",
+        "romanization": "a la izquierda"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "iθjeɾða",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "左",
+          "en": "left",
+          "ja": "左",
+          "de": "links",
+          "fr": "gauche",
+          "es": "izquierda",
+          "ko": "왼쪽",
+          "vi": "trái"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-quehora",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Qué hora",
+        "script": "latn",
+        "romanization": "Qué hora"
+      },
+      {
+        "text": "hora",
+        "script": "latn",
+        "romanization": "hora"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oɾa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "几点",
+          "en": "what time",
+          "ja": "何時",
+          "de": "wie spät",
+          "fr": "quelle heure",
+          "es": "qué hora",
+          "ko": "몇 시",
+          "vi": "mấy giờ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-lunes",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "lunes",
+        "script": "latn",
+        "romanization": "lunes"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "lunes",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "星期一",
+          "en": "Monday",
+          "ja": "月曜日",
+          "de": "Montag",
+          "fr": "lundi",
+          "es": "lunes",
+          "ko": "월요일",
+          "vi": "thứ Hai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-llover",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "llover",
+        "script": "latn",
+        "romanization": "llover"
+      },
+      {
+        "text": "Llovió",
+        "script": "latn",
+        "romanization": "Llovió"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʎobeɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "雨/下雨",
+          "en": "rain",
+          "ja": "雨/降る",
+          "de": "Regen/regnen",
+          "fr": "pluie/pleuvoir",
+          "es": "lluvia/llover",
+          "ko": "비",
+          "vi": "mưa"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-leer",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "leer",
+        "script": "latn",
+        "romanization": "leer"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "leˈeɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "读/阅读",
+          "en": "read",
+          "ja": "読む",
+          "de": "lesen",
+          "fr": "lire",
+          "es": "leer",
+          "ko": "읽다",
+          "vi": "đọc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-gustar",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "gustar",
+        "script": "latn",
+        "romanization": "gustar"
+      },
+      {
+        "text": "gusta",
+        "script": "latn",
+        "romanization": "gusta"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡusˈtaɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喜欢",
+          "en": "like",
+          "ja": "好き",
+          "de": "mögen",
+          "fr": "aimer",
+          "es": "gustar",
+          "ko": "좋아하다",
+          "vi": "thích"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "es-te",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "te",
+        "script": "latn",
+        "romanization": "te"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "te",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你",
+          "en": "you",
+          "ja": "あなた",
+          "de": "du/Sie",
+          "fr": "vous",
+          "es": "tú/usted",
+          "ko": "당신",
+          "vi": "bạn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-manana",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "mañana",
+        "script": "latn",
+        "romanization": "mañana"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "maɲana",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "明天",
+          "en": "tomorrow",
+          "ja": "明日",
+          "de": "morgen",
+          "fr": "demain",
+          "es": "mañana",
+          "ko": "내일",
+          "vi": "ngày mai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-cuidar",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Cuídate",
+        "script": "latn",
+        "romanization": "Cuídate"
+      },
+      {
+        "text": "cuidar",
+        "script": "latn",
+        "romanization": "cuidar"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kwiˈðaɾ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保重",
+          "en": "take care",
+          "ja": "お元気で",
+          "de": "aufpassen",
+          "fr": "prendre soin",
+          "es": "cuidar",
+          "ko": "잘 지내다",
+          "vi": "bảo trọng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-viaje",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "viaje",
+        "script": "latn",
+        "romanization": "viaje"
+      },
+      {
+        "text": "Buen viaje",
+        "script": "latn",
+        "romanization": "Buen viaje"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "bjaχe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一路平安",
+          "en": "safe trip",
+          "ja": "気をつけて",
+          "de": "Gute Reise",
+          "fr": "Bon voyage",
+          "es": "Buen viaje",
+          "ko": "안전하게 가세요",
+          "vi": "Chúc may mắn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-mantener",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Mantengamos",
+        "script": "latn",
+        "romanization": "Mantengamos"
+      },
+      {
+        "text": "mantener",
+        "script": "latn",
+        "romanization": "mantener"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保持",
+          "en": "keep",
+          "ja": "連絡する",
+          "de": "bleiben",
+          "fr": "rester",
+          "es": "mantener",
+          "ko": "연락하다",
+          "vi": "giữ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-contacto",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "contacto",
+        "script": "latn",
+        "romanization": "contacto"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "konˈtakto",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "联系",
+          "en": "contact",
+          "ja": "連絡",
+          "de": "Kontakt",
+          "fr": "contact",
+          "es": "contacto",
+          "ko": "연락",
+          "vi": "liên lạc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-hasta",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Hasta",
+        "script": "latn",
+        "romanization": "Hasta"
+      },
+      {
+        "text": "hasta",
+        "script": "latn",
+        "romanization": "hasta"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "asta",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "见/再见",
+          "en": "see",
+          "ja": "また",
+          "de": "bis",
+          "fr": "à",
+          "es": "hasta",
+          "ko": "보다",
+          "vi": "gặp"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-min2",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "Min",
+        "script": "latn",
+        "romanization": "Min"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前",
+          "de": "Name",
+          "fr": "nom",
+          "es": "nombre",
+          "ko": "이름",
+          "vi": "tên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "es-me3",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "me",
+        "script": "latn",
+        "romanization": "me"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "me",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我(宾格)",
+          "en": "me",
+          "ja": "私",
+          "de": "mir/mich",
+          "fr": "moi",
+          "es": "me",
+          "ko": "나를",
+          "vi": "tôi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-esto4",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "esto",
+        "script": "latn",
+        "romanization": "esto"
+      },
+      {
+        "text": "Esto",
+        "script": "latn",
+        "romanization": "Esto"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这",
+          "en": "this",
+          "ja": "これ",
+          "de": "dies",
+          "fr": "ceci",
+          "es": "esto",
+          "ko": "이것",
+          "vi": "này"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "es-profesor3",
+    "languageCode": "es",
+    "writtenForms": [
+      {
+        "text": "profesor",
+        "script": "latn",
+        "romanization": "profesor"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "老师",
+          "en": "teacher",
+          "ja": "先生",
+          "de": "Lehrer",
+          "fr": "professeur",
+          "es": "profesor",
+          "ko": "선생님",
+          "vi": "giáo viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  }
+]

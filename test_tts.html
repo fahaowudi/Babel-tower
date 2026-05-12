@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TTS Test</title>
+</head>
+<body>
+    <h1>Web Speech API Test</h1>
+    <button onclick="testVoices()">List Available Voices</button>
+    <pre id="voices"></pre>
+    
+    <h2>Test Speech</h2>
+    <button onclick="testSpeech('zh-CN', '你好')">测试中文</button>
+    <button onclick="testSpeech('en-US', 'Hello')">Test English</button>
+    <button onclick="testSpeech('ja-JP', 'こんにちは')">テスト日本語</button>
+    <button onclick="testSpeech('ko-KR', '안녕하세요')">테스트 한국어</button>
+    <button onclick="testSpeech('de-DE', 'Hallo')">Test Deutsch</button>
+    <button onclick="testSpeech('fr-FR', 'Bonjour')">Test Français</button>
+    <button onclick="testSpeech('es-ES', 'Hola')">Test Español</button>
+    <button onclick="testSpeech('vi-VN', 'Xin chào')">Test Tiếng Việt</button>
+    
+    <script>
+        function testVoices() {
+            const voices = speechSynthesis.getVoices();
+            const result = voices.map(v => `${v.lang} - ${v.name}`).join('\n');
+            document.getElementById('voices').textContent = result || 'No voices found';
+        }
+        
+        function testSpeech(lang, text) {
+            const u = new SpeechSynthesisUtterance(text);
+            u.lang = lang;
+            speechSynthesis.speak(u);
+        }
+        
+        speechSynthesis.onvoiceschanged = testVoices;
+    </script>
+</body>
+</html>

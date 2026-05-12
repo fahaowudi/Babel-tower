@@ -1,0 +1,2590 @@
+[
+  {
+    "id": "cog-mother",
+    "protoForm": "*méh₂tēr",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "母亲",
+      "en": "mother"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-mother",
+        "form": "mother"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Mutter",
+        "form": "Mutter"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-mere",
+        "form": "mère"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-madre",
+        "form": "madre"
+      }
+    ]
+  },
+  {
+    "id": "cog-father",
+    "protoForm": "*ph₂tḗr",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "父亲",
+      "en": "father"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-father",
+        "form": "father"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Vater",
+        "form": "Vater"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-pere",
+        "form": "père"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-padre",
+        "form": "padre"
+      }
+    ]
+  },
+  {
+    "id": "cog-brother",
+    "protoForm": "*bʰréh₂tēr",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "兄弟",
+      "en": "brother"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-brother",
+        "form": "brother"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-bruder",
+        "form": "Bruder"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-frere",
+        "form": "frère"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-hermano",
+        "form": "hermano"
+      }
+    ]
+  },
+  {
+    "id": "cog-eat",
+    "protoForm": "*h₁ed-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "吃",
+      "en": "eat"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-eat",
+        "form": "eat"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-essen",
+        "form": "essen"
+      }
+    ]
+  },
+  {
+    "id": "cog-foot",
+    "protoForm": "*pṓds",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "脚",
+      "en": "foot"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-foot",
+        "form": "foot"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Fuss",
+        "form": "Fuß"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-pied",
+        "form": "pied"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-pie",
+        "form": "pie"
+      }
+    ]
+  },
+  {
+    "id": "cog-water",
+    "protoForm": "*wódr̥",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "水",
+      "en": "water"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-water",
+        "form": "water"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Wasser",
+        "form": "Wasser"
+      }
+    ]
+  },
+  {
+    "id": "cog-night",
+    "protoForm": "*nókʷts",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "夜晚",
+      "en": "night"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-night",
+        "form": "night"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Nacht",
+        "form": "Nacht"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-nuit",
+        "form": "nuit"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-noche",
+        "form": "noche"
+      }
+    ]
+  },
+  {
+    "id": "cog-name",
+    "protoForm": "*h₁nómn̥",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "名字",
+      "en": "name"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-name",
+        "form": "name"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Name",
+        "form": "Name"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-nom",
+        "form": "nom"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-nombre",
+        "form": "nombre"
+      }
+    ]
+  },
+  {
+    "id": "cog-new",
+    "protoForm": "*néwos",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "新的",
+      "en": "new"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-new",
+        "form": "new"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-neu",
+        "form": "neu"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-nouveau",
+        "form": "nouveau"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-nuevo",
+        "form": "nuevo"
+      }
+    ]
+  },
+  {
+    "id": "cog-three",
+    "protoForm": "*tréyes",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "三",
+      "en": "three"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-three",
+        "form": "three"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-drei",
+        "form": "drei"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-trois",
+        "form": "trois"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-tres",
+        "form": "tres"
+      }
+    ]
+  },
+  {
+    "id": "cog-heart",
+    "protoForm": "*ḱḗr",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "心",
+      "en": "heart"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-heart",
+        "form": "heart"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-herz",
+        "form": "Herz"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-coeur",
+        "form": "cœur"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-corazon",
+        "form": "corazón"
+      }
+    ]
+  },
+  {
+    "id": "cog-eye",
+    "protoForm": "*h₃ókʷs",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "眼睛",
+      "en": "eye"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-eye",
+        "form": "eye"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Auge",
+        "form": "Auge"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-oeil",
+        "form": "œil"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-ojo",
+        "form": "ojo"
+      }
+    ]
+  },
+  {
+    "id": "cog-nose",
+    "protoForm": "*nás-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "鼻子",
+      "en": "nose"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-nose",
+        "form": "nose"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-nase",
+        "form": "Nase"
+      }
+    ]
+  },
+  {
+    "id": "cog-tooth",
+    "protoForm": "*h₃dónts",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "牙齿",
+      "en": "tooth"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-tooth",
+        "form": "tooth"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-zahn",
+        "form": "Zahn"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-dent",
+        "form": "dent"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-diente",
+        "form": "diente"
+      }
+    ]
+  },
+  {
+    "id": "cog-hand",
+    "protoForm": "*ǵʰesr-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "手",
+      "en": "hand"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-hand",
+        "form": "hand"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Hand",
+        "form": "Hand"
+      }
+    ]
+  },
+  {
+    "id": "cog-know",
+    "protoForm": "*ǵneh₃-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "知道",
+      "en": "know"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-know",
+        "form": "know"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-connaitre",
+        "form": "connaître"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-conocer",
+        "form": "conocer"
+      }
+    ]
+  },
+  {
+    "id": "cog-see",
+    "protoForm": "*sekʷ-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "看见",
+      "en": "see"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-see",
+        "form": "see"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-sehen",
+        "form": "sehen"
+      }
+    ]
+  },
+  {
+    "id": "cog-give",
+    "protoForm": "*ǵeh₁bʰ-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "给",
+      "en": "give"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-give",
+        "form": "give"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-geben",
+        "form": "geben"
+      }
+    ]
+  },
+  {
+    "id": "cog-star",
+    "protoForm": "*h₂stḗr",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "星星",
+      "en": "star"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-star",
+        "form": "star"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-stern",
+        "form": "Stern"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-etoile",
+        "form": "étoile"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-estrella",
+        "form": "estrella"
+      }
+    ]
+  },
+  {
+    "id": "cog-fire",
+    "protoForm": "*h₁n̥gʷnís",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "火",
+      "en": "fire"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-fire",
+        "form": "fire"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-feu",
+        "form": "feu"
+      }
+    ]
+  },
+  {
+    "id": "cog-snow",
+    "protoForm": "*snóygʷʰos",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "雪",
+      "en": "snow"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-snow",
+        "form": "snow"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-schnee",
+        "form": "Schnee"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-neige",
+        "form": "neige"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-nieve",
+        "form": "nieve"
+      }
+    ]
+  },
+  {
+    "id": "cog-sleep",
+    "protoForm": "*swép-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "睡觉",
+      "en": "sleep"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-sleep",
+        "form": "sleep"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-schlafen",
+        "form": "schlafen"
+      }
+    ]
+  },
+  {
+    "id": "cog-wolf",
+    "protoForm": "*wĺ̥kʷos",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "狼",
+      "en": "wolf"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-wolf",
+        "form": "wolf"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-wolf",
+        "form": "Wolf"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-loup",
+        "form": "loup"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-lobo",
+        "form": "lobo"
+      }
+    ]
+  },
+  {
+    "id": "cog-bear",
+    "protoForm": "*h₂ŕ̥tḱos",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "熊",
+      "en": "bear"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-bear",
+        "form": "bear"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-bar",
+        "form": "Bär"
+      }
+    ]
+  },
+  {
+    "id": "cog-tree",
+    "protoForm": "*dóru",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "树",
+      "en": "tree"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-tree",
+        "form": "tree"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-baum",
+        "form": "Baum"
+      }
+    ]
+  },
+  {
+    "id": "cog-stone",
+    "protoForm": "*stā-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "石头",
+      "en": "stone"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-stone",
+        "form": "stone"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-stein",
+        "form": "Stein"
+      }
+    ]
+  },
+  {
+    "id": "cog-sun",
+    "protoForm": "*sóh₂wl̥",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "太阳",
+      "en": "sun"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-sun",
+        "form": "sun"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Sonne",
+        "form": "Sonne"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-soleil",
+        "form": "soleil"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-sol",
+        "form": "sol"
+      }
+    ]
+  },
+  {
+    "id": "cog-moon",
+    "protoForm": "*mēh₁n̥s",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "月亮",
+      "en": "moon"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-moon",
+        "form": "moon"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Mond",
+        "form": "Mond"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-lune",
+        "form": "lune"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-luna",
+        "form": "luna"
+      }
+    ]
+  },
+  {
+    "id": "cog-day",
+    "protoForm": "*dyēws",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "天/日",
+      "en": "day"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-day",
+        "form": "day"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Tag",
+        "form": "Tag"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-jour",
+        "form": "jour"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-dia",
+        "form": "día"
+      }
+    ]
+  },
+  {
+    "id": "cog-one",
+    "protoForm": "*óynos",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "一",
+      "en": "one"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-one",
+        "form": "one"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-eins",
+        "form": "eins"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-un",
+        "form": "un"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-uno",
+        "form": "uno"
+      }
+    ]
+  },
+  {
+    "id": "cog-two",
+    "protoForm": "*dwóh₁",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "二",
+      "en": "two"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-two",
+        "form": "two"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-zwei",
+        "form": "zwei"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-deux",
+        "form": "deux"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-dos",
+        "form": "dos"
+      }
+    ]
+  },
+  {
+    "id": "cog-honey",
+    "protoForm": "*médʰu",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "蜂蜜",
+      "en": "honey"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-mead",
+        "form": "mead"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-met",
+        "form": "Met"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-miel",
+        "form": "miel"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-miel",
+        "form": "miel"
+      }
+    ]
+  },
+  {
+    "id": "cog-wheel",
+    "protoForm": "*kʷékʷlos",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "轮子",
+      "en": "wheel"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-wheel",
+        "form": "wheel"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-rad",
+        "form": "Rad"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-roue",
+        "form": "roue"
+      }
+    ]
+  },
+  {
+    "id": "cog-gold",
+    "protoForm": "*ǵʰelh₃-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "金",
+      "en": "gold"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-gold",
+        "form": "gold"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-gold",
+        "form": "Gold"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-or",
+        "form": "or"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-oro",
+        "form": "oro"
+      }
+    ]
+  },
+  {
+    "id": "cog-salt",
+    "protoForm": "*séh₂ls",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "盐",
+      "en": "salt"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-salt",
+        "form": "salt"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-salz",
+        "form": "Salz"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-sel",
+        "form": "sel"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-sal",
+        "form": "sal"
+      }
+    ]
+  },
+  {
+    "id": "cog-wool",
+    "protoForm": "*h₂wĺ̥h₁neh₂",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "羊毛",
+      "en": "wool"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-wool",
+        "form": "wool"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-wolle",
+        "form": "Wolle"
+      }
+    ]
+  },
+  {
+    "id": "cog-blood",
+    "protoForm": "*krewh₂-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "血",
+      "en": "blood"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-blood",
+        "form": "blood"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-blut",
+        "form": "Blut"
+      }
+    ]
+  },
+  {
+    "id": "cog-bone",
+    "protoForm": "*bʰóst-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "骨头",
+      "en": "bone"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-bone",
+        "form": "bone"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-knochen",
+        "form": "Knochen"
+      }
+    ]
+  },
+  {
+    "id": "cog-walk",
+    "protoForm": "*h₁ey-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "走",
+      "en": "walk/go"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-go",
+        "form": "go"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-gehen",
+        "form": "gehen"
+      }
+    ]
+  },
+  {
+    "id": "cog-speak",
+    "protoForm": "*sekʷ-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "说",
+      "en": "say/speak"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-say",
+        "form": "say"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-sagen",
+        "form": "sagen"
+      }
+    ]
+  },
+  {
+    "id": "cog-stand",
+    "protoForm": "*steh₂-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "站",
+      "en": "stand"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-stand",
+        "form": "stand"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-stehen",
+        "form": "stehen"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-se-tenir",
+        "form": "se tenir"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-estar",
+        "form": "estar"
+      }
+    ]
+  },
+  {
+    "id": "cog-big",
+    "protoForm": "*méǵh₂-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "大",
+      "en": "big/great"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-much",
+        "form": "much"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-mehr",
+        "form": "mehr"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-grand",
+        "form": "grand"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-grande",
+        "form": "grande"
+      }
+    ]
+  },
+  {
+    "id": "cog-good",
+    "protoForm": "*deh₁ru-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "好",
+      "en": "good"
+    },
+    "confidence": "uncertain",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "de",
+        "wordId": "de-gut",
+        "form": "gut"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-bon",
+        "form": "bon"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-bueno",
+        "form": "bueno"
+      }
+    ]
+  },
+  {
+    "id": "cog-mouse",
+    "protoForm": "*mūs",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "老鼠",
+      "en": "mouse"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-mouse",
+        "form": "mouse"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-maus",
+        "form": "Maus"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-souris",
+        "form": "souris"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-raton",
+        "form": "ratón"
+      }
+    ]
+  },
+  {
+    "id": "cog-cow",
+    "protoForm": "*gʷṓws",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "牛",
+      "en": "cow"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-cow",
+        "form": "cow"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-kuh",
+        "form": "Kuh"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-vache",
+        "form": "vache"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-vaca",
+        "form": "vaca"
+      }
+    ]
+  },
+  {
+    "id": "cog-head",
+    "protoForm": "*kaput",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "头",
+      "en": "head"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-head",
+        "form": "head"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Kopf",
+        "form": "Kopf"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-tete",
+        "form": "chef"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-cabeza",
+        "form": "cabeza"
+      }
+    ]
+  },
+  {
+    "id": "cog-mouth",
+    "protoForm": "*men-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "嘴",
+      "en": "mouth"
+    },
+    "confidence": "uncertain",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "de",
+        "wordId": "de-Mund",
+        "form": "Mund"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-bouche",
+        "form": "bouche"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-boca",
+        "form": "boca"
+      }
+    ]
+  },
+  {
+    "id": "cog-ear",
+    "protoForm": "*h₂ḱous-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "耳朵",
+      "en": "ear"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-ear",
+        "form": "ear"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-Ohr",
+        "form": "Ohr"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-oreille",
+        "form": "oreille"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-oreja",
+        "form": "oreja"
+      }
+    ]
+  },
+  {
+    "id": "cog-hear",
+    "protoForm": "*h₂ḱous-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "听见",
+      "en": "hear"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-hear",
+        "form": "hear"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-hoeren",
+        "form": "hören"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-entendre",
+        "form": "entendre"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-oir",
+        "form": "oír"
+      }
+    ]
+  },
+  {
+    "id": "cog-take",
+    "protoForm": "*deh₃-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "拿",
+      "en": "take/give"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "de",
+        "wordId": "de-nehmen",
+        "form": "nehmen"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-donner",
+        "form": "donner"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-dar",
+        "form": "dar"
+      }
+    ]
+  },
+  {
+    "id": "cog-hot",
+    "protoForm": "*gʷʰerm-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "热",
+      "en": "hot/warm"
+    },
+    "confidence": "cognate",
+    "source": "AHD of Indo-European Roots (Watkins)",
+    "words": [
+      {
+        "languageCode": "en",
+        "wordId": "en-warm",
+        "form": "warm"
+      },
+      {
+        "languageCode": "de",
+        "wordId": "de-warm",
+        "form": "warm"
+      },
+      {
+        "languageCode": "fr",
+        "wordId": "fr-chaud",
+        "form": "chaud"
+      },
+      {
+        "languageCode": "es",
+        "wordId": "es-caliente",
+        "form": "caliente"
+      }
+    ]
+  },
+  {
+    "id": "sin-study",
+    "protoForm": "學",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "学习",
+      "en": "study"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-xue",
+        "form": "学"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-gaku",
+        "form": "学 (がく)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-hak",
+        "form": "학 (hak)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-hoc",
+        "form": "học"
+      },
+      {
+        "languageCode": "yue",
+        "wordId": "yue-hok6",
+        "form": "學"
+      }
+    ]
+  },
+  {
+    "id": "sin-university",
+    "protoForm": "大學",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "大学",
+      "en": "university"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-daxue",
+        "form": "大学"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-daigaku",
+        "form": "大学 (だいがく)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-daehak",
+        "form": "대학 (daehak)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-daihoc",
+        "form": "đại học"
+      }
+    ]
+  },
+  {
+    "id": "sin-culture",
+    "protoForm": "文化",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "文化",
+      "en": "culture"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-wenhua",
+        "form": "文化"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-bunka",
+        "form": "文化 (ぶんか)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-munhwa",
+        "form": "문화 (munhwa)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-vanho",
+        "form": "văn hóa"
+      }
+    ]
+  },
+  {
+    "id": "sin-china",
+    "protoForm": "中國",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "中国",
+      "en": "China"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-zhongguo",
+        "form": "中国"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-chugoku",
+        "form": "中国 (ちゅうごく)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-jungguk",
+        "form": "중국 (jungguk)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-trungquoc",
+        "form": "Trung Quốc"
+      }
+    ]
+  },
+  {
+    "id": "sin-language",
+    "protoForm": "語言",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "语言",
+      "en": "language"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-yuyan",
+        "form": "语言"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-gengo",
+        "form": "言語 (げんご)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-eoneo",
+        "form": "언어 (eoneo)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-ngon-ngu",
+        "form": "ngôn ngữ"
+      }
+    ]
+  },
+  {
+    "id": "sin-east",
+    "protoForm": "東",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "东",
+      "en": "east"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-dong",
+        "form": "东"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-to",
+        "form": "東 (とう)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-dong",
+        "form": "동 (dong)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-dong-dir",
+        "form": "đông"
+      }
+    ]
+  },
+  {
+    "id": "sin-south",
+    "protoForm": "南",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "南",
+      "en": "south"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-nan",
+        "form": "南"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-nan",
+        "form": "南 (なん)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-nam",
+        "form": "남 (nam)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-nam",
+        "form": "nam"
+      }
+    ]
+  },
+  {
+    "id": "sin-west",
+    "protoForm": "西",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "西",
+      "en": "west"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-xi",
+        "form": "西"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-sei",
+        "form": "西 (せい)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-seo",
+        "form": "서 (seo)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-tay",
+        "form": "tây"
+      }
+    ]
+  },
+  {
+    "id": "sin-north",
+    "protoForm": "北",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "北",
+      "en": "north"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-bei",
+        "form": "北"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-hoku",
+        "form": "北 (ほく)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-buk",
+        "form": "북 (buk)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-bac",
+        "form": "bắc"
+      }
+    ]
+  },
+  {
+    "id": "sin-mountain",
+    "protoForm": "山",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "山",
+      "en": "mountain"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-shan",
+        "form": "山"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-san",
+        "form": "山 (さん)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-san",
+        "form": "산 (san)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-nui",
+        "form": "sơn"
+      }
+    ]
+  },
+  {
+    "id": "sin-water",
+    "protoForm": "水",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "水",
+      "en": "water"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-shui",
+        "form": "水"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-mizu",
+        "form": "水 (すい)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-mul",
+        "form": "수 (su)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-nuoc",
+        "form": "thủy"
+      },
+      {
+        "languageCode": "yue",
+        "wordId": "yue-seoi2",
+        "form": "水"
+      }
+    ]
+  },
+  {
+    "id": "sin-sky",
+    "protoForm": "天",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "天/天空",
+      "en": "sky/heaven"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-tian",
+        "form": "天"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-ten",
+        "form": "天 (てん)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-cheon",
+        "form": "천 (cheon)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-thien",
+        "form": "thiên"
+      }
+    ]
+  },
+  {
+    "id": "sin-person",
+    "protoForm": "人",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "人",
+      "en": "person"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-ren",
+        "form": "人"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-jin",
+        "form": "人 (じん)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-in",
+        "form": "인 (in)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-nhan",
+        "form": "nhân"
+      },
+      {
+        "languageCode": "yue",
+        "wordId": "yue-jan4",
+        "form": "人"
+      }
+    ]
+  },
+  {
+    "id": "sin-heart",
+    "protoForm": "心",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "心",
+      "en": "heart/mind"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-xin",
+        "form": "心"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-shin",
+        "form": "心 (しん)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-sim",
+        "form": "심 (sim)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-tam",
+        "form": "tâm"
+      }
+    ]
+  },
+  {
+    "id": "sin-sun",
+    "protoForm": "日",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "日/太阳",
+      "en": "sun/day"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-ri",
+        "form": "日"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-nichi",
+        "form": "日 (にち)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-il",
+        "form": "일 (il)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-nhat",
+        "form": "nhật"
+      }
+    ]
+  },
+  {
+    "id": "sin-moon",
+    "protoForm": "月",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "月/月亮",
+      "en": "moon/month"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-yue",
+        "form": "月"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-getsu",
+        "form": "月 (げつ)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-wol",
+        "form": "월 (wol)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-nguyet",
+        "form": "nguyệt"
+      }
+    ]
+  },
+  {
+    "id": "sin-year",
+    "protoForm": "年",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "年",
+      "en": "year"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-nian",
+        "form": "年"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-nen",
+        "form": "年 (ねん)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-nyeon",
+        "form": "년 (nyeon)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-nien",
+        "form": "niên"
+      }
+    ]
+  },
+  {
+    "id": "sin-science",
+    "protoForm": "科學",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "科学",
+      "en": "science"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-kexue",
+        "form": "科学"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-kagaku",
+        "form": "科学 (かがく)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-gwahak",
+        "form": "과학 (gwahak)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-khoahoc",
+        "form": "khoa học"
+      }
+    ]
+  },
+  {
+    "id": "sin-history",
+    "protoForm": "歷史",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "历史",
+      "en": "history"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-lishi",
+        "form": "历史"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-rekishi",
+        "form": "歴史 (れきし)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-yeoksa",
+        "form": "역사 (yeoksa)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-lichsu",
+        "form": "lịch sử"
+      }
+    ]
+  },
+  {
+    "id": "sin-freedom",
+    "protoForm": "自由",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "自由",
+      "en": "freedom"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-ziyou",
+        "form": "自由"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-jiyuu",
+        "form": "自由 (じゆう)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-jayu",
+        "form": "자유 (jayu)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-tudo",
+        "form": "tự do"
+      }
+    ]
+  },
+  {
+    "id": "sin-peace",
+    "protoForm": "和平",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "和平",
+      "en": "peace"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-heping",
+        "form": "和平"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-heiwa",
+        "form": "平和 (へいわ)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-pyeonghwa",
+        "form": "평화 (pyeonghwa)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-hoabinh",
+        "form": "hòa bình"
+      }
+    ]
+  },
+  {
+    "id": "sin-economy",
+    "protoForm": "經濟",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "经济",
+      "en": "economy"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-jingji",
+        "form": "经济"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-keizai",
+        "form": "経済 (けいざい)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-gyeongje",
+        "form": "경제 (gyeongje)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-kinhte",
+        "form": "kinh tế"
+      }
+    ]
+  },
+  {
+    "id": "sin-school",
+    "protoForm": "學校",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "学校",
+      "en": "school"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-xuexiao",
+        "form": "学校"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-gakkou",
+        "form": "学校 (がっこう)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-hakgyo",
+        "form": "학교 (hakgyo)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-hocduong",
+        "form": "học đường"
+      }
+    ]
+  },
+  {
+    "id": "sin-education",
+    "protoForm": "教育",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "教育",
+      "en": "education"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-jiaoyu",
+        "form": "教育"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-kyouiku",
+        "form": "教育 (きょういく)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-gyoyuk",
+        "form": "교육 (gyoyuk)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-giaoduc",
+        "form": "giáo dục"
+      }
+    ]
+  },
+  {
+    "id": "sin-teacher",
+    "protoForm": "先生",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "老师/先生",
+      "en": "teacher"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-xiansheng",
+        "form": "先生"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-sensei",
+        "form": "先生 (せんせい)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-seonsaeng",
+        "form": "선생 (seonsaeng)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-tiensinh",
+        "form": "tiên sinh"
+      }
+    ]
+  },
+  {
+    "id": "sin-ear",
+    "protoForm": "耳",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "耳朵",
+      "en": "ear"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-er",
+        "form": "耳"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-mimi",
+        "form": "耳 (じ)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-gwi",
+        "form": "이 (i)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-tai",
+        "form": "nhĩ"
+      }
+    ]
+  },
+  {
+    "id": "sin-hand",
+    "protoForm": "手",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "手",
+      "en": "hand"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-shou",
+        "form": "手"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-te",
+        "form": "手 (しゅ)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-son",
+        "form": "수 (su)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-tay",
+        "form": "thủ"
+      }
+    ]
+  },
+  {
+    "id": "sin-eye",
+    "protoForm": "目",
+    "protoLanguage": "Middle Chinese",
+    "meaning": {
+      "zh": "眼睛/目",
+      "en": "eye"
+    },
+    "confidence": "borrowed",
+    "source": "Sino-Xenic vocabulary (汉字借词)",
+    "words": [
+      {
+        "languageCode": "zh",
+        "wordId": "zh-mu",
+        "form": "目"
+      },
+      {
+        "languageCode": "ja",
+        "wordId": "ja-me",
+        "form": "目 (もく)"
+      },
+      {
+        "languageCode": "ko",
+        "wordId": "ko-nun",
+        "form": "목 (mok)"
+      },
+      {
+        "languageCode": "vi",
+        "wordId": "vi-mat",
+        "form": "mục"
+      }
+    ]
+  },
+  {
+    "id": "cg-copula",
+    "protoForm": "*h₁es- / *bʰuH-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "是/存在",
+      "en": "be/exist"
+    },
+    "confidence": "uncertain",
+    "source": "Cross-linguistic copula alignment",
+    "words": [
+      {"languageCode": "en", "wordId": "en-be", "form": "be"},
+      {"languageCode": "de", "wordId": "de-sein", "form": "sein"},
+      {"languageCode": "fr", "wordId": "fr-etre", "form": "être"},
+      {"languageCode": "es", "wordId": "es-ser", "form": "ser"},
+      {"languageCode": "ja", "wordId": "ja-desu", "form": "です"},
+      {"languageCode": "ko", "wordId": "ko-ida", "form": "이다"},
+      {"languageCode": "zh", "wordId": "zh-shi", "form": "是"},
+      {"languageCode": "vi", "wordId": "vi-la", "form": "là"},
+      {"languageCode": "yue", "wordId": "yue-hai6", "form": "係"}
+    ]
+  },
+  {
+    "id": "cg-coffee",
+    "protoForm": "",
+    "protoLanguage": "",
+    "meaning": {
+      "zh": "咖啡",
+      "en": "coffee"
+    },
+    "confidence": "borrowed",
+    "source": "Loanword from Arabic qahwa via Italian caffè",
+    "words": [
+      {"languageCode": "en", "wordId": "en-coffee", "form": "coffee"},
+      {"languageCode": "de", "wordId": "de-Kaffee", "form": "Kaffee"},
+      {"languageCode": "fr", "wordId": "fr-cafe", "form": "café"},
+      {"languageCode": "es", "wordId": "es-cafe", "form": "café"},
+      {"languageCode": "ja", "wordId": "ja-kohi", "form": "コーヒー"},
+      {"languageCode": "ko", "wordId": "ko-keopi", "form": "커피"},
+      {"languageCode": "zh", "wordId": "zh-kafei", "form": "咖啡"},
+      {"languageCode": "yue", "wordId": "yue-gaa3-fe1", "form": "咖啡"}
+    ]
+  },
+  {
+    "id": "cg-music",
+    "protoForm": "*mousikē",
+    "protoLanguage": "Greek",
+    "meaning": {
+      "zh": "音乐",
+      "en": "music"
+    },
+    "confidence": "borrowed",
+    "source": "Greek mousikē → Latin musica → European languages",
+    "words": [
+      {"languageCode": "en", "wordId": "en-music", "form": "music"},
+      {"languageCode": "de", "wordId": "de-Musik", "form": "Musik"},
+      {"languageCode": "fr", "wordId": "fr-musique", "form": "musique"},
+      {"languageCode": "es", "wordId": "es-musica", "form": "música"},
+      {"languageCode": "ja", "wordId": "ja-ongaku", "form": "音楽"},
+      {"languageCode": "ko", "wordId": "ko-eumak", "form": "음악"}
+    ]
+  },
+  {
+    "id": "cg-have",
+    "protoForm": "*keh₂p-",
+    "protoLanguage": "PIE",
+    "meaning": {
+      "zh": "有/拥有",
+      "en": "have/possess"
+    },
+    "confidence": "cognate",
+    "source": "PIE *keh₂p- → Germanic *habjaną / Latin capere",
+    "words": [
+      {"languageCode": "en", "wordId": "en-have", "form": "have"},
+      {"languageCode": "de", "wordId": "de-haben", "form": "haben"},
+      {"languageCode": "fr", "wordId": "fr-avoir", "form": "avoir"},
+      {"languageCode": "es", "wordId": "es-tener", "form": "tener"}
+    ]
+  },
+  {
+    "id": "zh-yue-eat",
+    "protoForm": "食",
+    "protoLanguage": "Old Chinese",
+    "meaning": { "zh": "吃", "en": "eat" },
+    "confidence": "cognate",
+    "source": "Chinese dialectal comparison (汉语方言对比)",
+    "words": [
+      {"languageCode": "zh", "wordId": "zh-chi", "form": "吃"},
+      {"languageCode": "yue", "wordId": "yue-sik6", "form": "食"}
+    ]
+  },
+  {
+    "id": "zh-yue-look",
+    "protoForm": "看/睇",
+    "protoLanguage": "Old Chinese",
+    "meaning": { "zh": "看", "en": "look/see" },
+    "confidence": "cognate",
+    "source": "Chinese dialectal comparison (汉语方言对比)",
+    "words": [
+      {"languageCode": "zh", "wordId": "zh-kan", "form": "看"},
+      {"languageCode": "yue", "wordId": "yue-tai2", "form": "睇"}
+    ]
+  },
+  {
+    "id": "zh-yue-walk",
+    "protoForm": "走/行",
+    "protoLanguage": "Old Chinese",
+    "meaning": { "zh": "走/步行", "en": "walk" },
+    "confidence": "cognate",
+    "source": "Chinese dialectal comparison (汉语方言对比)",
+    "words": [
+      {"languageCode": "zh", "wordId": "zh-zou", "form": "走"},
+      {"languageCode": "yue", "wordId": "yue-hang4", "form": "行"}
+    ]
+  },
+  {
+    "id": "zh-yue-listen",
+    "protoForm": "聽",
+    "protoLanguage": "Old Chinese",
+    "meaning": { "zh": "听", "en": "listen" },
+    "confidence": "cognate",
+    "source": "Chinese dialectal comparison (汉语方言对比)",
+    "words": [
+      {"languageCode": "zh", "wordId": "zh-ting", "form": "听"},
+      {"languageCode": "yue", "wordId": "yue-teng1", "form": "聽"}
+    ]
+  },
+  {
+    "id": "zh-yue-speak",
+    "protoForm": "說/講",
+    "protoLanguage": "Old Chinese",
+    "meaning": { "zh": "说", "en": "speak" },
+    "confidence": "cognate",
+    "source": "Chinese dialectal comparison (汉语方言对比)",
+    "words": [
+      {"languageCode": "zh", "wordId": "zh-shuo", "form": "说"},
+      {"languageCode": "yue", "wordId": "yue-gong2", "form": "講"}
+    ]
+  },
+  {
+    "id": "zh-yue-know",
+    "protoForm": "認/識",
+    "protoLanguage": "Old Chinese",
+    "meaning": { "zh": "认识", "en": "know" },
+    "confidence": "cognate",
+    "source": "Chinese dialectal comparison (汉语方言对比)",
+    "words": [
+      {"languageCode": "zh", "wordId": "zh-renshi", "form": "认识"},
+      {"languageCode": "yue", "wordId": "yue-sik1", "form": "識"}
+    ]
+  }
+]

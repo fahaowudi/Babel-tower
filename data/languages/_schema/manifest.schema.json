@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Language Manifest",
+  "type": "object",
+  "required": ["code", "version", "name", "nativeName", "familyId", "groupId", "scripts", "direction", "grammarProfile", "stats"],
+  "properties": {
+    "code": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "name": {
+      "type": "object",
+      "required": ["zh", "en"],
+      "properties": {
+        "zh": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "nativeName": { "type": "string" },
+    "familyId": { "type": "string" },
+    "groupId": { "type": "string" },
+    "scripts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "name"],
+        "properties": {
+          "code": { "type": "string" },
+          "name": { "type": "string" }
+        }
+      }
+    },
+    "direction": {
+      "type": "string",
+      "enum": ["ltr", "rtl"]
+    },
+    "grammarProfile": {
+      "type": "object",
+      "required": ["wordOrder", "hasCaseSystem", "hasGenderSystem", "tenseSystem"],
+      "properties": {
+        "wordOrder": {
+          "type": "string",
+          "enum": ["SVO", "SOV", "VSO", "VOS", "OVS", "OSV"]
+        },
+        "hasCaseSystem": { "type": "boolean" },
+        "hasGenderSystem": { "type": "boolean" },
+        "tenseSystem": { "type": "string" },
+        "politenessLevels": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "required": ["wordCount", "sentenceCount", "sceneCount"],
+      "properties": {
+        "wordCount": { "type": "integer", "minimum": 0 },
+        "sentenceCount": { "type": "integer", "minimum": 0 },
+        "sceneCount": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

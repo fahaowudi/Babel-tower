@@ -1,0 +1,46 @@
+{
+  "code": "zh",
+  "version": "1.0.0",
+  "name": {
+    "zh": "中文",
+    "en": "Chinese",
+    "ja": "中国語",
+    "ko": "중국어",
+    "de": "Chinesisch",
+    "fr": "Chinois",
+    "es": "Chino",
+    "vi": "Tiếng Trung"
+  },
+  "nativeName": "中文",
+  "familyId": "sinosphere",
+  "groupId": "east-asian",
+  "scripts": [
+    {
+      "code": "hant",
+      "name": "繁體字"
+    },
+    {
+      "code": "hans",
+      "name": "简体字"
+    },
+    {
+      "code": "pinyin",
+      "name": "拼音"
+    }
+  ],
+  "direction": "ltr",
+  "grammarProfile": {
+    "wordOrder": "SVO",
+    "hasCaseSystem": false,
+    "hasGenderSystem": false,
+    "tenseSystem": "particles (了/着/过)"
+  },
+  "stats": {
+    "wordCount": 98,
+    "sentenceCount": 57,
+    "sceneCount": 13
+  },
+  "dependencies": [
+    "_shared"
+  ]
+}

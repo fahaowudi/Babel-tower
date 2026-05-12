@@ -1,0 +1,33 @@
+{
+  "code": "vi",
+  "version": "0.1.0",
+  "name": {
+    "zh": "越南语",
+    "en": "Vietnamese",
+    "ja": "ベトナム語"
+  },
+  "nativeName": "Tiếng Việt",
+  "familyId": "sinosphere",
+  "groupId": "east-asian",
+  "scripts": [
+    {
+      "code": "latn",
+      "name": "Chữ Quốc ngữ"
+    }
+  ],
+  "direction": "ltr",
+  "grammarProfile": {
+    "wordOrder": "SVO",
+    "hasCaseSystem": false,
+    "hasGenderSystem": false,
+    "tenseSystem": "none (aspect-based)"
+  },
+  "stats": {
+    "wordCount": 101,
+    "sentenceCount": 57,
+    "sceneCount": 13
+  },
+  "dependencies": [
+    "_shared"
+  ]
+}

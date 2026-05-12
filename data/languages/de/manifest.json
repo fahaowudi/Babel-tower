@@ -1,0 +1,33 @@
+{
+  "code": "de",
+  "version": "0.1.0",
+  "name": {
+    "zh": "德语",
+    "en": "German",
+    "ja": "ドイツ語"
+  },
+  "nativeName": "Deutsch",
+  "familyId": "indo-european",
+  "groupId": "germanic",
+  "scripts": [
+    {
+      "code": "latn",
+      "name": "Latin"
+    }
+  ],
+  "direction": "ltr",
+  "grammarProfile": {
+    "wordOrder": "SVO/V2",
+    "hasCaseSystem": true,
+    "hasGenderSystem": true,
+    "tenseSystem": "past/present/perfect"
+  },
+  "stats": {
+    "wordCount": 111,
+    "sentenceCount": 57,
+    "sceneCount": 13
+  },
+  "dependencies": [
+    "_shared"
+  ]
+}

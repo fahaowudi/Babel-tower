@@ -1,0 +1,3899 @@
+[
+  {
+    "id": "zh-ni-hao",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "你好",
+        "script": "hans",
+        "romanization": "nǐ hǎo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ni˧˩ xɑʊ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你好",
+          "en": "hello",
+          "ja": "こんにちは"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "现代汉语常用问候语"
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-xie-xie",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "谢谢",
+        "script": "hans",
+        "romanization": "xièxie"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕjɛ˥˩ ɕjɛ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "谢谢",
+          "en": "thank you",
+          "ja": "ありがとう"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "现代汉语感谢用语"
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-wo",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "我",
+        "script": "hans",
+        "romanization": "wǒ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wɔ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我",
+          "en": "I",
+          "ja": "私"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-chi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "吃",
+        "script": "hans",
+        "romanization": "chī"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʂʰɻ˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "吃",
+          "en": "eat",
+          "ja": "食べる"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 10
+  },
+  {
+    "id": "zh-fan",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "饭",
+        "script": "hans",
+        "romanization": "fàn"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "fan˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "饭",
+          "en": "rice/meal",
+          "ja": "ご飯"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 15
+  },
+  {
+    "id": "zh-xue",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "学",
+        "script": "hans",
+        "romanization": "xué"
+      },
+      {
+        "text": "學",
+        "script": "hant",
+        "romanization": "xué"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕyɛ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学习",
+          "en": "study",
+          "ja": "学ぶ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "學"
+        }
+      ],
+      "cognateGroupId": "sin-study",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「學」传入日语、韩语、越南语"
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-daxue",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "大学",
+        "script": "hans",
+        "romanization": "dàxué"
+      },
+      {
+        "text": "大學",
+        "script": "hant",
+        "romanization": "dàxué"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ta˥˩ɕyɛ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "大学",
+          "en": "university",
+          "ja": "大学"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "大學"
+        }
+      ],
+      "cognateGroupId": "sin-university",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「大學」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-wenhua",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "文化",
+        "script": "hans",
+        "romanization": "wénhuà"
+      },
+      {
+        "text": "文化",
+        "script": "hant",
+        "romanization": "wénhuà"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wən˧˥xwa˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "文化",
+          "en": "culture",
+          "ja": "文化"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "文化"
+        }
+      ],
+      "cognateGroupId": "sin-culture",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「文化」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-zhongguo",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "中国",
+        "script": "hans",
+        "romanization": "Zhōngguó"
+      },
+      {
+        "text": "中國",
+        "script": "hant",
+        "romanization": "Zhōngguó"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʂʊ́ŋkwɔ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "中国",
+          "en": "China",
+          "ja": "中国"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "中國"
+        }
+      ],
+      "cognateGroupId": "sin-china",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「中國」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-yuyan",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "语言",
+        "script": "hans",
+        "romanization": "yǔyán"
+      },
+      {
+        "text": "語言",
+        "script": "hant",
+        "romanization": "yǔyán"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "y˧˩yɛn˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "语言",
+          "en": "language",
+          "ja": "言語"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "語言"
+        }
+      ],
+      "cognateGroupId": "sin-language",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「語言」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-dong",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "东",
+        "script": "hans",
+        "romanization": "dōng"
+      },
+      {
+        "text": "東",
+        "script": "hant",
+        "romanization": "dōng"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʊ́ŋ˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "东",
+          "en": "east",
+          "ja": "東"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "東"
+        }
+      ],
+      "cognateGroupId": "sin-east",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「東」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-nan",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "南",
+        "script": "hans",
+        "romanization": "nán"
+      },
+      {
+        "text": "南",
+        "script": "hant",
+        "romanization": "nán"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nan˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "南",
+          "en": "south",
+          "ja": "南"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "南"
+        }
+      ],
+      "cognateGroupId": "sin-south",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「南」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-xi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "西",
+        "script": "hans",
+        "romanization": "xī"
+      },
+      {
+        "text": "西",
+        "script": "hant",
+        "romanization": "xī"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕi˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "西",
+          "en": "west",
+          "ja": "西"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "西"
+        }
+      ],
+      "cognateGroupId": "sin-west",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「西」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-bei",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "北",
+        "script": "hans",
+        "romanization": "běi"
+      },
+      {
+        "text": "北",
+        "script": "hant",
+        "romanization": "běi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "peɪ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "北",
+          "en": "north",
+          "ja": "北"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "北"
+        }
+      ],
+      "cognateGroupId": "sin-north",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「北」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-shan",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "山",
+        "script": "hans",
+        "romanization": "shān"
+      },
+      {
+        "text": "山",
+        "script": "hant",
+        "romanization": "shān"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʂan˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "山",
+          "en": "mountain",
+          "ja": "山"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "山"
+        }
+      ],
+      "cognateGroupId": "sin-mountain",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「山」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-shui",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "水",
+        "script": "hans",
+        "romanization": "shuǐ"
+      },
+      {
+        "text": "水",
+        "script": "hant",
+        "romanization": "shuǐ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʂweɪ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "水",
+          "en": "water",
+          "ja": "水"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "水"
+        }
+      ],
+      "cognateGroupId": "sin-water",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「水」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-tian",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "天",
+        "script": "hans",
+        "romanization": "tiān"
+      },
+      {
+        "text": "天",
+        "script": "hant",
+        "romanization": "tiān"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʰjɛn˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天空",
+          "en": "sky",
+          "ja": "天"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "天"
+        }
+      ],
+      "cognateGroupId": "sin-sky",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「天」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-ren",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "人",
+        "script": "hans",
+        "romanization": "rén"
+      },
+      {
+        "text": "人",
+        "script": "hant",
+        "romanization": "rén"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʐən˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "人",
+          "en": "person",
+          "ja": "人"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "人"
+        }
+      ],
+      "cognateGroupId": "sin-person",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「人」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-xin",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "心",
+        "script": "hans",
+        "romanization": "xīn"
+      },
+      {
+        "text": "心",
+        "script": "hant",
+        "romanization": "xīn"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕin˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "心",
+          "en": "heart",
+          "ja": "心"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "心"
+        }
+      ],
+      "cognateGroupId": "sin-heart",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「心」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-ri",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "日",
+        "script": "hans",
+        "romanization": "rì"
+      },
+      {
+        "text": "日",
+        "script": "hant",
+        "romanization": "rì"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʐi˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "日/太阳",
+          "en": "sun",
+          "ja": "日"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "日"
+        }
+      ],
+      "cognateGroupId": "sin-sun",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「日」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-yue",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "月",
+        "script": "hans",
+        "romanization": "yuè"
+      },
+      {
+        "text": "月",
+        "script": "hant",
+        "romanization": "yuè"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "yɛ˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "月/月亮",
+          "en": "moon",
+          "ja": "月"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "月"
+        }
+      ],
+      "cognateGroupId": "sin-moon",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「月」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-nian",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "年",
+        "script": "hans",
+        "romanization": "nián"
+      },
+      {
+        "text": "年",
+        "script": "hant",
+        "romanization": "nián"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "njɛn˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "年",
+          "en": "year",
+          "ja": "年"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "年"
+        }
+      ],
+      "cognateGroupId": "sin-year",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「年」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-kexue",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "科学",
+        "script": "hans",
+        "romanization": "kēxué"
+      },
+      {
+        "text": "科學",
+        "script": "hant",
+        "romanization": "kēxué"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʰɤ˥˩ɕyɛ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "科学",
+          "en": "science",
+          "ja": "科学"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "科學"
+        }
+      ],
+      "cognateGroupId": "sin-science",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「科學」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-lishi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "历史",
+        "script": "hans",
+        "romanization": "lìshǐ"
+      },
+      {
+        "text": "歷史",
+        "script": "hant",
+        "romanization": "lìshǐ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "li˥˩ʂi˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "历史",
+          "en": "history",
+          "ja": "歴史"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "歷史"
+        }
+      ],
+      "cognateGroupId": "sin-history",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「歷史」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-ziyou",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "自由",
+        "script": "hans",
+        "romanization": "zìyóu"
+      },
+      {
+        "text": "自由",
+        "script": "hant",
+        "romanization": "zìyóu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsz̩˥˩joʊ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "自由",
+          "en": "freedom",
+          "ja": "自由"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "自由"
+        }
+      ],
+      "cognateGroupId": "sin-freedom",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「自由」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-heping",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "和平",
+        "script": "hans",
+        "romanization": "hépíng"
+      },
+      {
+        "text": "和平",
+        "script": "hant",
+        "romanization": "hépíng"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "xɤ˧˥pʰiŋ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "和平",
+          "en": "peace",
+          "ja": "平和"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "和平"
+        }
+      ],
+      "cognateGroupId": "sin-peace",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「和平」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-jingji",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "经济",
+        "script": "hans",
+        "romanization": "jīngjì"
+      },
+      {
+        "text": "經濟",
+        "script": "hant",
+        "romanization": "jīngjì"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕiŋ˥˥tɕi˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "经济",
+          "en": "economy",
+          "ja": "経済"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "經濟"
+        }
+      ],
+      "cognateGroupId": "sin-economy",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「經濟」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-xuexiao",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "学校",
+        "script": "hans",
+        "romanization": "xuéxiào"
+      },
+      {
+        "text": "學校",
+        "script": "hant",
+        "romanization": "xuéxiào"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕyɛ˧˥ɕiaʊ˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学校",
+          "en": "school",
+          "ja": "学校"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "學校"
+        }
+      ],
+      "cognateGroupId": "sin-school",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「學校」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-jiaoyu",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "教育",
+        "script": "hans",
+        "romanization": "jiàoyù"
+      },
+      {
+        "text": "教育",
+        "script": "hant",
+        "romanization": "jiàoyù"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕiaʊ˥˩y˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "教育",
+          "en": "education",
+          "ja": "教育"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "教育"
+        }
+      ],
+      "cognateGroupId": "sin-education",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「教育」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-xiansheng",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "先生",
+        "script": "hans",
+        "romanization": "xiānsheng"
+      },
+      {
+        "text": "先生",
+        "script": "hant",
+        "romanization": "xiānsheng"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕjɛn˥˥ʂəŋ˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "先生/老师",
+          "en": "teacher",
+          "ja": "先生"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "先生"
+        }
+      ],
+      "cognateGroupId": "sin-teacher",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「先生」传入日语、韩语、越南语"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-er",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "耳",
+        "script": "hans",
+        "romanization": "ěr"
+      },
+      {
+        "text": "耳",
+        "script": "hant",
+        "romanization": "ěr"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "a˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "耳/耳朵",
+          "en": "ear",
+          "ja": "耳"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "耳"
+        }
+      ],
+      "cognateGroupId": "sin-ear",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「耳」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-shou",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "手",
+        "script": "hans",
+        "romanization": "shǒu"
+      },
+      {
+        "text": "手",
+        "script": "hant",
+        "romanization": "shǒu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʂoʊ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "手",
+          "en": "hand",
+          "ja": "手"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "手"
+        }
+      ],
+      "cognateGroupId": "sin-hand",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「手」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-mu",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "目",
+        "script": "hans",
+        "romanization": "mù"
+      },
+      {
+        "text": "目",
+        "script": "hant",
+        "romanization": "mù"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mu˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "目/眼睛",
+          "en": "eye",
+          "ja": "目"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "目"
+        }
+      ],
+      "cognateGroupId": "sin-eye",
+      "relationType": "borrowed",
+      "notes": "汉字文化圈借词源：中文「目」传入日语、韩语、越南语"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-nihao",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "你好",
+        "script": "hans",
+        "romanization": "nǐhǎo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ni˨˩˦xaʊ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你好",
+          "en": "hello",
+          "ja": "こんにちは"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-xiexie",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "谢谢",
+        "script": "hans",
+        "romanization": "xièxie"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕjɛ˥˩ɕjɛ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "谢谢",
+          "en": "thank you",
+          "ja": "ありがとう"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-ni",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "你",
+        "script": "hans",
+        "romanization": "nǐ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ni˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你",
+          "en": "you",
+          "ja": "あなた"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-shi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "是",
+        "script": "hant",
+        "romanization": "shì"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʂî",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "是",
+          "en": "be",
+          "ja": "です",
+          "de": "sein",
+          "fr": "être",
+          "es": "ser",
+          "ko": "이다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-copula",
+      "relationType": "uncertain",
+      "notes": "Chinese copula 是"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "zh-you",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "有",
+        "script": "hans",
+        "romanization": "yǒu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "joʊ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "有",
+          "en": "to have",
+          "ja": "ある"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-yao",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "要",
+        "script": "hans",
+        "romanization": "yào"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jaʊ˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "要",
+          "en": "to want",
+          "ja": "欲しい"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-lai",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "来",
+        "script": "hans",
+        "romanization": "lái"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "laɪ˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "来",
+          "en": "to come",
+          "ja": "来る"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-zuo",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "做",
+        "script": "hans",
+        "romanization": "zuò"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tswo˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "做",
+          "en": "to do",
+          "ja": "する"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-da",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "大",
+        "script": "hans",
+        "romanization": "dà"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ta˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "大",
+          "en": "big",
+          "ja": "大きい"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-xiao",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "小",
+        "script": "hans",
+        "romanization": "xiǎo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕjaʊ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "小",
+          "en": "small",
+          "ja": "小さい"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-xianzai",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "现在",
+        "script": "hans",
+        "romanization": "xiànzài"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕjɛn˥˩tsaɪ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "现在",
+          "en": "now",
+          "ja": "今"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-hao",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "好",
+        "script": "hans",
+        "romanization": "hǎo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "xaʊ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好",
+          "en": "good",
+          "ja": "良い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-mama",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "妈妈",
+        "script": "hans",
+        "romanization": "māma"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mama˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "妈妈",
+          "en": "mother",
+          "ja": "お母さん"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-baba",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "爸爸",
+        "script": "hans",
+        "romanization": "bàba"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "papa˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "爸爸",
+          "en": "father",
+          "ja": "お父さん"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-pengyou",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "朋友",
+        "script": "hans",
+        "romanization": "péngyou"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "pʰəŋ˧˥joʊ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "朋友",
+          "en": "friend",
+          "ja": "友達"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-shu",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "书",
+        "script": "hans",
+        "romanization": "shū"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʂu˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "书",
+          "en": "book",
+          "ja": "本"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-shijian",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "时间",
+        "script": "hans",
+        "romanization": "shíjiān"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʂi˧˥tɕjɛn˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "时间",
+          "en": "time",
+          "ja": "時間"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-qian",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "钱",
+        "script": "hans",
+        "romanization": "qián"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕʰjɛn˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "钱",
+          "en": "money",
+          "ja": "お金"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-fan2",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "饭",
+        "script": "hans",
+        "romanization": "fàn"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "fan˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "饭/米饭",
+          "en": "rice/meal",
+          "ja": "ご飯"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-jia",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "家",
+        "script": "hans",
+        "romanization": "jiā"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕja˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "家",
+          "en": "home",
+          "ja": "家"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-kafei",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "咖啡",
+        "script": "hant",
+        "romanization": "kāfēi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʰa˥˥feɪ˥˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "咖啡",
+          "en": "coffee",
+          "ja": "コーヒー",
+          "de": "Kaffee",
+          "fr": "café",
+          "es": "café",
+          "ko": "커피"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-coffee",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-zhege",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "这个",
+        "script": "hant",
+        "romanization": "zhège"
+      },
+      {
+        "text": "这",
+        "script": "hant",
+        "romanization": "zhè"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʂɤ̂",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这个/这",
+          "en": "this",
+          "ja": "これ/この",
+          "de": "dies",
+          "fr": "ce",
+          "es": "esto",
+          "ko": "이것"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "zh-jintian",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "今天",
+        "script": "hant",
+        "romanization": "jīntiān"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "t̝ɨ̌n.tʰiɛ́n",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今天",
+          "en": "today",
+          "ja": "今日",
+          "de": "heute",
+          "fr": "aujourd’hui",
+          "es": "hoy",
+          "ko": "오늘"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-xihuan",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "喜欢",
+        "script": "hant",
+        "romanization": "xǐhuan"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕì.xwǎn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喜欢",
+          "en": "like",
+          "ja": "好き",
+          "de": "mögen",
+          "fr": "aimer",
+          "es": "gustar",
+          "ko": "좋아하다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "zh-yibei",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "一杯",
+        "script": "hant",
+        "romanization": "yībēi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "i˥peɪ˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一杯",
+          "en": "a cup/glass",
+          "ja": "一杯",
+          "de": "ein Glas",
+          "fr": "un verre",
+          "es": "un vaso",
+          "ko": "한 잔"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-zaijian",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "再见",
+        "script": "hant",
+        "romanization": "再见"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsaɪ˥˩ tɕjɛn˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "再见",
+          "en": "goodbye",
+          "ja": "さようなら",
+          "de": "Auf Wiedersehen",
+          "fr": "Au revoir",
+          "es": "Adiós",
+          "ko": "안녕히 가세요",
+          "vi": "Tạm biệt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodbye",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-zaoshanghao",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "早上好",
+        "script": "hant",
+        "romanization": "早上好"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsaʊ˨˩˦ xɑ˨˩˦ xaʊ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "早上好",
+          "en": "good morning",
+          "ja": "おはようございます",
+          "de": "Guten Morgen",
+          "fr": "Bonjour",
+          "es": "Buenos días",
+          "ko": "좋은 아침",
+          "vi": "Chào buổi sáng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodmorning",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-hengaoxingerenshi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "很高兴认识你",
+        "script": "hant",
+        "romanization": "很高兴认识你"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "很高兴认识你",
+          "en": "Nice to meet you",
+          "ja": "はじめまして",
+          "de": "Freut mich",
+          "fr": "Enchanté",
+          "es": "Mucho gusto",
+          "ko": "만나서 반갑습니다",
+          "vi": "Rất vui được gặp bạn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-nicetomeetyou",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-jiao",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "叫",
+        "script": "hant",
+        "romanization": "叫"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕjaʊ˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "叫/名字",
+          "en": "name/call",
+          "ja": "名乗る",
+          "de": "heißen",
+          "fr": "appeler",
+          "es": "llamar",
+          "ko": "이름",
+          "vi": "tên/gọi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-zhongguoren",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "中国人",
+        "script": "hant",
+        "romanization": "中国人"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʂʊ́ŋ.kwɔ́ ʐə̌n",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "中国人",
+          "en": "Chinese",
+          "ja": "中国人",
+          "de": "Chinese",
+          "fr": "chinois",
+          "es": "chino",
+          "ko": "중국 사람",
+          "vi": "người Trung Quốc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-chinese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-xuesheng",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "学生",
+        "script": "hant",
+        "romanization": "学生"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕɥɛ˧˥ ʂəŋ˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学生",
+          "en": "student",
+          "ja": "学生",
+          "de": "Student",
+          "fr": "étudiant",
+          "es": "estudiante",
+          "ko": "학생",
+          "vi": "sinh viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-student",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-riyu",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "日语",
+        "script": "hant",
+        "romanization": "日语"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ʐu˥˩ y˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "日语",
+          "en": "Japanese",
+          "ja": "日本語",
+          "de": "Japanisch",
+          "fr": "japonais",
+          "es": "japonés",
+          "ko": "일본어",
+          "vi": "tiếng Nhật"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-japanese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-jinnian",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "今年",
+        "script": "hant",
+        "romanization": "今年"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕǐn.njɛn",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今年",
+          "en": "this year",
+          "ja": "今年",
+          "de": "dieses Jahr",
+          "fr": "cette année",
+          "es": "este año",
+          "ko": "올해",
+          "vi": "năm nay"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-ershí",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "二十",
+        "script": "hant",
+        "romanization": "二十"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "a˥˩ ʂi˧˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二十",
+          "en": "twenty",
+          "ja": "二十",
+          "de": "zwanzig",
+          "fr": "vingt",
+          "es": "veinte",
+          "ko": "스물",
+          "vi": "hai mươi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-sui",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "岁",
+        "script": "hant",
+        "romanization": "岁"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sweɪ˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "岁/年",
+          "en": "year/years old",
+          "ja": "歳",
+          "de": "Jahr",
+          "fr": "an",
+          "es": "año",
+          "ko": "살",
+          "vi": "tuổi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-gei",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "给",
+        "script": "hant",
+        "romanization": "给"
+      },
+      {
+        "text": "请给",
+        "script": "hant",
+        "romanization": "请给"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "geɪ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "给",
+          "en": "give",
+          "ja": "くれる",
+          "de": "geben",
+          "fr": "donner",
+          "es": "dar",
+          "ko": "주다",
+          "vi": "cho"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-qing",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "请",
+        "script": "hant",
+        "romanization": "请"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕʰɪŋ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "请",
+          "en": "please",
+          "ja": "ください",
+          "de": "bitte",
+          "fr": "s'il vous plaît",
+          "es": "por favor",
+          "ko": "주세요",
+          "vi": "làm ơn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-haochi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "好吃",
+        "script": "hant",
+        "romanization": "好吃"
+      },
+      {
+        "text": "很好吃",
+        "script": "hant",
+        "romanization": "很好吃"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好吃",
+          "en": "delicious",
+          "ja": "おいしい",
+          "de": "lecker",
+          "fr": "délicieux",
+          "es": "delicioso",
+          "ko": "맛있다",
+          "vi": "ngon"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-maidan",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "买单",
+        "script": "hant",
+        "romanization": "买单"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "maɪ˨˩˦ tan˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "买单",
+          "en": "check/bill",
+          "ja": "会計",
+          "de": "Rechnung",
+          "fr": "addition",
+          "es": "cuenta",
+          "ko": "계산서",
+          "vi": "tiền"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-duoshao",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "多少",
+        "script": "hant",
+        "romanization": "多少"
+      },
+      {
+        "text": "多少钱",
+        "script": "hant",
+        "romanization": "多少钱"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "twɔ˥˩ ʂaʊ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "多少",
+          "en": "how much",
+          "ja": "いくら",
+          "de": "wie viel",
+          "fr": "combien",
+          "es": "cuánto",
+          "ko": "얼마",
+          "vi": "bao nhiêu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-gui",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "贵",
+        "script": "hant",
+        "romanization": "贵"
+      },
+      {
+        "text": "太贵了",
+        "script": "hant",
+        "romanization": "太贵了"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kweɪ˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "贵的",
+          "en": "expensive",
+          "ja": "高い",
+          "de": "teuer",
+          "fr": "cher",
+          "es": "caro",
+          "ko": "비싸다",
+          "vi": "đắt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-keyi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "可以",
+        "script": "hant",
+        "romanization": "可以"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kʰɤ˨˩˦ i˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "可以",
+          "en": "can",
+          "ja": "できる",
+          "de": "können",
+          "fr": "pouvoir",
+          "es": "poder",
+          "ko": "할 수 있다",
+          "vi": "có thể"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-shuaka",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "刷卡",
+        "script": "hant",
+        "romanization": "刷卡"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "卡/卡片",
+          "en": "card",
+          "ja": "カード",
+          "de": "Karte",
+          "fr": "carte",
+          "es": "tarjeta",
+          "ko": "카드",
+          "vi": "thẻ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-card",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-chezhan",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "车站",
+        "script": "hant",
+        "romanization": "车站"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʂʰɤ˥˩ tʂan˥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "车站",
+          "en": "station",
+          "ja": "駅",
+          "de": "Bahnhof",
+          "fr": "gare",
+          "es": "estación",
+          "ko": "역",
+          "vi": "nhà ga"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-nali",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "哪里",
+        "script": "hant",
+        "romanization": "哪里"
+      },
+      {
+        "text": "在哪里",
+        "script": "hant",
+        "romanization": "在哪里"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "na˨˩˦ li",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哪里",
+          "en": "where",
+          "ja": "どこ",
+          "de": "wo",
+          "fr": "où",
+          "es": "dónde",
+          "ko": "어디",
+          "vi": "đâu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-zou",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "走",
+        "script": "hant",
+        "romanization": "走"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsoʊ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "走/去",
+          "en": "go/walk",
+          "ja": "行く",
+          "de": "gehen",
+          "fr": "aller",
+          "es": "seguir",
+          "ko": "가다",
+          "vi": "đi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-yizhi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "一直",
+        "script": "hant",
+        "romanization": "一直"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一直/直",
+          "en": "straight",
+          "ja": "まっすぐ",
+          "de": "geradeaus",
+          "fr": "tout droit",
+          "es": "recto",
+          "ko": "똑바로",
+          "vi": "thẳng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-zhuan2",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "转",
+        "script": "hant",
+        "romanization": "转"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʂwan˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "转",
+          "en": "turn",
+          "ja": "曲がる",
+          "de": "biegen",
+          "fr": "tourner",
+          "es": "girar",
+          "ko": "돌다",
+          "vi": "rẽ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-liang",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "两",
+        "script": "hant",
+        "romanization": "两"
+      },
+      {
+        "text": "两个",
+        "script": "hant",
+        "romanization": "两个"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ljɑ˨˩˦",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "两",
+          "en": "two",
+          "ja": "二",
+          "de": "zwei",
+          "fr": "deux",
+          "es": "dos",
+          "ko": "두",
+          "vi": "hai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-gege",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "哥哥",
+        "script": "hant",
+        "romanization": "哥哥"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɤ˥ kɤ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哥哥",
+          "en": "older brother",
+          "ja": "兄",
+          "de": "Bruder",
+          "fr": "frère",
+          "es": "hermano",
+          "ko": "형",
+          "vi": "anh"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-brother",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-jidian",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "几点",
+        "script": "hant",
+        "romanization": "几点"
+      },
+      {
+        "text": "几点了",
+        "script": "hant",
+        "romanization": "几点了"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "几点",
+          "en": "what time",
+          "ja": "何時",
+          "de": "wie spät",
+          "fr": "quelle heure",
+          "es": "qué hora",
+          "ko": "몇 시",
+          "vi": "mấy giờ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-xingqi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "星期一",
+        "script": "hant",
+        "romanization": "星期一"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "星期一",
+          "en": "Monday",
+          "ja": "月曜日",
+          "de": "Montag",
+          "fr": "lundi",
+          "es": "lunes",
+          "ko": "월요일",
+          "vi": "thứ Hai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-tianqi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "天气",
+        "script": "hant",
+        "romanization": "天气"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tʰjɛn˥ tɕʰi˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天气",
+          "en": "weather",
+          "ja": "天気",
+          "de": "Wetter",
+          "fr": "temps",
+          "es": "clima",
+          "ko": "날씨",
+          "vi": "thời tiết"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-xia",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "下",
+        "script": "hant",
+        "romanization": "下"
+      },
+      {
+        "text": "下了",
+        "script": "hant",
+        "romanization": "下了"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɕja˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "雨/下雨",
+          "en": "rain",
+          "ja": "雨/降る",
+          "de": "Regen/regnen",
+          "fr": "pluie/pleuvoir",
+          "es": "lluvia/llover",
+          "ko": "비",
+          "vi": "mưa"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-yinyue",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "音乐",
+        "script": "hant",
+        "romanization": "音乐"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "in˥ yɛ˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "音乐",
+          "en": "music",
+          "ja": "音楽",
+          "de": "Musik",
+          "fr": "musique",
+          "es": "música",
+          "ko": "음악",
+          "vi": "âm nhạc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-music",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-baozhong",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "保重",
+        "script": "hant",
+        "romanization": "保重"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保重",
+          "en": "take care",
+          "ja": "お元気で",
+          "de": "aufpassen",
+          "fr": "prendre soin",
+          "es": "cuidar",
+          "ko": "잘 지내다",
+          "vi": "bảo trọng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-yilupingan",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "一路平安",
+        "script": "hant",
+        "romanization": "一路平安"
+      },
+      {
+        "text": "平安",
+        "script": "hant",
+        "romanization": "平安"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一路平安",
+          "en": "safe trip",
+          "ja": "気をつけて",
+          "de": "Gute Reise",
+          "fr": "Bon voyage",
+          "es": "Buen viaje",
+          "ko": "안전하게 가세요",
+          "vi": "Chúc may mắn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-baochi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "保持",
+        "script": "hant",
+        "romanization": "保持"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保持",
+          "en": "keep",
+          "ja": "連絡する",
+          "de": "bleiben",
+          "fr": "rester",
+          "es": "mantener",
+          "ko": "연락하다",
+          "vi": "giữ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-lianxi",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "联系",
+        "script": "hant",
+        "romanization": "联系"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "联系",
+          "en": "contact",
+          "ja": "連絡",
+          "de": "Kontakt",
+          "fr": "contact",
+          "es": "contacto",
+          "ko": "연락",
+          "vi": "liên lạc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-jian",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "见",
+        "script": "hant",
+        "romanization": "见"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕjɛn˥˩",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "见/再见",
+          "en": "see",
+          "ja": "また",
+          "de": "bis",
+          "fr": "à",
+          "es": "hasta",
+          "ko": "보다",
+          "vi": "gặp"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-ma",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "吗",
+        "script": "hant",
+        "romanization": "吗"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ma",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（疑问助词）",
+          "en": "(question particle)",
+          "ja": "か",
+          "de": "(Fragepartikel)",
+          "fr": "(particule interrogative)",
+          "es": "(partícula interrogativa)",
+          "ko": "(의문 조사)",
+          "vi": "(trợ từ nghi vấn)"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-xiaoming",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "小明",
+        "script": "hant",
+        "romanization": "xiaoming"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前",
+          "de": "Name",
+          "fr": "nom",
+          "es": "nombre",
+          "ko": "이름",
+          "vi": "tên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "zh-zuo3",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "左",
+        "script": "hant",
+        "romanization": "zuo"
+      },
+      {
+        "text": "向左",
+        "script": "hant",
+        "romanization": "xiang zuo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "左",
+          "en": "left",
+          "ja": "左",
+          "de": "links",
+          "fr": "gauche",
+          "es": "izquierda",
+          "ko": "왼쪽",
+          "vi": "trái"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-mingtian3",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "明天",
+        "script": "hant",
+        "romanization": "mingtian"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "明天",
+          "en": "tomorrow",
+          "ja": "明日",
+          "de": "morgen",
+          "fr": "demain",
+          "es": "mañana",
+          "ko": "내일",
+          "vi": "ngày mai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "zh-laoshi3",
+    "languageCode": "zh",
+    "writtenForms": [
+      {
+        "text": "老师",
+        "script": "hant",
+        "romanization": "laoshi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "老师",
+          "en": "teacher",
+          "ja": "先生",
+          "de": "Lehrer",
+          "fr": "professeur",
+          "es": "profesor",
+          "ko": "선생님",
+          "vi": "giáo viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  }
+]

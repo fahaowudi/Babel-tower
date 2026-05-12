@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Words Array",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "languageCode", "writtenForms", "pronunciation", "partOfSpeech", "meanings", "etymology", "frequency"],
+    "properties": {
+      "id": { "type": "string" },
+      "languageCode": { "type": "string" },
+      "writtenForms": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["text", "script", "romanization"],
+          "properties": {
+            "text": { "type": "string" },
+            "script": { "type": "string" },
+            "romanization": { "type": "string" }
+          }
+        }
+      },
+      "pronunciation": {
+        "type": "object",
+        "required": ["ipa", "audioUrl"],
+        "properties": {
+          "ipa": { "type": "string" },
+          "audioUrl": { "type": "string" }
+        }
+      },
+      "partOfSpeech": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "meanings": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "gloss": {
+              "type": "object",
+              "additionalProperties": { "type": "string" }
+            },
+            "definition": {
+              "type": "object",
+              "additionalProperties": { "type": "string" }
+            }
+          }
+        }
+      },
+      "etymology": {
+        "type": "object",
+        "required": ["protoForms", "cognateGroupId", "relationType", "notes"],
+        "properties": {
+          "protoForms": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["language", "form"],
+              "properties": {
+                "language": { "type": "string" },
+                "form": { "type": "string" }
+              }
+            }
+          },
+          "cognateGroupId": { "type": "string" },
+          "relationType": {
+            "type": "string",
+            "enum": ["cognate", "borrowed", "uncertain"]
+          },
+          "notes": { "type": "string" }
+        }
+      },
+      "frequency": { "type": "integer", "minimum": 0 }
+    }
+  }
+}

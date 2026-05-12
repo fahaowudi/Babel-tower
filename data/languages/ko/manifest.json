@@ -1,0 +1,37 @@
+{
+  "code": "ko",
+  "version": "0.1.0",
+  "name": {
+    "zh": "韩语",
+    "en": "Korean",
+    "ja": "韓国語"
+  },
+  "nativeName": "한국어",
+  "familyId": "sinosphere",
+  "groupId": "east-asian",
+  "scripts": [
+    {
+      "code": "hang",
+      "name": "한글"
+    },
+    {
+      "code": "romaja",
+      "name": "Romanization"
+    }
+  ],
+  "direction": "ltr",
+  "grammarProfile": {
+    "wordOrder": "SOV",
+    "hasCaseSystem": true,
+    "hasGenderSystem": false,
+    "tenseSystem": "past/present"
+  },
+  "stats": {
+    "wordCount": 107,
+    "sentenceCount": 57,
+    "sceneCount": 13
+  },
+  "dependencies": [
+    "_shared"
+  ]
+}

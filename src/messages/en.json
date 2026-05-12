@@ -1,0 +1,164 @@
+{
+  "nav": {
+    "brand": "Babel Tower",
+    "classroom": "Classroom",
+    "wordbook": "Wordbook"
+  },
+  "home": {
+    "heroLabel": "Comparative Language Learning",
+    "heroTitle": "Rebuild Babel, Reconnect All",
+    "heroLatin": "重建巴别，从此相通",
+    "heroDescription": "See the kinship between languages and grasp the underlying logic of a language family at once. From etymology to grammar comparison, make every learning session an epiphany.",
+    "ctaButton": "Start Learning",
+    "footer": "Babel Tower — Rebuild Babel, Reconnect All",
+    "sinosphere": {
+      "badge": "Cultural Sphere",
+      "title": "Sinosphere",
+      "description": "Systematic vocabulary correspondence through Chinese loanwords (Sino-Xenic). Japanese, Korean, and Vietnamese borrowed heavily from Chinese — a cultural, not genetic, relationship.",
+      "relation": "Loanword Correspondence",
+      "langCount": "{count} languages · 13 scenes"
+    },
+    "indoEuropean": {
+      "badge": "Language Family",
+      "title": "Indo-European",
+      "description": "Genetically related languages sharing Proto-Indo-European (PIE) roots. The world's largest language family by number of speakers.",
+      "relation": "Cognates",
+      "langCount": "{count} languages · 13 scenes"
+    },
+    "languageNames": {
+      "zh": "Chinese", "yue": "Cantonese", "ja": "Japanese", "ko": "Korean",
+      "vi": "Vietnamese", "en": "English", "de": "German", "fr": "French", "es": "Spanish"
+    }
+  },
+  "classroom": {
+    "pageTitle": "Classroom",
+    "heading": "Choose a scene to start learning",
+    "subheading": "Each scene features multilingual example sentences. Click any word to see its breakdown and cognates.",
+    "showLanguages": "Languages",
+    "clickHint": "Click a word to see its breakdown and cognates",
+    "speed": "Speed",
+    "scenes": {
+      "greetings": { "name": "Greetings", "desc": "Hello, thank you, goodbye" },
+      "self-intro": { "name": "Self-introduction", "desc": "My name is…, I'm from…" },
+      "ordering-food": { "name": "Ordering Food", "desc": "I'd like…, please give me…" },
+      "shopping": { "name": "Shopping", "desc": "How much, I want this" },
+      "asking-directions": { "name": "Asking Directions", "desc": "Where is…, how to get to…" },
+      "family": { "name": "Family", "desc": "Father, mother, siblings" },
+      "time": { "name": "Time", "desc": "What time, today and tomorrow" },
+      "weather": { "name": "Weather", "desc": "Nice weather, it's raining" },
+      "hobbies": { "name": "Hobbies", "desc": "I like…, what do you like" },
+      "farewell": { "name": "Farewell", "desc": "Goodbye, see you next time" },
+      "travel": { "name": "Travel", "desc": "Tickets, hotels, booking" },
+      "daily-routine": { "name": "Daily Routine", "desc": "Wake up, work, sleep" },
+      "emotions": { "name": "Emotions", "desc": "Happy, tired, worried" }
+    },
+    "sceneNamesEn": {
+      "greetings": "Greetings",
+      "self-intro": "Self-introduction",
+      "ordering-food": "Ordering Food",
+      "shopping": "Shopping",
+      "asking-directions": "Asking Directions",
+      "family": "Family",
+      "time": "Time",
+      "weather": "Weather",
+      "hobbies": "Hobbies",
+      "farewell": "Farewell",
+      "travel": "Travel",
+      "daily-routine": "Daily Routine",
+      "emotions": "Emotions"
+    }
+  },
+  "explore": {
+    "clickForDetails": "Click for details",
+    "languageNames": {
+      "zh": "Chinese", "yue": "Cantonese", "ja": "Japanese", "ko": "Korean",
+      "vi": "Vietnamese", "en": "English", "de": "German", "fr": "French", "es": "Spanish"
+    },
+    "families": {
+      "sinosphere": {
+        "badge": "Cultural Sphere",
+        "title": "Sinosphere",
+        "titleEn": "汉字文化圈",
+        "description": "Systematic vocabulary correspondence through Chinese loanwords (Sino-Xenic). Japanese, Korean, and Vietnamese borrowed heavily from Chinese — a cultural, not genetic, relationship."
+      },
+      "indo-european": {
+        "badge": "Language Family",
+        "title": "Indo-European",
+        "titleEn": "印欧语系",
+        "description": "Genetically related languages sharing Proto-Indo-European (PIE) roots. The world's largest language family by number of speakers."
+      }
+    },
+    "groups": {
+      "east-asian": { "name": "East Asian Languages", "nameEn": "东亚语言群" },
+      "chinese-dialects": { "name": "Chinese Dialects", "nameEn": "汉语方言" },
+      "germanic": { "name": "Germanic", "nameEn": "日耳曼语族" },
+      "romance": { "name": "Romance", "nameEn": "罗曼语族" }
+    },
+    "languageInfo": {
+      "zh": { "name": "Chinese", "native": "中文", "feature": "Isolating · Tonal", "familyNote": "Sino-Tibetan · Chinese", "wordOrder": "SVO", "script": "Hanzi" },
+      "yue": { "name": "Cantonese", "native": "粵語", "feature": "Isolating · 9 tones", "familyNote": "Sino-Tibetan · Chinese · Yue", "wordOrder": "SVO", "script": "Traditional/Jyutping" },
+      "ja": { "name": "Japanese", "native": "日本語", "feature": "Agglutinative · Keigo", "familyNote": "Japonic family (disputed)", "wordOrder": "SOV", "script": "Kana/Kanji" },
+      "ko": { "name": "Korean", "native": "한국어", "feature": "Agglutinative · Honorifics", "familyNote": "Koreanic family (disputed)", "wordOrder": "SOV", "script": "Hangul" },
+      "vi": { "name": "Vietnamese", "native": "Tiếng Việt", "feature": "Isolating · Tonal", "familyNote": "Austroasiatic · Vietic", "wordOrder": "SVO", "script": "Quốc Ngữ" },
+      "en": { "name": "English", "native": "English", "feature": "Analytic · Lingua franca", "familyNote": "West Germanic", "wordOrder": "SVO", "script": "Latin" },
+      "de": { "name": "German", "native": "Deutsch", "feature": "Fusional · 4 cases", "familyNote": "West Germanic", "wordOrder": "SVO/V2", "script": "Latin" },
+      "fr": { "name": "French", "native": "Français", "feature": "Fusional · Gender", "familyNote": "Western Romance", "wordOrder": "SVO", "script": "Latin" },
+      "es": { "name": "Spanish", "native": "Español", "feature": "Fusional · Conjugation", "familyNote": "Western Romance", "wordOrder": "SVO", "script": "Latin" }
+    }
+  },
+  "wordbook": {
+    "pageTitle": "Wordbook",
+    "emptyTitle": "Wordbook",
+    "emptyHint": "Click words in the classroom to save them here",
+    "goToClassroom": "Go to Classroom",
+    "headerLabel": "My Wordbook",
+    "entryCount": "{count} entries · {langCount} languages",
+    "searchPlaceholder": "Search words or glosses…",
+    "allFilter": "All",
+    "noMatch": "No matching entries",
+    "mastery": {
+      "0": "New", "1": "Learning", "2": "Familiar", "3": "Mastered"
+    },
+    "languageNames": {
+      "zh": "Chinese", "yue": "Cantonese", "ja": "Japanese", "ko": "Korean",
+      "vi": "Vietnamese", "en": "English", "de": "German", "fr": "French", "es": "Spanish"
+    },
+    "playAria": "Play pronunciation",
+    "deleteAria": "Delete"
+  },
+  "wordCard": {
+    "relationTypes": {
+      "cognate": "Cognate",
+      "borrowed": "Sino-Xenic Loanword",
+      "uncertain": "Uncertain relation"
+    },
+    "meanings": "Meanings",
+    "etymology": "Etymology",
+    "relationType": "Relation type",
+    "crossLanguage": "Cross-language",
+    "bookmark": "Save to wordbook",
+    "playAria": "Play pronunciation",
+    "underConstruction": "Details for this word are under construction",
+    "moreLanguages": "{count} more languages",
+    "formLabel": "Form: {lemma}",
+    "dialogTitle": "Word details: {word}",
+    "dialogDesc": "View details for the word {word}"
+  },
+  "languageDetail": {
+    "influenceArrow": "Influence →",
+    "borrowedFromArrow": "← Borrowed from",
+    "summary": "Summary",
+    "timeline": "Historical Timeline",
+    "features": "Notable Features",
+    "influences": "Language Influences",
+    "otherLanguage": "中文",
+    "dialogDesc": "View the history and features of {name}"
+  },
+  "multiLangSentence": {
+    "playAria": "Play {lang} pronunciation"
+  },
+  "noData": {
+    "title": "No Data",
+    "description": "Content for this scene is under construction"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "code": "ja",
+  "version": "1.0.0",
+  "name": {
+    "zh": "日语",
+    "en": "Japanese",
+    "ja": "日本語",
+    "ko": "일본어",
+    "de": "Japanisch",
+    "fr": "Japonais",
+    "es": "Japonés",
+    "vi": "Tiếng Nhật"
+  },
+  "nativeName": "日本語",
+  "familyId": "sinosphere",
+  "groupId": "east-asian",
+  "scripts": [
+    {
+      "code": "hira",
+      "name": "平假名"
+    },
+    {
+      "code": "kata",
+      "name": "片假名"
+    },
+    {
+      "code": "kanji",
+      "name": "汉字"
+    },
+    {
+      "code": "romaji",
+      "name": "罗马字"
+    }
+  ],
+  "direction": "ltr",
+  "grammarProfile": {
+    "wordOrder": "SOV",
+    "hasCaseSystem": true,
+    "hasGenderSystem": false,
+    "tenseSystem": "past/non-past",
+    "politenessLevels": [
+      "plain",
+      "polite",
+      "honorific"
+    ]
+  },
+  "stats": {
+    "wordCount": 111,
+    "sentenceCount": 57,
+    "sceneCount": 13
+  },
+  "dependencies": [
+    "_shared"
+  ]
+}

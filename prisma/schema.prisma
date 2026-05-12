@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             String    @id @default(cuid())
+  email          String?   @unique
+  name           String?
+  nativeLanguage String
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  progress        UserProgress[]
+  wordbook        WordbookEntry[]
+  targetLanguages UserTargetLanguage[]
+}
+
+model UserTargetLanguage {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  languageCode String
+  addedAt      DateTime @default(now())
+
+  @@unique([userId, languageCode])
+}
+
+model UserProgress {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sceneId      String
+  languageCode String
+  completed    Boolean  @default(false)
+  score        Int      @default(0)
+  updatedAt    DateTime @updatedAt
+
+  @@unique([userId, sceneId, languageCode])
+}
+
+model WordbookEntry {
+  id           String    @id @default(cuid())
+  userId       String
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  wordId       String
+  languageCode String
+  note         String?
+  mastery      Int       @default(0)
+  addedAt      DateTime  @default(now())
+  reviewedAt   DateTime?
+
+  @@unique([userId, wordId, languageCode])
+}

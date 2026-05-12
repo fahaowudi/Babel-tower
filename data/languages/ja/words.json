@@ -1,0 +1,4371 @@
+[
+  {
+    "id": "ja-konnichiwa",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "こんにちは",
+        "script": "hira",
+        "romanization": "konnichiwa"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "koɲːitɕiwa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你好",
+          "en": "hello",
+          "ja": "こんにちは"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "今日は（この日は）が語源"
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-arigatou",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "ありがとう",
+        "script": "hira",
+        "romanization": "arigatou"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aɾiɡatoː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "谢谢",
+          "en": "thank you",
+          "ja": "ありがとう"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "有り難し（あるがたし）が語源"
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ja-watashi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "私",
+        "script": "kanji",
+        "romanization": "watashi"
+      },
+      {
+        "text": "わたし",
+        "script": "hira",
+        "romanization": "watashi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wataɕi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我",
+          "en": "I",
+          "ja": "私"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ja-anata",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "あなた",
+        "script": "hira",
+        "romanization": "anata"
+      },
+      {
+        "text": "貴方",
+        "script": "kanji",
+        "romanization": "anata"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "anata",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "你",
+          "en": "you",
+          "ja": "あなた"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 4
+  },
+  {
+    "id": "ja-kare",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "彼",
+        "script": "kanji",
+        "romanization": "kare"
+      },
+      {
+        "text": "かれ",
+        "script": "hira",
+        "romanization": "kare"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kaɾe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "他",
+          "en": "he",
+          "ja": "彼"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 5
+  },
+  {
+    "id": "ja-kanojo",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "彼女",
+        "script": "kanji",
+        "romanization": "kanojo"
+      },
+      {
+        "text": "かのじょ",
+        "script": "hira",
+        "romanization": "kanojo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kanoɟo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "她",
+          "en": "she",
+          "ja": "彼女"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 6
+  },
+  {
+    "id": "ja-wareware",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "我々",
+        "script": "kanji",
+        "romanization": "wareware"
+      },
+      {
+        "text": "われわれ",
+        "script": "hira",
+        "romanization": "wareware"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "waɾeːwaɾe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "我们",
+          "en": "we",
+          "ja": "我々"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 7
+  },
+  {
+    "id": "ja-kore",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "これ",
+        "script": "hira",
+        "romanization": "kore"
+      },
+      {
+        "text": "此れ",
+        "script": "kanji",
+        "romanization": "kore"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "koɾe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "这个",
+          "en": "this",
+          "ja": "これ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 8
+  },
+  {
+    "id": "ja-sore",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "それ",
+        "script": "hira",
+        "romanization": "sore"
+      },
+      {
+        "text": "其れ",
+        "script": "kanji",
+        "romanization": "sore"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "soɾe",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "那个",
+          "en": "that",
+          "ja": "それ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 9
+  },
+  {
+    "id": "ja-taberu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "食べる",
+        "script": "kanji+hira",
+        "romanization": "taberu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tabeɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "吃",
+          "en": "eat",
+          "ja": "食べる"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 10
+  },
+  {
+    "id": "ja-gohan",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "ご飯",
+        "script": "kanji+hira",
+        "romanization": "gohan"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡohaɴ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "饭",
+          "en": "rice/meal",
+          "ja": "ご飯"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "御飯 (go-han)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢字借詞：ご飯 ← 御飯"
+    },
+    "frequency": 15
+  },
+  {
+    "id": "ja-nomu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "飲む",
+        "script": "kanji+hira",
+        "romanization": "nomu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nomɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喝",
+          "en": "drink",
+          "ja": "飲む"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 11
+  },
+  {
+    "id": "ja-neru",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "寝る",
+        "script": "kanji+hira",
+        "romanization": "neru"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "neɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "睡觉",
+          "en": "sleep",
+          "ja": "寝る"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 12
+  },
+  {
+    "id": "ja-aruiku",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "歩く",
+        "script": "kanji+hira",
+        "romanization": "aruku"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aɾɯkɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "走路",
+          "en": "walk",
+          "ja": "歩く"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 13
+  },
+  {
+    "id": "ja-miru",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "見る",
+        "script": "kanji+hira",
+        "romanization": "miru"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "miɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "看",
+          "en": "see",
+          "ja": "見る"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 14
+  },
+  {
+    "id": "ja-kiku",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "聞く",
+        "script": "kanji+hira",
+        "romanization": "kiku"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kikɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "听",
+          "en": "hear",
+          "ja": "聞く"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 16
+  },
+  {
+    "id": "ja-iu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "言う",
+        "script": "kanji+hira",
+        "romanization": "iu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "iɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "说",
+          "en": "say",
+          "ja": "言う"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 17
+  },
+  {
+    "id": "ja-kuru",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "来る",
+        "script": "kanji+hira",
+        "romanization": "kuru"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɯɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "来",
+          "en": "come",
+          "ja": "来る"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 18
+  },
+  {
+    "id": "ja-iku",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "行く",
+        "script": "kanji+hira",
+        "romanization": "iku"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ikɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "去",
+          "en": "go",
+          "ja": "行く"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 19
+  },
+  {
+    "id": "ja-ageru",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "上げる",
+        "script": "kanji+hira",
+        "romanization": "ageru"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aɡeɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "给",
+          "en": "give",
+          "ja": "上げる"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 20
+  },
+  {
+    "id": "ja-toru",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "取る",
+        "script": "kanji+hira",
+        "romanization": "toru"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "toɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "拿",
+          "en": "take",
+          "ja": "取る"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 21
+  },
+  {
+    "id": "ja-atama",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "頭",
+        "script": "kanji",
+        "romanization": "atama"
+      },
+      {
+        "text": "あたま",
+        "script": "hira",
+        "romanization": "atama"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "atama",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "头",
+          "en": "head",
+          "ja": "頭"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 22
+  },
+  {
+    "id": "ja-me",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "目",
+        "script": "kanji",
+        "romanization": "me"
+      },
+      {
+        "text": "め",
+        "script": "hira",
+        "romanization": "me"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "me",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "眼睛",
+          "en": "eye",
+          "ja": "目"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-eye",
+      "relationType": "borrowed",
+      "notes": ""
+    },
+    "frequency": 23
+  },
+  {
+    "id": "ja-mimi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "耳",
+        "script": "kanji",
+        "romanization": "mimi"
+      },
+      {
+        "text": "みみ",
+        "script": "hira",
+        "romanization": "mimi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mimi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "耳朵",
+          "en": "ear",
+          "ja": "耳"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-ear",
+      "relationType": "borrowed",
+      "notes": ""
+    },
+    "frequency": 24
+  },
+  {
+    "id": "ja-kuchi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "口",
+        "script": "kanji",
+        "romanization": "kuchi"
+      },
+      {
+        "text": "くち",
+        "script": "hira",
+        "romanization": "kuchi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɯtɕi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "嘴",
+          "en": "mouth",
+          "ja": "口"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 25
+  },
+  {
+    "id": "ja-te",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "手",
+        "script": "kanji",
+        "romanization": "te"
+      },
+      {
+        "text": "て",
+        "script": "hira",
+        "romanization": "te"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "te",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "手",
+          "en": "hand",
+          "ja": "手"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-hand",
+      "relationType": "borrowed",
+      "notes": ""
+    },
+    "frequency": 26
+  },
+  {
+    "id": "ja-ashi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "足",
+        "script": "kanji",
+        "romanization": "ashi"
+      },
+      {
+        "text": "あし",
+        "script": "hira",
+        "romanization": "ashi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aɕi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "脚",
+          "en": "foot/leg",
+          "ja": "足"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 27
+  },
+  {
+    "id": "ja-taiyou",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "太陽",
+        "script": "kanji",
+        "romanization": "taiyou"
+      },
+      {
+        "text": "たいよう",
+        "script": "hira",
+        "romanization": "taiyou"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "taijoː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "太阳",
+          "en": "sun",
+          "ja": "太陽"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "太陽 (tài yáng)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：太陽"
+    },
+    "frequency": 28
+  },
+  {
+    "id": "ja-tsuki",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "月",
+        "script": "kanji",
+        "romanization": "tsuki"
+      },
+      {
+        "text": "つき",
+        "script": "hira",
+        "romanization": "tsuki"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ts̥kʲi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "月亮",
+          "en": "moon",
+          "ja": "月"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "日本祖語 *tuku"
+    },
+    "frequency": 29
+  },
+  {
+    "id": "ja-mizu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "水",
+        "script": "kanji",
+        "romanization": "mizu"
+      },
+      {
+        "text": "みず",
+        "script": "hira",
+        "romanization": "mizu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mizɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "水",
+          "en": "water",
+          "ja": "水"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "sin-water",
+      "relationType": "borrowed",
+      "notes": "日本祖語 *midu"
+    },
+    "frequency": 30
+  },
+  {
+    "id": "ja-hi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "火",
+        "script": "kanji",
+        "romanization": "hi"
+      },
+      {
+        "text": "ひ",
+        "script": "hira",
+        "romanization": "hi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "çi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "火",
+          "en": "fire",
+          "ja": "火"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "日本祖語 *pi"
+    },
+    "frequency": 31
+  },
+  {
+    "id": "ja-tsuchi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "土",
+        "script": "kanji",
+        "romanization": "tsuchi"
+      },
+      {
+        "text": "つち",
+        "script": "hira",
+        "romanization": "tsuchi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ts̥tɕi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "土/地",
+          "en": "earth/soil",
+          "ja": "土"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 32
+  },
+  {
+    "id": "ja-sora",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "空",
+        "script": "kanji",
+        "romanization": "sora"
+      },
+      {
+        "text": "そら",
+        "script": "hira",
+        "romanization": "sora"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "soɾa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天空",
+          "en": "sky",
+          "ja": "空"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 33
+  },
+  {
+    "id": "ja-yama",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "山",
+        "script": "kanji",
+        "romanization": "yama"
+      },
+      {
+        "text": "やま",
+        "script": "hira",
+        "romanization": "yama"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "jama",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "山",
+          "en": "mountain",
+          "ja": "山"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "日本祖語 *yama"
+    },
+    "frequency": 34
+  },
+  {
+    "id": "ja-kawa",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "川",
+        "script": "kanji",
+        "romanization": "kawa"
+      },
+      {
+        "text": "かわ",
+        "script": "hira",
+        "romanization": "kawa"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kawa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "河",
+          "en": "river",
+          "ja": "川"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "日本祖語 *kapa"
+    },
+    "frequency": 35
+  },
+  {
+    "id": "ja-ookii",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "大きい",
+        "script": "kanji+hira",
+        "romanization": "ookii"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oːkiː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "大的",
+          "en": "big",
+          "ja": "大きい"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 36
+  },
+  {
+    "id": "ja-chiisai",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "小さい",
+        "script": "kanji+hira",
+        "romanization": "chiisai"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕiːsai",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "小的",
+          "en": "small",
+          "ja": "小さい"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 37
+  },
+  {
+    "id": "ja-yoi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "良い",
+        "script": "kanji+hira",
+        "romanization": "yoi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "joi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好的",
+          "en": "good",
+          "ja": "良い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 38
+  },
+  {
+    "id": "ja-warui",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "悪い",
+        "script": "kanji+hira",
+        "romanization": "warui"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "waɾɯi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "坏的",
+          "en": "bad",
+          "ja": "悪い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 39
+  },
+  {
+    "id": "ja-atsui",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "暑い",
+        "script": "kanji+hira",
+        "romanization": "atsui"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "atsɯi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "热的",
+          "en": "hot",
+          "ja": "暑い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 40
+  },
+  {
+    "id": "ja-samui",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "寒い",
+        "script": "kanji+hira",
+        "romanization": "samui"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "samɯi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "冷的",
+          "en": "cold",
+          "ja": "寒い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 41
+  },
+  {
+    "id": "ja-atarashii",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "新しい",
+        "script": "kanji+hira",
+        "romanization": "atarashii"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ataɾaɕiː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "新的",
+          "en": "new",
+          "ja": "新しい"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 42
+  },
+  {
+    "id": "ja-furui",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "古い",
+        "script": "kanji+hira",
+        "romanization": "furui"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɸɯɾɯi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "旧的",
+          "en": "old (things)",
+          "ja": "古い"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 43
+  },
+  {
+    "id": "ja-otoko",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "男",
+        "script": "kanji",
+        "romanization": "otoko"
+      },
+      {
+        "text": "おとこ",
+        "script": "hira",
+        "romanization": "otoko"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "otoko",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "男人",
+          "en": "man",
+          "ja": "男"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 44
+  },
+  {
+    "id": "ja-onna",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "女",
+        "script": "kanji",
+        "romanization": "onna"
+      },
+      {
+        "text": "おんな",
+        "script": "hira",
+        "romanization": "onna"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oɴːa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "女人",
+          "en": "woman",
+          "ja": "女"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 45
+  },
+  {
+    "id": "ja-kodomo",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "子供",
+        "script": "kanji",
+        "romanization": "kodomo"
+      },
+      {
+        "text": "こども",
+        "script": "hira",
+        "romanization": "kodomo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kodomo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "孩子",
+          "en": "child",
+          "ja": "子供"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 46
+  },
+  {
+    "id": "ja-haha",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "母",
+        "script": "kanji",
+        "romanization": "haha"
+      },
+      {
+        "text": "はは",
+        "script": "hira",
+        "romanization": "haha"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "haha",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "母亲",
+          "en": "mother",
+          "ja": "母"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "日本祖語 *papa"
+    },
+    "frequency": 47
+  },
+  {
+    "id": "ja-chichi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "父",
+        "script": "kanji",
+        "romanization": "chichi"
+      },
+      {
+        "text": "ちち",
+        "script": "hira",
+        "romanization": "chichi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕitɕi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "父亲",
+          "en": "father",
+          "ja": "父"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "日本祖語 *titi"
+    },
+    "frequency": 48
+  },
+  {
+    "id": "ja-tomodachi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "友達",
+        "script": "kanji",
+        "romanization": "tomodachi"
+      },
+      {
+        "text": "ともだち",
+        "script": "hira",
+        "romanization": "tomodachi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tomodatɕi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "朋友",
+          "en": "friend",
+          "ja": "友達"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "友 (yǒu)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "友為漢語借詞，達為日本語接尾辞"
+    },
+    "frequency": 49
+  },
+  {
+    "id": "ja-ichi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "一",
+        "script": "kanji",
+        "romanization": "ichi"
+      },
+      {
+        "text": "いち",
+        "script": "hira",
+        "romanization": "ichi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "itɕi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一",
+          "en": "one",
+          "ja": "一"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "一 (ʔit)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：音読み いち ← 中古漢語 ʔit"
+    },
+    "frequency": 50
+  },
+  {
+    "id": "ja-ni",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "二",
+        "script": "kanji",
+        "romanization": "ni"
+      },
+      {
+        "text": "に",
+        "script": "hira",
+        "romanization": "ni"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɲi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二",
+          "en": "two",
+          "ja": "二"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "二 (ɲijH)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：音読み に ← 中古漢語 ɲijH"
+    },
+    "frequency": 51
+  },
+  {
+    "id": "ja-san",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "三",
+        "script": "kanji",
+        "romanization": "san"
+      },
+      {
+        "text": "さん",
+        "script": "hira",
+        "romanization": "san"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "saɴ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "三",
+          "en": "three",
+          "ja": "三"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "三 (sam)"
+        }
+      ],
+      "cognateGroupId": "sin-mountain",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：音読み さん ← 中古漢語 sam"
+    },
+    "frequency": 52
+  },
+  {
+    "id": "ja-naemae",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "名前",
+        "script": "kanji",
+        "romanization": "namae"
+      },
+      {
+        "text": "なまえ",
+        "script": "hira",
+        "romanization": "namae"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "namae",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "名 (mjaeng)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "名為漢語借詞"
+    },
+    "frequency": 53
+  },
+  {
+    "id": "ja-gengo",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "言語",
+        "script": "kanji",
+        "romanization": "gengo"
+      },
+      {
+        "text": "げんご",
+        "script": "hira",
+        "romanization": "gengo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡeɴɡo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "语言",
+          "en": "language",
+          "ja": "言語"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "言語 (ŋjon ŋɨʌ)"
+        }
+      ],
+      "cognateGroupId": "sin-language",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：言語"
+    },
+    "frequency": 54
+  },
+  {
+    "id": "ja-hon",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "本",
+        "script": "kanji",
+        "romanization": "hon"
+      },
+      {
+        "text": "ほん",
+        "script": "hira",
+        "romanization": "hon"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hoɴ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "书",
+          "en": "book",
+          "ja": "本"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [
+        {
+          "language": "Middle Chinese",
+          "form": "本 (pwon)"
+        }
+      ],
+      "cognateGroupId": "",
+      "relationType": "borrowed",
+      "notes": "漢語借詞：本 ← 中古漢語 pwon"
+    },
+    "frequency": 55
+  },
+  {
+    "id": "ja-tabemono",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "食べ物",
+        "script": "kanji+hira",
+        "romanization": "tabemono"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tabemono",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "食物",
+          "en": "food",
+          "ja": "食べ物"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "食べる + 物（もの）の複合語"
+    },
+    "frequency": 56
+  },
+  {
+    "id": "ja-ie",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "家",
+        "script": "kanji",
+        "romanization": "ie"
+      },
+      {
+        "text": "いえ",
+        "script": "hira",
+        "romanization": "ie"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ie",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "家",
+          "en": "house",
+          "ja": "家"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "日本祖語 *ipe"
+    },
+    "frequency": 57
+  },
+  {
+    "id": "ja-hi-nichi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "日",
+        "script": "kanji",
+        "romanization": "hi"
+      },
+      {
+        "text": "ひ",
+        "script": "hira",
+        "romanization": "hi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "çi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "白天",
+          "en": "day",
+          "ja": "日"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 58
+  },
+  {
+    "id": "ja-yoru",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "夜",
+        "script": "kanji",
+        "romanization": "yoru"
+      },
+      {
+        "text": "よる",
+        "script": "hira",
+        "romanization": "yoru"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "joɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "夜晚",
+          "en": "night",
+          "ja": "夜"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "日本祖語 *yoru"
+    },
+    "frequency": 59
+  },
+  {
+    "id": "ja-wa",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "は",
+        "script": "hira",
+        "romanization": "wa"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "wa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（主题助词）",
+          "en": "(topic marker)",
+          "ja": "は",
+          "de": "(Themapartikel)",
+          "fr": "(marqueur de thème)",
+          "ko": "(주제 조사)"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Japanese topic particle"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "ja-ga",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "が",
+        "script": "hira",
+        "romanization": "ga"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（主格助词）",
+          "en": "(subject marker)",
+          "ja": "が",
+          "de": "(Subjektpartikel)",
+          "fr": "(marqueur de sujet)",
+          "ko": "(주격 조사)"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Japanese subject particle"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "ja-wo",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "を",
+        "script": "hira",
+        "romanization": "wo"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "o",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（宾格助词）",
+          "en": "(object marker)",
+          "ja": "を",
+          "de": "(Objektpartikel)",
+          "fr": "(marqueur d'objet)",
+          "ko": "(목적격 조사)"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": "Japanese object particle"
+    },
+    "frequency": 4
+  },
+  {
+    "id": "ja-desu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "です",
+        "script": "hira",
+        "romanization": "desu"
+      },
+      {
+        "text": "だ",
+        "script": "hira",
+        "romanization": "da"
+      },
+      {
+        "text": "である",
+        "script": "hira",
+        "romanization": "dearu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "desɯ̥",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "是",
+          "en": "be",
+          "ja": "です",
+          "de": "sein",
+          "fr": "être",
+          "es": "ser",
+          "ko": "이다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-copula",
+      "relationType": "uncertain",
+      "notes": "Japanese copula, possibly from で (de) + あります (arimasu)"
+    },
+    "frequency": 5
+  },
+  {
+    "id": "ja-kohi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "コーヒー",
+        "script": "kana",
+        "romanization": "kōhī"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "koːhiː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "咖啡",
+          "en": "coffee",
+          "ja": "コーヒー",
+          "de": "Kaffee",
+          "fr": "café",
+          "es": "café",
+          "ko": "커피"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-coffee",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ja-ongaku",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "音楽",
+        "script": "kanji",
+        "romanization": "ongaku"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oŋɡakɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "音乐",
+          "en": "music",
+          "ja": "音楽",
+          "de": "Musik",
+          "fr": "musique",
+          "es": "música",
+          "ko": "음악"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-music",
+      "relationType": "cognate",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ja-kyou",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "今日",
+        "script": "kanji",
+        "romanization": "kyō"
+      },
+      {
+        "text": "こんにち",
+        "script": "hira",
+        "romanization": "konnichi"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kjoː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今天",
+          "en": "today",
+          "ja": "今日",
+          "de": "heute",
+          "fr": "aujourd’hui",
+          "es": "hoy",
+          "ko": "오늘"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ja-kudasai",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "ください",
+        "script": "hira",
+        "romanization": "kudasai"
+      },
+      {
+        "text": "くださる",
+        "script": "hira",
+        "romanization": "kudasaru"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kɯdasai",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "请给",
+          "en": "please give",
+          "ja": "ください",
+          "de": "bitte geben",
+          "fr": "donnez s’il vous plaît",
+          "es": "por favor dé",
+          "ko": "주세요"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ja-onegaishimasu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "お願いします",
+        "script": "hira",
+        "romanization": "onegaishimasu"
+      },
+      {
+        "text": "お願いする",
+        "script": "hira",
+        "romanization": "onegaisuru"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oneɡaiɕimasɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "拜托了/请",
+          "en": "please",
+          "ja": "お願いします",
+          "de": "bitte",
+          "fr": "s’il vous plaît",
+          "es": "por favor",
+          "ko": "부탁합니다"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  },
+  {
+    "id": "ja-ippai",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "一杯",
+        "script": "kanji",
+        "romanization": "ippai"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ippai",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一杯",
+          "en": "a cup/glass",
+          "ja": "一杯",
+          "de": "ein Glas",
+          "fr": "un verre",
+          "es": "un vaso",
+          "ko": "한 잔"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ja-sayounara",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "さようなら",
+        "script": "hira",
+        "romanization": "さようなら"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sajoːnaɾa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "再见",
+          "en": "goodbye",
+          "ja": "さようなら",
+          "de": "Auf Wiedersehen",
+          "fr": "Au revoir",
+          "es": "Adiós",
+          "ko": "안녕히 가세요",
+          "vi": "Tạm biệt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodbye",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ja-ohayou",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "おはようございます",
+        "script": "hira",
+        "romanization": "おはようございます"
+      },
+      {
+        "text": "おはよう",
+        "script": "hira",
+        "romanization": "おはよう"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ohajoːɡozaimasɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "早上好",
+          "en": "good morning",
+          "ja": "おはようございます",
+          "de": "Guten Morgen",
+          "fr": "Bonjour",
+          "es": "Buenos días",
+          "ko": "좋은 아침",
+          "vi": "Chào buổi sáng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-goodmorning",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ja-hajimemashite",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "はじめまして",
+        "script": "hira",
+        "romanization": "はじめまして"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "hadzimemaɕite",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "interjection"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "很高兴认识你",
+          "en": "Nice to meet you",
+          "ja": "はじめまして",
+          "de": "Freut mich",
+          "fr": "Enchanté",
+          "es": "Mucho gusto",
+          "ko": "만나서 반갑습니다",
+          "vi": "Rất vui được gặp bạn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-nicetomeetyou",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-chuugokujin",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "中国人",
+        "script": "hira",
+        "romanization": "中国人"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tɕuːɡokudʑiɴ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "中国人",
+          "en": "Chinese",
+          "ja": "中国人",
+          "de": "Chinese",
+          "fr": "chinois",
+          "es": "chino",
+          "ko": "중국 사람",
+          "vi": "người Trung Quốc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-chinese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ja-gakusei",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "学生",
+        "script": "hira",
+        "romanization": "学生"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡakɯseː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学生",
+          "en": "student",
+          "ja": "学生",
+          "de": "Student",
+          "fr": "étudiant",
+          "es": "estudiante",
+          "ko": "학생",
+          "vi": "sinh viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-student",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ja-nihongo",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "日本語",
+        "script": "hira",
+        "romanization": "日本語"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nihoŋɡo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "日语",
+          "en": "Japanese",
+          "ja": "日本語",
+          "de": "Japanisch",
+          "fr": "japonais",
+          "es": "japonés",
+          "ko": "일본어",
+          "vi": "tiếng Nhật"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-japanese",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-benkyousuru",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "勉強する",
+        "script": "hira",
+        "romanization": "勉強する"
+      },
+      {
+        "text": "勉強しています",
+        "script": "hira",
+        "romanization": "勉強しています"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "beŋkjoːsɯɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "学/学习",
+          "en": "learn/study",
+          "ja": "勉強する",
+          "de": "lernen",
+          "fr": "apprendre",
+          "es": "aprender",
+          "ko": "공부하다",
+          "vi": "học"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-study",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-kotoshi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "今年",
+        "script": "hira",
+        "romanization": "今年"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kotoɕi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "今年",
+          "en": "this year",
+          "ja": "今年",
+          "de": "dieses Jahr",
+          "fr": "cette année",
+          "es": "este año",
+          "ko": "올해",
+          "vi": "năm nay"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-nijuu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "二十",
+        "script": "hira",
+        "romanization": "二十"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nidʑuː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "numeral"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "二十",
+          "en": "twenty",
+          "ja": "二十",
+          "de": "zwanzig",
+          "fr": "vingt",
+          "es": "veinte",
+          "ko": "스물",
+          "vi": "hai mươi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-sai",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "歳",
+        "script": "hira",
+        "romanization": "歳"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sai",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "岁/年",
+          "en": "year/years old",
+          "ja": "歳",
+          "de": "Jahr",
+          "fr": "an",
+          "es": "año",
+          "ko": "살",
+          "vi": "tuổi"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-oishii",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "おいしい",
+        "script": "hira",
+        "romanization": "おいしい"
+      },
+      {
+        "text": "おいしいです",
+        "script": "hira",
+        "romanization": "おいしいです"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "oiɕiː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好吃",
+          "en": "delicious",
+          "ja": "おいしい",
+          "de": "lecker",
+          "fr": "délicieux",
+          "es": "delicioso",
+          "ko": "맛있다",
+          "vi": "ngon"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-kaikei",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "お会計",
+        "script": "hira",
+        "romanization": "お会計"
+      },
+      {
+        "text": "会計",
+        "script": "hira",
+        "romanization": "会計"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kaikeː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "买单",
+          "en": "check/bill",
+          "ja": "会計",
+          "de": "Rechnung",
+          "fr": "addition",
+          "es": "cuenta",
+          "ko": "계산서",
+          "vi": "tiền"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-ikura",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "いくら",
+        "script": "hira",
+        "romanization": "いくら"
+      },
+      {
+        "text": "いくらですか",
+        "script": "hira",
+        "romanization": "いくらですか"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ikuɾa",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "多少",
+          "en": "how much",
+          "ja": "いくら",
+          "de": "wie viel",
+          "fr": "combien",
+          "es": "cuánto",
+          "ko": "얼마",
+          "vi": "bao nhiêu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-takai",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "高い",
+        "script": "hira",
+        "romanization": "高い"
+      },
+      {
+        "text": "高すぎます",
+        "script": "hira",
+        "romanization": "高すぎます"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "takai",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "贵的",
+          "en": "expensive",
+          "ja": "高い",
+          "de": "teuer",
+          "fr": "cher",
+          "es": "caro",
+          "ko": "비싸다",
+          "vi": "đắt"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-tsukau",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "使う",
+        "script": "hira",
+        "romanization": "使う"
+      },
+      {
+        "text": "使えますか",
+        "script": "hira",
+        "romanization": "使えますか"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "tsukau",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "可以",
+          "en": "can",
+          "ja": "できる",
+          "de": "können",
+          "fr": "pouvoir",
+          "es": "poder",
+          "ko": "할 수 있다",
+          "vi": "có thể"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-kado",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "カード",
+        "script": "hira",
+        "romanization": "カード"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "kaːdo",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "卡/卡片",
+          "en": "card",
+          "ja": "カード",
+          "de": "Karte",
+          "fr": "carte",
+          "es": "tarjeta",
+          "ko": "카드",
+          "vi": "thẻ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-card",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-eki",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "駅",
+        "script": "hira",
+        "romanization": "駅"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "eki",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "车站",
+          "en": "station",
+          "ja": "駅",
+          "de": "Bahnhof",
+          "fr": "gare",
+          "es": "estación",
+          "ko": "역",
+          "vi": "nhà ga"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-doko",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "どこ",
+        "script": "hira",
+        "romanization": "どこ"
+      },
+      {
+        "text": "どこですか",
+        "script": "hira",
+        "romanization": "どこですか"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "doko",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb",
+      "pronoun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哪里",
+          "en": "where",
+          "ja": "どこ",
+          "de": "wo",
+          "fr": "où",
+          "es": "dónde",
+          "ko": "어디",
+          "vi": "đâu"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-massugu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "まっすぐ",
+        "script": "hira",
+        "romanization": "まっすぐ"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "massɯɡɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一直/直",
+          "en": "straight",
+          "ja": "まっすぐ",
+          "de": "geradeaus",
+          "fr": "tout droit",
+          "es": "recto",
+          "ko": "똑바로",
+          "vi": "thẳng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-magaru",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "曲がる",
+        "script": "hira",
+        "romanization": "曲がる"
+      },
+      {
+        "text": "曲がって",
+        "script": "hira",
+        "romanization": "曲がって"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "maɡaɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "转",
+          "en": "turn",
+          "ja": "曲がる",
+          "de": "biegen",
+          "fr": "tourner",
+          "es": "girar",
+          "ko": "돌다",
+          "vi": "rẽ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-hidari",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "左",
+        "script": "hira",
+        "romanization": "左"
+      },
+      {
+        "text": "左に",
+        "script": "hira",
+        "romanization": "左に"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "çidaɾi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "左",
+          "en": "left",
+          "ja": "左",
+          "de": "links",
+          "fr": "gauche",
+          "es": "izquierda",
+          "ko": "왼쪽",
+          "vi": "trái"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-ani",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "兄",
+        "script": "hira",
+        "romanization": "兄"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "aːni",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "哥哥",
+          "en": "older brother",
+          "ja": "兄",
+          "de": "Bruder",
+          "fr": "frère",
+          "es": "hermano",
+          "ko": "형",
+          "vi": "anh"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "cg-brother",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-ima",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "今",
+        "script": "hira",
+        "romanization": "今"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ima",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "现在",
+          "en": "now",
+          "ja": "今",
+          "de": "jetzt",
+          "fr": "maintenant",
+          "es": "ahora",
+          "ko": "지금",
+          "vi": "bây giờ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-nanji",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "何時",
+        "script": "hira",
+        "romanization": "何時"
+      },
+      {
+        "text": "何時ですか",
+        "script": "hira",
+        "romanization": "何時ですか"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "nandʑi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "几点",
+          "en": "what time",
+          "ja": "何時",
+          "de": "wie spät",
+          "fr": "quelle heure",
+          "es": "qué hora",
+          "ko": "몇 시",
+          "vi": "mấy giờ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-getsuyoubi",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "月曜日",
+        "script": "hira",
+        "romanization": "月曜日"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ɡetsɯjoːbi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "星期一",
+          "en": "Monday",
+          "ja": "月曜日",
+          "de": "Montag",
+          "fr": "lundi",
+          "es": "lunes",
+          "ko": "월요일",
+          "vi": "thứ Hai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-tenki",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "天気",
+        "script": "hira",
+        "romanization": "天気"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "teŋkʲi",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "天气",
+          "en": "weather",
+          "ja": "天気",
+          "de": "Wetter",
+          "fr": "temps",
+          "es": "clima",
+          "ko": "날씨",
+          "vi": "thời tiết"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-ii",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "いい",
+        "script": "hira",
+        "romanization": "いい"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "iː",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "adjective"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "好/漂亮",
+          "en": "nice/beautiful",
+          "ja": "いい",
+          "de": "schön",
+          "fr": "beau",
+          "es": "bonito",
+          "ko": "좋다",
+          "vi": "đẹp"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-furu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "降る",
+        "script": "hira",
+        "romanization": "降る"
+      },
+      {
+        "text": "降りました",
+        "script": "hira",
+        "romanization": "降りました"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "fuɾɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "雨/下雨",
+          "en": "rain",
+          "ja": "雨/降る",
+          "de": "Regen/regnen",
+          "fr": "pluie/pleuvoir",
+          "es": "lluvia/llover",
+          "ko": "비",
+          "vi": "mưa"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-suki",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "好き",
+        "script": "hira",
+        "romanization": "好き"
+      },
+      {
+        "text": "好きです",
+        "script": "hira",
+        "romanization": "好きです"
+      },
+      {
+        "text": "好きですか",
+        "script": "hira",
+        "romanization": "好きですか"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sɯki",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "喜欢",
+          "en": "like",
+          "ja": "好き",
+          "de": "mögen",
+          "fr": "aimer",
+          "es": "gustar",
+          "ko": "좋아하다",
+          "vi": "thích"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ja-asu",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "明日",
+        "script": "hira",
+        "romanization": "明日"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "asɯ",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun",
+      "adverb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "明天",
+          "en": "tomorrow",
+          "ja": "明日",
+          "de": "morgen",
+          "fr": "demain",
+          "es": "mañana",
+          "ko": "내일",
+          "vi": "ngày mai"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-genkide",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "お元気で",
+        "script": "hira",
+        "romanization": "お元気で"
+      },
+      {
+        "text": "元気",
+        "script": "hira",
+        "romanization": "元気"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保重",
+          "en": "take care",
+          "ja": "お元気で",
+          "de": "aufpassen",
+          "fr": "prendre soin",
+          "es": "cuidar",
+          "ko": "잘 지내다",
+          "vi": "bảo trọng"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-kiotsukete",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "気をつけて",
+        "script": "hira",
+        "romanization": "気をつけて"
+      },
+      {
+        "text": "気をつける",
+        "script": "hira",
+        "romanization": "気をつける"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb",
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "一路平安",
+          "en": "safe trip",
+          "ja": "気をつけて",
+          "de": "Gute Reise",
+          "fr": "Bon voyage",
+          "es": "Buen viaje",
+          "ko": "안전하게 가세요",
+          "vi": "Chúc may mắn"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-renrakusuru",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "連絡する",
+        "script": "hira",
+        "romanization": "連絡する"
+      },
+      {
+        "text": "連絡して",
+        "script": "hira",
+        "romanization": "連絡して"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "保持",
+          "en": "keep",
+          "ja": "連絡する",
+          "de": "bleiben",
+          "fr": "rester",
+          "es": "mantener",
+          "ko": "연락하다",
+          "vi": "giữ"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-ne2",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "ね",
+        "script": "hira",
+        "romanization": "ね"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ne",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "联系",
+          "en": "contact",
+          "ja": "連絡",
+          "de": "Kontakt",
+          "fr": "contact",
+          "es": "contacto",
+          "ko": "연락",
+          "vi": "liên lạc"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-mata",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "また",
+        "script": "hira",
+        "romanization": "また"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "mata",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "见/再见",
+          "en": "see",
+          "ja": "また",
+          "de": "bis",
+          "fr": "à",
+          "es": "hasta",
+          "ko": "보다",
+          "vi": "gặp"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-ka",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "か",
+        "script": "hira",
+        "romanization": "か"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "ka",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（疑问助词）",
+          "en": "(question particle)",
+          "ja": "か",
+          "de": "(Fragepartikel)",
+          "fr": "(particule interrogative)",
+          "es": "(partícula interrogativa)",
+          "ko": "(의문 조사)",
+          "vi": "(trợ từ nghi vấn)"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-o",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "お",
+        "script": "hira",
+        "romanization": "お"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "o",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（敬语前缀）",
+          "en": "(honorific prefix)",
+          "ja": "お",
+          "de": "(Höflichkeitspräfix)",
+          "fr": "(préfixe de politesse)",
+          "es": "(prefijo honorífico)",
+          "ko": "(존칭 접두사)",
+          "vi": "(tiền tố kính ngữ)"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-no",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "の",
+        "script": "hira",
+        "romanization": "の"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "no",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "particle"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "（所属助词）",
+          "en": "(possessive particle)",
+          "ja": "の",
+          "de": "(Zugehörigkeitspartikel)",
+          "fr": "(particule de possession)",
+          "es": "(partícula posesiva)",
+          "ko": "(소유 조사)",
+          "vi": "(trợ từ sở hữu)"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-akira",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "明",
+        "script": "hira",
+        "romanization": "akira"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "名字",
+          "en": "name",
+          "ja": "名前",
+          "de": "Name",
+          "fr": "nom",
+          "es": "nombre",
+          "ko": "이름",
+          "vi": "tên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 1
+  },
+  {
+    "id": "ja-sensei3",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "先生",
+        "script": "hira",
+        "romanization": "sensei"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "sense:",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "老师",
+          "en": "teacher",
+          "ja": "先生",
+          "de": "Lehrer",
+          "fr": "professeur",
+          "es": "profesor",
+          "ko": "선생님",
+          "vi": "giáo viên"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ja-ame3",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "雨",
+        "script": "hira",
+        "romanization": "ame"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "noun"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "雨",
+          "en": "rain",
+          "ja": "雨",
+          "de": "Regen",
+          "fr": "pluie",
+          "es": "lluvia",
+          "ko": "비",
+          "vi": "mưa"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 2
+  },
+  {
+    "id": "ja-iru2",
+    "languageCode": "ja",
+    "writtenForms": [
+      {
+        "text": "いる",
+        "script": "hira",
+        "romanization": "iru"
+      },
+      {
+        "text": "います",
+        "script": "hira",
+        "romanization": "imasu"
+      }
+    ],
+    "pronunciation": {
+      "ipa": "",
+      "audioUrl": ""
+    },
+    "partOfSpeech": [
+      "verb"
+    ],
+    "meanings": [
+      {
+        "gloss": {
+          "zh": "在/有",
+          "en": "exist",
+          "ja": "いる",
+          "de": "sein",
+          "fr": "être",
+          "es": "estar",
+          "ko": "있다",
+          "vi": "có"
+        }
+      }
+    ],
+    "etymology": {
+      "protoForms": [],
+      "cognateGroupId": "",
+      "relationType": "uncertain",
+      "notes": ""
+    },
+    "frequency": 3
+  }
+]
