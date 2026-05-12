@@ -160,5 +160,68 @@
   "noData": {
     "title": "No Data",
     "description": "Content for this scene is under construction"
+  },
+  "landing": {
+    "concept": {
+      "label": "Our Philosophy",
+      "title": "See the Kinship Between Languages",
+      "subtitle": "Languages are not isolated systems — they share deep ancestral bonds. Babel Tower helps you discover these hidden connections.",
+      "cognate": {
+        "title": "Cognate Roots",
+        "desc": "English night, German Nacht, French nuit, Spanish noche — all descend from the same Proto-Indo-European root *nókʷts."
+      },
+      "borrowed": {
+        "title": "Loanword Correspondence",
+        "desc": "Japanese 図書館, Korean 도서관, Vietnamese đồ thư quán — shared Chinese-origin vocabulary with systematic correspondence."
+      },
+      "grammar": {
+        "title": "Grammar Comparison",
+        "desc": "Chinese 我吃饭 (SVO), Japanese ご飯を食べる (SOV) — same meaning, different word order, revealing underlying logic."
+      }
+    },
+    "showcase": {
+      "label": "Multilingual",
+      "title": "One Phrase, Nine Expressions",
+      "subtitle": "How do you say \"Hello\" across languages?",
+      "sinosphereLabel": "Sinosphere",
+      "indoEuropeanLabel": "Indo-European",
+      "greetings": {
+        "zh": { "text": "你好", "roman": "nǐ hǎo" },
+        "yue": { "text": "你好", "roman": "nei5 hou2" },
+        "ja": { "text": "こんにちは", "roman": "konnichiwa" },
+        "ko": { "text": "안녕하세요", "roman": "annyeonghaseyo" },
+        "vi": { "text": "Xin chào", "roman": "" },
+        "en": { "text": "Hello", "roman": "" },
+        "de": { "text": "Hallo", "roman": "" },
+        "fr": { "text": "Bonjour", "roman": "" },
+        "es": { "text": "Hola", "roman": "" }
+      }
+    },
+    "features": {
+      "label": "Core Features",
+      "title": "Designed for Comparative Learning",
+      "scenes": {
+        "title": "Scene-Based Learning",
+        "desc": "13 everyday scenes with multilingual example sentences. Experience language similarities and differences in real context."
+      },
+      "tts": {
+        "title": "Pronunciation Comparison",
+        "desc": "One-click playback across languages with 3 speed levels. Compare tonal and intonation differences side by side."
+      },
+      "wordcard": {
+        "title": "Word Deep Dive",
+        "desc": "Click any word to see etymology, cross-language cognates, and grammar role annotations."
+      },
+      "wordbook": {
+        "title": "Wordbook",
+        "desc": "Save interesting words, track mastery progress, and build your personal multilingual vocabulary."
+      }
+    },
+    "cta": {
+      "title": "Start Your Language Journey",
+      "description": "9 languages · 13 scenes · Infinite discoveries",
+      "button": "Enter Classroom",
+      "explore": "Explore Language Families"
+    }
   }
 }

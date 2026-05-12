@@ -160,5 +160,68 @@
   "noData": {
     "title": "暂无数据",
     "description": "该场景的内容正在制作中"
+  },
+  "landing": {
+    "concept": {
+      "label": "学习理念",
+      "title": "看见语言的亲属关系",
+      "subtitle": "语言不是孤立的符号系统，它们之间有血脉相连的亲缘关系。巴别塔带你发现这些隐藏的联系。",
+      "cognate": {
+        "title": "同源溯源",
+        "desc": "英语 night、德语 Nacht、法语 nuit、西班牙语 noche —— 它们来自同一个原始印欧语词根 *nókʷts。"
+      },
+      "borrowed": {
+        "title": "借词对应",
+        "desc": "日语「図書館」、韩语「도서관」、越南语「đồ thư quán」—— 共享汉字词源，系统对应一目了然。"
+      },
+      "grammar": {
+        "title": "语法对比",
+        "desc": "中文「我吃饭」(SVO)、日语「ご飯を食べる」(SOV) —— 同一意思，不同语序，理解背后的逻辑。"
+      }
+    },
+    "showcase": {
+      "label": "多语对照",
+      "title": "同一句话，九种表达",
+      "subtitle": "「你好」在不同语言中如何表达？",
+      "sinosphereLabel": "汉字文化圈",
+      "indoEuropeanLabel": "印欧语系",
+      "greetings": {
+        "zh": { "text": "你好", "roman": "nǐ hǎo" },
+        "yue": { "text": "你好", "roman": "nei5 hou2" },
+        "ja": { "text": "こんにちは", "roman": "konnichiwa" },
+        "ko": { "text": "안녕하세요", "roman": "annyeonghaseyo" },
+        "vi": { "text": "Xin chào", "roman": "" },
+        "en": { "text": "Hello", "roman": "" },
+        "de": { "text": "Hallo", "roman": "" },
+        "fr": { "text": "Bonjour", "roman": "" },
+        "es": { "text": "Hola", "roman": "" }
+      }
+    },
+    "features": {
+      "label": "核心功能",
+      "title": "为对比学习而设计",
+      "scenes": {
+        "title": "场景化学习",
+        "desc": "13 个日常场景，每个场景包含多语对照例句，在真实语境中感受语言的异同。"
+      },
+      "tts": {
+        "title": "语音对比",
+        "desc": "一键播放不同语言的发音，支持三档语速调节，对比聆听语调差异。"
+      },
+      "wordcard": {
+        "title": "词卡详解",
+        "desc": "点击任意词汇，查看词源追溯、跨语言同源词、语法角色标注。"
+      },
+      "wordbook": {
+        "title": "单词本",
+        "desc": "收藏感兴趣的词汇，追踪掌握进度，打造个人化的多语词汇库。"
+      }
+    },
+    "cta": {
+      "title": "开始你的语言探索之旅",
+      "description": "9 种语言 · 13 个场景 · 无限发现",
+      "button": "进入对比课堂",
+      "explore": "探索语言家族"
+    }
   }
 }
